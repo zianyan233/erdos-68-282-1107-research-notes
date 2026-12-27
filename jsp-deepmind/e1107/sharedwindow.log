@@ -1,0 +1,3 @@
+'Erdos1107.Shared.Rule.budget' depends on axioms: [propext, Quot.sound]
+'Erdos1107.Shared.Rule.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Shared.Rule.original' depends on axioms: [propext, Classical.choice, Quot.sound]

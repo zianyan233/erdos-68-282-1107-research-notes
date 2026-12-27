@@ -1,0 +1,3 @@
+verified exact signed linear and cubic constraints, discriminants and primality
+m: 45 Lucas: 206 max p: 17574294184830405859
+all m are precisely gaps3 from Finite.lean

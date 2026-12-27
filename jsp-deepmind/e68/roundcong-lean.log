@@ -1,0 +1,3 @@
+'E68.Squares.sum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Squares.residue_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Squares.score_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,13 @@
+exact completion, rounding and energies: 4428 tests
+n= 4 tau=1.00  step=     1  Zt/sqrt(n)=1.09784229474 vs 1.09784126878 rel=+9.35e-07
+n= 5 tau=1.00  step=     1  Zt/sqrt(n)=1.07013947914 vs 1.07013953115 rel=-4.86e-08
+n= 6 tau=1.00  step=     1  Zt/sqrt(n)=1.05547759238 vs 1.05547760448 rel=-1.15e-08
+n= 7 tau=1.00  step=    10  Zt/sqrt(n)=1.04609950207 vs 1.04609950265 rel=-5.57e-10
+n= 8 tau=1.00  step=    80  Zt/sqrt(n)=1.03941908380 vs 1.03941908383 rel=-2.45e-11
+n=10 tau=1.00  step=  7257  Zt/sqrt(n)=1.03045241328 vs 1.03045241328 rel=-4.59e-14
+n=13 tau=1.00  step=12454041  Zt/sqrt(n)=1.02258590762 vs 1.02258590762 rel=+2.22e-16
+n=19 tau=1.00  step=243290200817664  Zt/sqrt(n)=1.01479397989 vs 1.01479397989 rel=+2.22e-16
+n= 9 tau=0.45  step=   725  Zt/sqrt(n)=1.05775579366 vs 1.05775730052 rel=-1.42e-06
+n= 9 tau=2.50  step=   725  Zt/sqrt(n)=1.00633389456 vs 1.00635234814 rel=-1.83e-05
+n=14 tau=0.45  step=174356582  Zt/sqrt(n)=1.03648671648 vs 1.03648671776 rel=-1.23e-09
+n=14 tau=2.50  step=174356582  Zt/sqrt(n)=1.00288814548 vs 1.00288817935 rel=-3.38e-08

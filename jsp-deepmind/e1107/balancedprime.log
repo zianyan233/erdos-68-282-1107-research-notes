@@ -1,0 +1,3 @@
+'Erdos1107.BalancedShape.prime_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.BalancedShape.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.BalancedShape.no_prime' depends on axioms: [propext, Classical.choice, Quot.sound]

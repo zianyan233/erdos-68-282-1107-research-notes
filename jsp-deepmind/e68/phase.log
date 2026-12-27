@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "$HOME/Documents/Codex/2026-12-22/https-github-com-zianyan233-erdos282-odd/work/jsp-deepmind/e68/phase.py", line 77, in <module>
+    print('A,L,argmin,scaled radius/truncated (K=2)', A,L,t,round(float(A*v),8))
+                 ^^^^^^
+  File "$HOME/Documents/Codex/2026-12-22/https-github-com-zianyan233-erdos282-odd/work/jsp-deepmind/e68/phase.py", line 57, in test
+    counts[1]+=1
+        ^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/fractions.py", line 699, in forward
+    return monomorphic_operator(a, b)
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/fractions.py", line 798, in _add
+    g = math.gcd(da, db)
+KeyboardInterrupt

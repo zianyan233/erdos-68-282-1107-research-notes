@@ -1,0 +1,3 @@
+'E68.Frame.ratio_pow' depends on axioms: [propext, Quot.sound]
+'E68.Frame.col_hi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Frame.col_pow' depends on axioms: [propext, Classical.choice, Quot.sound]

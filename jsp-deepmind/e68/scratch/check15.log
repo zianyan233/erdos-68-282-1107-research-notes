@@ -1,0 +1,35 @@
+Nat.choose_mul {n k s : ℕ} (hsk : s ≤ k) : n.choose k * k.choose s = n.choose s * (n - s).choose (k - s)
+Nat.choose_mul_factorial_mul_factorial {n k : ℕ} : k ≤ n → n.choose k * k ! * (n - k)! = n !
+Check.lean:6:7: error(lean.unknownIdentifier): Unknown constant `Nat.choose_mul_choose`
+Nat.choose_symm {n k : ℕ} (hk : k ≤ n) : n.choose (n - k) = n.choose k
+Check.lean:8:7: error(lean.unknownIdentifier): Unknown constant `Nat.choose_add`
+Nat.sum_range_choose (n : ℕ) : ∑ m ∈ range (n + 1), n.choose m = 2 ^ n
+Nat.choose_le_two_pow (n k : ℕ) : n.choose k ≤ 2 ^ n
+Nat.choose_le_pow (n k : ℕ) : n.choose k ≤ n ^ k
+Nat.choose_eq_zero_of_lt {n k : ℕ} : n < k → n.choose k = 0
+Nat.choose_pos {n k : ℕ} : k ≤ n → 0 < n.choose k
+Finset.sum_range_add.{u_4} {M : Type u_4} [AddCommMonoid M] (f : ℕ → M) (n m : ℕ) :
+  ∑ x ∈ range (n + m), f x = ∑ x ∈ range n, f x + ∑ x ∈ range m, f (n + x)
+Finset.sum_range_succ'.{u_4} {M : Type u_4} [AddCommMonoid M] (f : ℕ → M) (n : ℕ) :
+  ∑ k ∈ range (n + 1), f k = ∑ k ∈ range n, f (k + 1) + f 0
+Check.lean:16:7: error(lean.unknownIdentifier): Unknown constant `Finset.sum_eq_sum_range_sub`
+Finset.sum_range_add_sum_Ico.{u_3} {M : Type u_3} [AddCommMonoid M] (f : ℕ → M) {m n : ℕ} (h : m ≤ n) :
+  ∑ k ∈ range m, f k + ∑ k ∈ Ico m n, f k = ∑ k ∈ range n, f k
+Finset.sum_subset.{u_1, u_4} {ι : Type u_1} {M : Type u_4} {s₁ s₂ : Finset ι} [AddCommMonoid M] {f : ι → M}
+  (h : s₁ ⊆ s₂) (hf : ∀ x ∈ s₂, x ∉ s₁ → f x = 0) : ∑ x ∈ s₁, f x = ∑ x ∈ s₂, f x
+Finset.sum_range_add_sum_Ico.{u_3} {M : Type u_3} [AddCommMonoid M] (f : ℕ → M) {m n : ℕ} (h : m ≤ n) :
+  ∑ k ∈ range m, f k + ∑ k ∈ Ico m n, f k = ∑ k ∈ range n, f k
+Finset.sum_range_reflect.{u_3} {M : Type u_3} [AddCommMonoid M] (f : ℕ → M) (n : ℕ) :
+  ∑ j ∈ range n, f (n - 1 - j) = ∑ j ∈ range n, f j
+Finset.sum_eq_zero.{u_1, u_4} {ι : Type u_1} {M : Type u_4} {s : Finset ι} [AddCommMonoid M] {f : ι → M}
+  (h : ∀ x ∈ s, f x = 0) : ∑ x ∈ s, f x = 0
+add_pow.{u_1} {R : Type u_1} [CommSemiring R] (x y : R) (n : ℕ) :
+  (x + y) ^ n = ∑ m ∈ range (n + 1), x ^ m * y ^ (n - m) * ↑(n.choose m)
+Check.lean:23:7: error(lean.unknownIdentifier): Unknown identifier `add_pow'`
+Check.lean:24:7: error(lean.unknownIdentifier): Unknown identifier `one_add_pow`
+Check.lean:25:7: error(lean.unknownIdentifier): Unknown identifier `add_one_pow`
+Finset.sum_comm.{u_3, u_4, u_5} {α : Type u_3} {β : Type u_4} {γ : Type u_5} [AddCommMonoid β] {s : Finset γ}
+  {t : Finset α} {f : γ → α → β} : ∑ x ∈ s, ∑ y ∈ t, f x y = ∑ y ∈ t, ∑ x ∈ s, f x y
+Finset.sum_ite_irrel.{u_1, u_3} {ι : Type u_1} {M : Type u_3} [AddCommMonoid M] (p : Prop) [Decidable p] (s : Finset ι)
+  (f g : ι → M) : (∑ x ∈ s, if p then f x else g x) = if p then ∑ x ∈ s, f x else ∑ x ∈ s, g x
+Check.lean:28:7: error(lean.unknownIdentifier): Unknown constant `Nat.cast_choose`

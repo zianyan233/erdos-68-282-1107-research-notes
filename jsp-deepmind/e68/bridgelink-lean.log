@@ -1,0 +1,5 @@
+'E68.Bridge.den_short' depends on axioms: [propext, Quot.sound]
+'E68.Bridge.num_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bridge.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bridge.U_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bridge.jet' depends on axioms: [propext, Classical.choice, Quot.sound]

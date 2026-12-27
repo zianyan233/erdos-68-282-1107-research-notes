@@ -1,0 +1,36 @@
+Nat.findGreatest (P : ℕ → Prop) [DecidablePred P] : ℕ → ℕ
+Nat.findGreatest_spec {m : ℕ} {P : ℕ → Prop} [DecidablePred P] {n : ℕ} (hmb : m ≤ n) (hm : P m) :
+  P (Nat.findGreatest P n)
+Nat.findGreatest_le {P : ℕ → Prop} [DecidablePred P] (n : ℕ) : Nat.findGreatest P n ≤ n
+Nat.findGreatest_is_greatest {k : ℕ} {P : ℕ → Prop} [DecidablePred P] {n : ℕ} (hk : Nat.findGreatest P n < k)
+  (hkb : k ≤ n) : ¬P k
+Check.lean:9:7: error(lean.unknownIdentifier): Unknown constant `Real.tendsto_natCast_atTop_iff`
+tendsto_natCast_atTop_atTop.{u_2} {R : Type u_2} [Semiring R] [PartialOrder R] [IsOrderedRing R] [Archimedean R] :
+  Tendsto Nat.cast atTop atTop
+squeeze_zero'.{u_3} {α : Type u_3} {f g : α → ℝ} {t₀ : Filter α} (hf : ∀ᶠ (t : α) in t₀, 0 ≤ f t)
+  (hft : ∀ᶠ (t : α) in t₀, f t ≤ g t) (g0 : Tendsto g t₀ (𝓝 0)) : Tendsto f t₀ (𝓝 0)
+Check.lean:12:7: error(lean.unknownIdentifier): Unknown identifier `tendsto_one_div_atTop_nhds_zero`
+tendsto_inv_atTop_zero.{u_1} {𝕜 : Type u_1} [Semifield 𝕜] [LinearOrder 𝕜] [IsStrictOrderedRing 𝕜] [TopologicalSpace 𝕜]
+  [OrderTopology 𝕜] : Tendsto (fun r => r⁻¹) atTop (𝓝 0)
+Filter.tendsto_add_atTop_nat (k : ℕ) : Tendsto (fun a => a + k) atTop atTop
+hasSum_iff_tendsto_nat_of_nonneg {f : ℕ → ℝ} (hf : ∀ (i : ℕ), 0 ≤ f i) (r : ℝ) :
+  HasSum f r ↔ Tendsto (fun n => ∑ i ∈ Finset.range n, f i) atTop (𝓝 r)
+HasSum.add.{u_1, u_2} {α : Type u_1} {β : Type u_2} [AddCommMonoid α] [TopologicalSpace α] {f g : β → α} {a b : α}
+  {L : SummationFilter β} [ContinuousAdd α] (hf : HasSum f a L) (hg : HasSum g b L) :
+  HasSum (fun b => f b + g b) (a + b) L
+hasSum_nat_add_iff'.{u_2} {G : Type u_2} [AddCommGroup G] {g : G} [TopologicalSpace G] [IsTopologicalAddGroup G]
+  {f : ℕ → G} (k : ℕ) : HasSum (fun n => f (n + k)) (g - ∑ i ∈ Finset.range k, f i) ↔ HasSum f g
+hasSum_nat_add_iff.{u_2} {G : Type u_2} [AddCommGroup G] {g : G} [TopologicalSpace G] [IsTopologicalAddGroup G]
+  {f : ℕ → G} (k : ℕ) : HasSum (fun n => f (n + k)) g ↔ HasSum f (g + ∑ i ∈ Finset.range k, f i)
+Check.lean:19:7: error(lean.unknownIdentifier): Unknown identifier `hasSum_iff_tendsto_nat`
+Summable.hasSum.{u_1, u_2} {α : Type u_1} {β : Type u_2} [AddCommMonoid α] [TopologicalSpace α] {L : SummationFilter β}
+  {f : β → α} (ha : Summable f L) : HasSum f (∑'[L] (b : β), f b) L
+Check.lean:21:7: error(lean.unknownIdentifier): Unknown identifier `series_mem`
+exists_rat_btwn.{u_4} {K : Type u_4} [Field K] [LinearOrder K] [IsStrictOrderedRing K] [Archimedean K] {x y : K}
+  (h : x < y) : ∃ q, x < ↑q ∧ ↑q < y
+Check.lean:23:7: error(lean.unknownIdentifier): Unknown constant `Nat.cast_factorial`
+Check.lean:24:7: error(lean.unknownIdentifier): Unknown identifier `one_div_sub_one_div`
+Nat.findGreatest_mono {m : ℕ} {P Q : ℕ → Prop} [DecidablePred P] {n : ℕ} [DecidablePred Q] (hPQ : ∀ (n : ℕ), P n → Q n)
+  (hmn : m ≤ n) : Nat.findGreatest P m ≤ Nat.findGreatest Q n
+Filter.tendsto_atTop_mono'.{u_3, u_4} {α : Type u_3} {β : Type u_4} [Preorder β] (l : Filter α) ⦃f₁ f₂ : α → β⦄
+  (h : f₁ ≤ᶠ[l] f₂) (h₁ : Tendsto f₁ l atTop) : Tendsto f₂ l atTop

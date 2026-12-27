@@ -1,0 +1,2 @@
+'E68.Front.corners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Front.split_original' depends on axioms: [propext, Classical.choice, Quot.sound]

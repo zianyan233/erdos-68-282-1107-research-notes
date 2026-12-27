@@ -1,0 +1,3 @@
+'E68.Torus.dP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Torus.dG_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Torus.dG_last' depends on axioms: [propext, Classical.choice, Quot.sound]

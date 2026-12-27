@@ -1,0 +1,2 @@
+'E68.Sieve.weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Sieve.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]

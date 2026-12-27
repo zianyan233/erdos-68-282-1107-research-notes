@@ -1,0 +1,5 @@
+'Erdos1107.Moving.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Moving.common' depends on axioms: [propext, Quot.sound]
+'Erdos1107.Moving.sheets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Moving.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Moving.curvature' depends on axioms: [propext, Classical.choice, Quot.sound]

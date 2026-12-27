@@ -1,0 +1,2 @@
+'Erdos1107.Layer.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Layer.corner' depends on axioms: [propext, Classical.choice, Quot.sound]

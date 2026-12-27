@@ -1,0 +1,3 @@
+'E68.Sail.gauge_e' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Sail.gauge_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Sail.gauge_w' depends on axioms: [propext, Classical.choice, Quot.sound]

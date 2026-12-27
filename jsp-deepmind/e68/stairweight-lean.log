@@ -1,0 +1,4 @@
+'E68.Stair.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Stair.cLow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Stair.cHigh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Stair.w_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

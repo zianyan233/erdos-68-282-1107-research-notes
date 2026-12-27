@@ -1,0 +1,4 @@
+'Erdos1107.Three.tiny_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Three.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Three.valid_carrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Three.usable_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]

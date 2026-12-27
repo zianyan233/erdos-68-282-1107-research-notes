@@ -1,0 +1,4 @@
+'Erdos1107.Conic.original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Conic.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Conic.to_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Conic.certify' depends on axioms: [propext, Classical.choice, Quot.sound]

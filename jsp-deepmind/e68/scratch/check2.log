@@ -1,0 +1,30 @@
+Nat.dvd_gcd {k m n : ℕ} : k ∣ m → k ∣ n → k ∣ m.gcd n
+Nat.dvd_mul_left (a b : ℕ) : a ∣ b * a
+Nat.dvd_mul_right (a b : ℕ) : a ∣ a * b
+Nat.mul_dvd_mul_left {b c : ℕ} (a : ℕ) (h : b ∣ c) : a * b ∣ a * c
+Nat.mul_dvd_mul_right {a b : ℕ} (h : a ∣ b) (c : ℕ) : a * c ∣ b * c
+Check.lean:12:7: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_mul_of_dvd_left`
+Check.lean:13:7: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_mul_of_dvd_right`
+Nat.gcd_dvd_left (m n : ℕ) : m.gcd n ∣ m
+Nat.gcd_dvd_right (m n : ℕ) : m.gcd n ∣ n
+Nat.gcd_one_left (n : ℕ) : Nat.gcd 1 n = 1
+Nat.factorial_pos (n : ℕ) : 0 < n.factorial
+Nat.factorial_lt {m n : ℕ} (hn : 0 < n) : n.factorial < m.factorial ↔ n < m
+Nat.factorial_succ (n : ℕ) : (n + 1).factorial = (n + 1) * n.factorial
+Nat.ascFactorial_succ {n k : ℕ} : n.ascFactorial k.succ = (n + k) * n.ascFactorial k
+Check.lean:21:7: error(lean.unknownIdentifier): Unknown constant `Nat.ascFactorial_succ'`
+Nat.ascFactorial_pos (n k : ℕ) : 0 < (n + 1).ascFactorial k
+Nat.mul_sub (n m k : ℕ) : n * (m - k) = n * m - n * k
+Nat.sub_mul (n m k : ℕ) : (n - m) * k = n * k - m * k
+Rat.den_pos (self : ℚ) : 0 < self.den
+Nat.pow_le_pow_left {n m : ℕ} (h : n ≤ m) (i : ℕ) : n ^ i ≤ m ^ i
+Nat.mul_le_mul {n₁ m₁ n₂ m₂ : ℕ} (h₁ : n₁ ≤ n₂) (h₂ : m₁ ≤ m₂) : n₁ * m₁ ≤ n₂ * m₂
+Nat.add_right_cancel {n m k : ℕ} (h : n + m = k + m) : n = k
+Nat.mul_left_cancel {n m k : ℕ} (np : 0 < n) (h : n * m = n * k) : m = k
+pow_add.{u_2} {M : Type u_2} [Monoid M] (a : M) (m n : ℕ) : a ^ (m + n) = a ^ m * a ^ n
+pow_succ.{u_2} {M : Type u_2} [Monoid M] (a : M) (n : ℕ) : a ^ (n + 1) = a ^ n * a
+Nat.pow_mul (a m n : ℕ) : a ^ (m * n) = (a ^ m) ^ n
+Nat.pow_two (a : ℕ) : a ^ 2 = a * a
+Nat.one_dvd (n : ℕ) : 1 ∣ n
+Nat.dvd_refl (a : ℕ) : a ∣ a
+Nat.dvd_trans {a b c : ℕ} (h₁ : a ∣ b) (h₂ : b ∣ c) : a ∣ c

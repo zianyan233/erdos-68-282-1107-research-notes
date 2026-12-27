@@ -1,0 +1,79 @@
+[
+  {
+    "cmd": [
+      "/opt/homebrew/opt/python@3.15/bin/python3.15",
+      "-B",
+      "round15/r15-X/verify.py"
+    ],
+    "sha256": "471f7e7bd99305de95d65c249466193534c7b32411ad20831fcc5143b6b07786",
+    "stdout": "fixed reset: [30, 494, 10, 794, 1546, 10, 42474]\nhistories, ABA ledger checks, noncoprime overlaps: 13081 712 1279\nbinary no-triple words: 1220\nPASS: finite arithmetic, history inequalities, pattern indices, constant slack\n",
+    "stderr": "",
+    "exit": 0
+  },
+  {
+    "cmd": [
+      "/opt/homebrew/opt/python@3.15/bin/python3.15",
+      "-B",
+      "round15/r15-O/verify.py"
+    ],
+    "sha256": "adc072a7e78556ba6c0921ec5744ba39c1c3730402b36382dedfdf6ca1d19069",
+    "stdout": "7 digits, shifts 1,2,3; pair counts: [670956, 61120, 20636, 12396, 9416, 8496, 8226]\nPASS: off-diagonal states 26 edges 34 ; no crossing or triangle\n",
+    "stderr": "",
+    "exit": 0
+  },
+  {
+    "cmd": [
+      "/opt/homebrew/opt/python@3.15/bin/python3.15",
+      "-B",
+      "round16/r16-X/verify.py"
+    ],
+    "sha256": "ca86482d7d97b7017eaaa6056569ff41a9007f62f302185524a24c2f34fb66e3",
+    "stdout": "histories, match ledgers with older purchase, triangles, cycles: 117653 1635 2 0\ngeneral three-debit checks: 7803\ntriangle 3381 [8, 23, 46, 10571306] next returns? False\ntriangle 4326 [2, 14, 847, 28931231] next returns? False\ntriangle 440 [445, 2645, 89, 358769] next returns? False\ntriangle 1090 [109, 545, 5, 28745] next returns? False\nPASS: finite divisibility tests\n",
+    "stderr": "",
+    "exit": 0
+  },
+  {
+    "cmd": [
+      "/opt/homebrew/opt/python@3.15/bin/python3.15",
+      "-B",
+      "round16/r16-X/words.py"
+    ],
+    "sha256": "5a3aaa90308d4724522cdaa3342abf0fa1f372359976372263a20e362e99e1fd",
+    "stdout": "abstract 18-letter survivor: ABBCCAABABABABABAB\nPASS: prefix counts: [3, 9, 18, 36, 60, 84, 102, 108, 108, 108, 108, 108, 108, 54, 36, 18, 12, 6, 0]\n",
+    "stderr": "",
+    "exit": 0
+  },
+  {
+    "cmd": [
+      "/opt/homebrew/opt/python@3.15/bin/python3.15",
+      "-B",
+      "round16/r16-O/probe.py"
+    ],
+    "sha256": "88f35b8bb17d7a62d315fb82ec3ec68a2fb4e27ac6a6a2aa923f0f6d68f7bf9c",
+    "stdout": "projected digits 4 pruned edges [1786, 352, 302, 298] mismatches 8\nprojected digits 5 pruned edges [1460, 290, 256] mismatches 0\nPASS: lag-one alignment with five digits; four-digit relaxation not decisive\n",
+    "stderr": "",
+    "exit": 0
+  },
+  {
+    "cmd": [
+      "/opt/homebrew/opt/python@3.15/bin/python3.15",
+      "-B",
+      "round16/r16-redteam/audit_x.py"
+    ],
+    "sha256": "41679ac9ca77f0d361f63bb0d74df77dab4101afef1bb74e5168e94236169ebf",
+    "stdout": "PASS: integer-order stacking tests 124176 shallow exception (p,u,q,m,k,v) (2, 197, 25, 1, 1, 3)\nPASS: match-set reconstruction, length 18 all first letters 6\nPASS: match-set reconstruction, length 19 all first letters 0\nPASS: star lower bound for length 10 1/14\nPASS: star lower bound for length 12 25/56\nPASS: 1/128 gives five finite lifts 2; unconditional finite version refuted\n",
+    "stderr": "",
+    "exit": 0
+  },
+  {
+    "cmd": [
+      "/opt/homebrew/opt/python@3.15/bin/python3.15",
+      "-B",
+      "round16/r16-redteam/audit_o.py"
+    ],
+    "sha256": "63b5c4813c903f590e2abd406eb25094bf1d3ef32bf1c33dd25fcd6531cb6a37",
+    "stdout": "PASS: backwards 64 residues; roots-of-unity test 1460 arcs; exact five-test centers 256\nPASS: old factors at precision four: 813 new entry checks: 24 small lag extra valuation (q,x,p): (107, 12, 53)\nPASS: captured disk samples (not a test of all integers)\n",
+    "stderr": "",
+    "exit": 0
+  }
+]

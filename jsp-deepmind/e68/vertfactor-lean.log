@@ -1,0 +1,2 @@
+'E68.Vert.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Vert.endpt' depends on axioms: [propext, Classical.choice, Quot.sound]

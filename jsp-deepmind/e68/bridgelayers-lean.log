@@ -1,0 +1,4 @@
+'E68.Bridge.gap_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bridge.gap_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bridge.gap_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bridge.offset' depends on axioms: [propext, Classical.choice, Quot.sound]

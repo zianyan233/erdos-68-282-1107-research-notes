@@ -1,0 +1,2 @@
+'E68.Coupled.root_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Coupled.joint_eval' depends on axioms: [propext, Classical.choice, Quot.sound]

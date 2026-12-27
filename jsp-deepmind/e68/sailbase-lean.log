@@ -1,0 +1,3 @@
+'E68.Sail.df' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Sail.wedge_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Sail.bessel_reg' depends on axioms: [propext, Classical.choice, Quot.sound]

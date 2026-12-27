@@ -1,0 +1,4 @@
+'Erdos1107.Twist.run_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Twist.projected' depends on axioms: [propext, Quot.sound]
+'Erdos1107.Twist.track_h' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Twist.track_m' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'Erdos1107.Bias.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Bias.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Bias.wild' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Bias.local_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Bias.packet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Bias.finite_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Bias.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]

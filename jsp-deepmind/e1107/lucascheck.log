@@ -1,0 +1,4 @@
+'Erdos1107.LucasCheck.value' depends on axioms: [propext, Quot.sound]
+'Erdos1107.LucasCheck.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.LucasCheck.prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.LucasCheck.sample' depends on axioms: [propext, Classical.choice, Quot.sound]

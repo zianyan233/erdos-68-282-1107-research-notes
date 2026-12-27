@@ -1,0 +1,27 @@
+Finset.card_le_card_of_injOn.{u_1, u_2} {α : Type u_1} {β : Type u_2} {s : Finset α} {t : Finset β} (f : α → β)
+  (hf : Set.MapsTo f ↑s ↑t) (f_inj : Set.InjOn f ↑s) : #s ≤ #t
+Finset.card_le_card_of_injective.{u_1, u_2} {α : Type u_1} {β : Type u_2} {s : Finset α} {t : Finset β} {f : ↥s → ↥t}
+  (hf : Function.Injective f) : #s ≤ #t
+Finset.card_filter_add_card_filter_not.{u_1} {α : Type u_1} {s : Finset α} (p : α → Prop) [DecidablePred p]
+  [(x : α) → Decidable ¬p x] : #(filter p s) + #({a ∈ s | ¬p a}) = #s
+Finset.card_biUnion_le.{u_1, u_4} {ι : Type u_1} {M : Type u_4} [DecidableEq M] {s : Finset ι} {t : ι → Finset M} :
+  #(s.biUnion t) ≤ ∑ a ∈ s, #(t a)
+Finset.card_product.{u_1, u_2} {α : Type u_1} {β : Type u_2} (s : Finset α) (t : Finset β) : #(s ×ˢ t) = #s * #t
+Check.lean:10:7: error(lean.unknownIdentifier): Unknown constant `Finset.card_Icc`
+Nat.card_Icc (a b : ℕ) : #(Icc a b) = b + 1 - a
+Nat.lt_div_iff_mul_lt {k x y : ℕ} (h : 0 < k) : x < y / k ↔ x * k < y - (k - 1)
+Nat.lt_div_iff_mul_lt' {d n : ℕ} (hdn : d ∣ n) (a : ℕ) : a < n / d ↔ d * a < n
+Nat.lt_mul_div_succ {b : ℕ} (a : ℕ) (hb : 0 < b) : a < b * (a / b + 1)
+Nat.div_lt_iff_lt_mul {k x y : ℕ} (Hk : 0 < k) : x / k < y ↔ x < y * k
+Nat.div_mul_le_self (m n : ℕ) : m / n * n ≤ m
+Nat.mul_div_le (m n : ℕ) : n * (m / n) ≤ m
+Nat.lt_div_mul_add {a b : ℕ} (hb : 0 < b) : a < a / b * b + b
+Nat.div_add_mod (m n : ℕ) : n * (m / n) + m % n = m
+Nat.mul_le_mul_left {n m : ℕ} (k : ℕ) (h : n ≤ m) : k * n ≤ k * m
+Nat.ascFactorial_le_pow_add (n k : ℕ) : (n + 1).ascFactorial k ≤ (n + k) ^ k
+Nat.factorial_mul_ascFactorial (n k : ℕ) : n ! * (n + 1).ascFactorial k = (n + k)!
+Nat.pow_sub_le_descFactorial (n k : ℕ) : (n + 1 - k) ^ k ≤ n.descFactorial k
+Check.lean:24:7: error(lean.unknownIdentifier): Unknown constant `Nat.mul_le_mul_iff_left`
+Nat.pow_lt_pow_iff_right {a n m : ℕ} (h : 1 < a) : a ^ n < a ^ m ↔ n < m
+Nat.le_of_mul_le_mul_right {a b c : ℕ} (h : a * c ≤ b * c) (hc : 0 < c) : a ≤ b
+Nat.lt_of_mul_lt_mul_right {a b c : ℕ} (h : b * a < c * a) : b < c

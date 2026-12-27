@@ -1,0 +1,2 @@
+'Erdos1107.Short.all_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Short.original_of_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

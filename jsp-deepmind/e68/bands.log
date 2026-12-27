@@ -1,0 +1,24 @@
+checked 28920 residue pairs by independent search
+jump and affine checks ok up to n = 180
+sample n 100 r 3 bitlength(P,H) 62 29 log(H)/n 0.2004
+sample n 300 r 8 bitlength(P,H) 203 100 log(H)/n 0.22977
+sample n 1000 r 25 bitlength(P,H) 677 339 log(H)/n 0.23432
+sample n 2000 r 45 bitlength(P,H) 1380 689 log(H)/n 0.2387
+sample n 4000 r 83 bitlength(P,H) 2779 1389 log(H)/n 0.24055
+sample n 8000 r 153 bitlength(P,H) 5588 2794 log(H)/n 0.24201
+sample n 12000 r 214 bitlength(P,H) 8417 4208 log(H)/n 0.24306
+dyadic start; sample count; H<=n^2; H<=n^10; H<=2^(n/3); min(log H/log P),arg
+2 2 2 2 2 0.0 2
+4 4 4 4 4 0.0 4
+8 8 8 8 8 0.301 13
+16 16 15 16 12 0.3243 16
+32 32 9 32 29 0.3309 36
+64 64 0 64 45 0.4407 67
+128 128 0 111 92 0.4579 170
+256 256 0 0 100 0.4863 340
+512 512 0 0 77 0.4912 717
+1024 1024 0 0 5 0.4946 1228
+2048 405 0 0 0 0.4976 2248
+4096 128 0 0 0 0.4987 4096
+8192 120 0 0 0 0.4995 8288
+total 2699 all n<=2400, then step 32

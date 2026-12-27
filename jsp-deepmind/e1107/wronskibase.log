@@ -1,0 +1,5 @@
+'Erdos1107.Wronski.save' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Wronski.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Wronski.proportional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Wronski.no_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Wronski.det_ne' depends on axioms: [propext, Classical.choice, Quot.sound]

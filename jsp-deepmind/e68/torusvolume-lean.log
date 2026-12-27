@@ -1,0 +1,3 @@
+'E68.Torus.pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Torus.volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Torus.factor_cost' depends on axioms: [propext, Classical.choice, Quot.sound]

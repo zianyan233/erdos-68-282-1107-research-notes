@@ -1,0 +1,8 @@
+'Erdos1107.Contact.pair' depends on axioms: [propext, Quot.sound]
+'Erdos1107.Contact.third_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Contact.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Contact.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Contact.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Contact.limit_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Contact.deep_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Contact.simple' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,2 @@
+'E68.Part.max_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Part.compare_all' depends on axioms: [propext, Classical.choice, Quot.sound]

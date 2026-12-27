@@ -1,0 +1,7 @@
+'Erdos1107.Norm.mass_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Norm.moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Norm.numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Norm.old_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Norm.new_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Norm.decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Norm.pole_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]

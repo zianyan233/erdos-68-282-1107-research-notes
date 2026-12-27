@@ -1,0 +1,126 @@
+{
+  "dependencies": {
+    "round35/r35-O/report.md": "7215c6a3f58f28e70d0df566809024b6e870db4b484393cf8ceb6a6a1cdbe0d7",
+    "round35/r35-X/report.md": "f03302249500783863f175fa91cfc3e79e2519bb29821e1fd524c6f3bead8480",
+    "round37/r37-X/report.md": "fceda3ce85c8ead834aa0cb27409489b34b272767b5b9b3df90beb72b746d388",
+    "round38/r38-O/report.md": "48660de900879234dcfd22e25336ba774027db35477669fb64a7141a22e02a50",
+    "round38/r38-X/lifting.md": "e7106870cfc010ff86f449bd2a8c35b11af4cd8efb27032cf60ee474144cef4a",
+    "round38/r38-X/report.md": "58404d6183a969e5f3f030f40febcc6593cd9c6f558ef1572160ca36c01bbcb3",
+    "../../math-sprint-20261215/sync-erdos282-square-greedy-notes/docs/THEORY_REPORT.md": "cd5a2e141efe8973a62f079e1ef0222b94a8d55c098d7c3259b7faee3b6d37f9",
+    "round39/r39-X/report.md": "363d0e0838dfc84d6b125dfcc4abd5e7c9fb87a0f392003129c53421fa1963c3",
+    "round39/r39-O/report.md": "cc111b09b9d5a37e04adc4ff02c78bff2d5ca2dfe2ec47dbc6a5ed332703387c",
+    "../../math-sprint-20261215/sync-erdos282-odd-greedy-notes/docs/THEORY_REPORT.md": "553579444fc17fc04d32c761e86b82498da5e1ca4c3be8166dbb0e54f32034d5",
+    "../../math-sprint-20261215/sync-erdos282-odd-greedy-notes/docs/R2_GROWTH.md": "1d598032f1a3df2e0dafd41425e4353a2d45d605b6a2d3a4bd85acd8ed5e3641",
+    "round40/r40-O/report.md": "846566bb6f88014f0e2e833043cf1b83fd6946f6f5875b6367efa48d69a0e44c",
+    "round40/r40-X/report.md": "ad98589048b1a516aaf1538fd6b7850a04c2d85f9410f18f53ddf3efe6340253",
+    "round40/r40-X/split.md": "0104c3fb333053df80ba53e0ef5eb8eb65f278aaa2ac55e427a9a2e33af9f4a1",
+    "round41/r41-O/report.md": "eb487bd2a4df6a59290342527bbcc43aa30cb0af49125dd37949c46ae8991a91",
+    "round41/r41-X/report.md": "38fd6ac1bc01cb55c30ecf36343319e0718cce5cde99ba44ba8609c8c44cce22",
+    "round41/r41-X/fixed.md": "10508be3d3535fecad653fedb1acb51dbb908586919ce665e6e6f47632cedf03",
+    "round27/r27-O/report.md": "fd806ed07e491a7139d6746aaa51e8fe073f79b53402fe5b978c65fc719edadb",
+    "round28/r28-O/report.md": "5f944339161d982bc39c197b142f8f240fcdea4a7eaa3a2b97a82becbdac45ce",
+    "round42/r42-O/report.md": "d516a399c46b9c9788db4b0322bcddcb7a68e760af388df964bce73b1ffa9695",
+    "round42/r42-X/lift.md": "6397897b3a766b214bdcf0791c5da32b61c9d72ac7fcca33457ff67e48d16bfc",
+    "round42/r42-X/report.md": "32d3584db98050df7128279d8ca880aa465fd7dc68f30189ed11b49cfc11501b",
+    "round42/r42-X/returns.md": "eac0e69570de081751676a7f20f51ac2d5729cd828424b6b9df9b659d4ac063f",
+    "round43/r43-O/report.md": "b076df7a60f11284dd47ef03642c3c1ce62abb67581f45a896fb28abff81b797",
+    "round43/r43-X/report.md": "9c89990b19d3fb499f5ebaa57ad07a54b54dd55527ac070dfbcbcf9f88714eb2",
+    "round43/r43-redteam/report.md": "2b7427f0a6029e40efeb0a603d4439030d66aa93c38307a79815dfd21cd33306",
+    "round43/README.md": "9f51854f7e392be01e884ccc642316c95f62ee15187f3598b968933c41b851e5",
+    "round22/r22-X/report.md": "2fa7737e42e0d615a3957ecbe35c68dbd29410cd0c0e31d357fa7ca4318ea304",
+    "round44/r44-O/report.md": "272a31b5d03849f8c724b64cd4ebf9b70b7a9b54a7c33e36ca969b3597e7246f",
+    "round44/r44-X/report.md": "b0f12d7cba94424c69b82629987dc524e95d5b02954e2e338f93a9b850bad1f5",
+    "round44/r44-redteam/report.md": "0236761bb758e86feaeb93f3ee09da95617c8040e394e05a9dcd2e2f9609c2ba",
+    "round44/README.md": "f506f70c379e6a7c8ca47e8aff1e9b0f0558ce29d92e447d0c8c687d11c807de"
+  },
+  "runs": [
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round28/r28-redteam/audit_turn.py"
+      ],
+      "sha256": "6fc9eca21b2949469a2d680cc5fd29dcb13b48280bc54486009ff60445f88fb4",
+      "stdout": "PASS forward at actual finite-field centers [(0, 2961), (1, 1464), (2, 768), (3, 393), (4, 243), (5, 117), (6, 21), (7, 24), (8, 24), (10, 1438), (11, 538)]\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round42/r42-redteam/odd.py"
+      ],
+      "sha256": "6412425ca5cfafa56d1c5c06f90809899ce7b973f71ac608065b2d37cbf31213",
+      "stdout": "Counter({'levels with triggers': 764072, 'index periods': 87, 'skipped': 12, 'finite intervals': 6})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round40/r40-X/tail.py"
+      ],
+      "sha256": "7514da6cc4ea58417c90f50d3612f15f64ea80820bce493702598a97d1593e2e",
+      "stdout": "Counter({'inert present': 31813, 'tails': 20493, 'primitive': 0, 'small G': 0})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round44/r44-O/phase.py"
+      ],
+      "sha256": "7c4cf582fd1e6718a14d970cee7ea73c1b79a88c93e2c988413621c52b9f324f",
+      "stdout": "3 ('survives', 4, 2) ('empty', 2)\n5 ('survives', 11, 4) ('survives', 11, 4)\n7 ('survives', 23, 7) ('survives', 23, 7)\n11 ('survives', 57, 7) ('survives', 57, 7)\n13 ('survives', 51, 12) ('survives', 51, 12)\n17 ('survives', 63, 18) ('survives', 63, 18)\n19 ('survives', 78, 18) ('survives', 78, 18)\n23 ('survives', 142, 18) ('survives', 142, 18)\n29 ('survives', 294, 27) ('survives', 294, 27)\n31 ('survives', 274, 30) ('survives', 274, 30)\n37 ('survives', 537, 31) ('survives', 537, 31)\n41 ('survives', 564, 42) ('survives', 564, 42)\n43 ('survives', 903, 44) ('survives', 903, 44)\n47 ('survives', 735, 36) ('survives', 735, 36)\n53 ('survives', 1585, 28) ('survives', 1585, 28)\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round44/r44-O/corridor.py"
+      ],
+      "sha256": "5744dbd6783715648c1df5eab92dc9cbc8451e0d2df1c9bef426b9450f006fb9",
+      "stdout": "Counter({'oriented pairs': 28000, 'test lists': 1019, 'reversals': 292})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round44/r44-X/budget.py"
+      ],
+      "sha256": "f58a47222140acb031666021c5b5f66beb2fd4694bb3b982a5f5252dbf93050d",
+      "stdout": "Counter({'words': 553, 'sharp': 223, 'pair required': 114, 'inert triple': 18, 'N outside q': 0})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round44/r44-redteam/walk.py"
+      ],
+      "sha256": "41f01627a5ce2740a54fcec8abc07edab2338315787cdd38d7284cf3a6fd3f83",
+      "stdout": "Counter({'3 centers': 217996, 'states': 50646, 'positive': 257, 'negative': 88})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round44/r44-redteam/word.py"
+      ],
+      "sha256": "e6158349722cf5fba1787e926138b7c29adf6ea27c18ab32dd9f3bdb9f4f8d1e",
+      "stdout": "Counter({'words': 19110, 'cannot omit Q0': 19105, 'Q_s>1': 17099, 'T>1': 2866, 'high dyadic': 32, 'no Q0': 4, 'tight no Q0': 4})\n",
+      "stderr": "",
+      "exit": 0
+    }
+  ]
+}

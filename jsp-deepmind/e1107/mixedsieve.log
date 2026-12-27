@@ -1,0 +1,3 @@
+'Erdos1107.Flex.Mixed.sieve_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Mixed.strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Mixed.representative' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'E68.Newton.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Newton.lock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Newton.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]

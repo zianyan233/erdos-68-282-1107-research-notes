@@ -1,0 +1,4 @@
+'Erdos1107.Pivot.steps_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Pivot.origin_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Pivot.cube_cs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Pivot.cube_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

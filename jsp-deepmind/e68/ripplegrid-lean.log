@@ -1,0 +1,2 @@
+'E68.Ripple.jump_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Ripple.lift_cell' depends on axioms: [propext, Classical.choice, Quot.sound]

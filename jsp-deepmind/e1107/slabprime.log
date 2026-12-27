@@ -1,0 +1,3 @@
+'Erdos1107.Slab.prime_power_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Slab.graph_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Slab.one_graph' depends on axioms: [propext, Classical.choice, Quot.sound]

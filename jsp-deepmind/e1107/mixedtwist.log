@@ -1,0 +1,3 @@
+'Erdos1107.Flex.Mixed.fourth_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Mixed.from_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Mixed.split_window' depends on axioms: [propext, Classical.choice, Quot.sound]

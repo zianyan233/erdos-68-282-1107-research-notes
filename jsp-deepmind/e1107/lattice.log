@@ -1,0 +1,4 @@
+'Erdos1107.Kernel.pad_degree' depends on axioms: [propext, Quot.sound]
+'Erdos1107.Kernel.character_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Kernel.spare_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Kernel.order_compensation' depends on axioms: [propext, Classical.choice, Quot.sound]

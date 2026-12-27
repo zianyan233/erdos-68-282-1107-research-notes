@@ -1,0 +1,4 @@
+'Erdos1107.Flow.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flow.scaledSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flow.makeRule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flow.quantified' depends on axioms: [propext, Classical.choice, Quot.sound]

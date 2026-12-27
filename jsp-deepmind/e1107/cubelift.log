@@ -1,0 +1,4 @@
+'Erdos1107.CubeLift.dense_double' depends on axioms: [propext, Quot.sound]
+'Erdos1107.CubeLift.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.CubeLift.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.CubeLift.dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]

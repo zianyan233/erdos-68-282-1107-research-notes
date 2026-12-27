@@ -1,0 +1,2 @@
+'E68.Part.norm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Part.rect_norm' depends on axioms: [propext, Classical.choice, Quot.sound]

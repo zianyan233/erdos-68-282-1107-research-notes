@@ -1,0 +1,6 @@
+'Erdos1107.Top.cramer_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Top.cross_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Top.cramer_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Top.cofactor_mix_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Top.mix_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Top.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]

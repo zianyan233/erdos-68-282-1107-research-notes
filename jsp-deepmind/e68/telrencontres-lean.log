@@ -1,0 +1,4 @@
+'E68.Telescope.R_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Telescope.score_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Telescope.score_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Telescope.rencontres' depends on axioms: [propext, Classical.choice, Quot.sound]

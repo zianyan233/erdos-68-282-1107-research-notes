@@ -1,0 +1,6 @@
+'Erdos1107.Flow.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flow.collision' depends on axioms: [propext, Quot.sound]
+'Erdos1107.Flow.rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flow.double_zero' depends on axioms: [propext, Quot.sound]
+'Erdos1107.Flow.square_form' depends on axioms: [propext, Quot.sound]
+'Erdos1107.Flow.at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

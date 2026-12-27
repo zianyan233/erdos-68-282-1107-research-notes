@@ -1,0 +1,75 @@
+Check.lean:12:7: error(lean.unknownIdentifier): Unknown identifier `modByMonic_add`
+Polynomial.add_modByMonic.{u} {R : Type u} [CommRing R] {q : R[X]} (p₁ p₂ : R[X]) : (p₁ + p₂) %ₘ q = p₁ %ₘ q + p₂ %ₘ q
+Check.lean:14:7: error(lean.unknownIdentifier): Unknown identifier `modByMonic_mul_left`
+Check.lean:15:7: error(lean.unknownIdentifier): Unknown identifier `modByMonic_mul_right`
+Polynomial.mul_modByMonic.{u} {R : Type u} [CommRing R] (p₁ p₂ q : R[X]) : p₁ * p₂ %ₘ q = p₁ %ₘ q * (p₂ %ₘ q) %ₘ q
+Check.lean:17:7: error(lean.unknownIdentifier): Unknown identifier `mul_modByMonic_left`
+Check.lean:18:7: error(lean.unknownIdentifier): Unknown identifier `mul_modByMonic_right`
+Polynomial.modByMonic_eq_zero_iff_dvd.{u} {R : Type u} [Ring R] {p q : R[X]} (hq : q.Monic) : p %ₘ q = 0 ↔ q ∣ p
+Polynomial.modByMonic_eq_self_iff.{u} {R : Type u} [Ring R] {p q : R[X]} [Nontrivial R] (hq : q.Monic) :
+  p %ₘ q = p ↔ p.degree < q.degree
+Polynomial.modByMonic_eq_sub_mul_div.{u} {R : Type u} [Ring R] (p q : R[X]) : p %ₘ q = p - q * (p /ₘ q)
+Polynomial.degree_modByMonic_lt.{u} {R : Type u} [Ring R] [Nontrivial R] (p : R[X]) {q : R[X]} (_hq : q.Monic) :
+  (p %ₘ q).degree < q.degree
+Polynomial.natDegree_modByMonic_lt.{u} {R : Type u} [Ring R] (p : R[X]) {q : R[X]} (hmq : q.Monic) (hq : q ≠ 1) :
+  (p %ₘ q).natDegree < q.natDegree
+Polynomial.natDegree_modByMonic_le.{u} {R : Type u} [Ring R] (p : R[X]) {g : R[X]} (hg : g.Monic) :
+  (p %ₘ g).natDegree ≤ g.natDegree
+Polynomial.Monic.def.{u} {R : Type u} [Semiring R] {p : R[X]} : p.Monic ↔ p.leadingCoeff = 1
+Polynomial.monic_X_pow_sub_C.{u_1} {R : Type u_1} [Ring R] (a : R) {n : ℕ} (h : n ≠ 0) : (X ^ n - C a).Monic
+Polynomial.natDegree_X_pow_sub_C.{u} {R : Type u} {n : ℕ} [Ring R] [Nontrivial R] (a : R) : (X ^ n - C a).natDegree = n
+Polynomial.monic_prod_of_monic.{u, y} {R : Type u} {ι : Type y} [CommSemiring R] (s : Finset ι) (f : ι → R[X])
+  (hs : ∀ i ∈ s, (f i).Monic) : (∏ i ∈ s, f i).Monic
+Polynomial.natDegree_prod_of_monic.{u, w} {R : Type u} {ι : Type w} (s : Finset ι) [CommSemiring R] (f : ι → R[X])
+  (h : ∀ i ∈ s, (f i).Monic) : (∏ i ∈ s, f i).natDegree = ∑ i ∈ s, (f i).natDegree
+Check.lean:30:7: error(lean.unknownIdentifier): Unknown constant `Polynomial.C_mul_modByMonic`
+Check.lean:31:7: error(lean.unknownIdentifier): Unknown constant `Polynomial.smul_modByMonic`
+Check.lean:32:7: error(lean.unknownIdentifier): Unknown constant `Polynomial.modByMonicHom`
+Check.lean:33:7: error(lean.unknownIdentifier): Unknown constant `Polynomial.eval_finset_sum`
+Check.lean:34:7: error(lean.unknownIdentifier): Unknown constant `Polynomial.eval_finset_prod`
+Check.lean:35:7: error(lean.unknownIdentifier): Unknown constant `Polynomial.eval_finsetProd`
+Polynomial.induction_on'.{u} {R : Type u} [Semiring R] {motive : R[X] → Prop} (p : R[X])
+  (add : ∀ (p q : R[X]), motive p → motive q → motive (p + q)) (monomial : ∀ (n : ℕ) (a : R), motive ((monomial n) a)) :
+  motive p
+Check.lean:37:7: error(lean.unknownIdentifier): Unknown constant `Polynomial.sum_range_C_mul_X_pow_eq`
+Polynomial.as_sum_range_C_mul_X_pow.{u} {R : Type u} [Semiring R] (p : R[X]) :
+  p = ∑ i ∈ range (p.natDegree + 1), C (p.coeff i) * X ^ i
+Polynomial.as_sum_range_C_mul_X_pow'.{u} {R : Type u} [Semiring R] (p : R[X]) {n : ℕ} (hn : p.natDegree < n) :
+  p = ∑ i ∈ range n, C (p.coeff i) * X ^ i
+Polynomial.eval_eq_sum_range.{u} {R : Type u} [Semiring R] {p : R[X]} (x : R) :
+  eval x p = ∑ i ∈ range (p.natDegree + 1), p.coeff i * x ^ i
+Polynomial.natDegree_mul_le.{u} {R : Type u} [Semiring R] {p q : R[X]} : (p * q).natDegree ≤ p.natDegree + q.natDegree
+Polynomial.natDegree_mul.{u} {R : Type u} [Semiring R] [NoZeroDivisors R] {p q : R[X]} (hp : p ≠ 0) (hq : q ≠ 0) :
+  (p * q).natDegree = p.natDegree + q.natDegree
+Polynomial.natDegree_sum_le_of_forall_le.{w, u_1} {ι : Type w} (s : Finset ι) {S : Type u_1} [Semiring S] {n : ℕ}
+  (f : ι → S[X]) (h : ∀ i ∈ s, (f i).natDegree ≤ n) : (∑ i ∈ s, f i).natDegree ≤ n
+Polynomial.eval_one.{u} {R : Type u} [Semiring R] {x : R} : eval x 1 = 1
+Polynomial.evalRingHom.{u} {R : Type u} [CommSemiring R] : R → R[X] →+* R
+Check.lean:46:7: error(lean.unknownIdentifier): Unknown constant `Polynomial.eq_of_modByMonic_eq_of_dvd_sub`
+Polynomial.eval₂_at_apply.{u, u_1} {R : Type u} [Semiring R] {p : R[X]} {S : Type u_1} [Semiring S] (f : R →+* S)
+  (r : R) : eval₂ f (f r) p = f (eval r p)
+Check.lean:48:7: error(lean.unknownIdentifier): Unknown constant `Polynomial.geom_sum₂_mul`
+geom_sum₂_mul.{u_1} {R : Type u_1} [CommRing R] (x y : R) (n : ℕ) :
+  (∑ i ∈ range n, x ^ i * y ^ (n - 1 - i)) * (x - y) = x ^ n - y ^ n
+Check.lean:50:7: error(lean.unknownIdentifier): Unknown identifier `mul_geom_sum₂`
+Finset.prod_erase_mul.{u_1, u_4} {ι : Type u_1} {M : Type u_4} [CommMonoid M] [DecidableEq ι] (s : Finset ι) (f : ι → M)
+  {a : ι} (h : a ∈ s) : (∏ x ∈ s.erase a, f x) * f a = ∏ x ∈ s, f x
+Finset.mul_prod_erase.{u_1, u_4} {ι : Type u_1} {M : Type u_4} [CommMonoid M] [DecidableEq ι] (s : Finset ι) (f : ι → M)
+  {a : ι} (h : a ∈ s) : f a * ∏ x ∈ s.erase a, f x = ∏ x ∈ s, f x
+Finset.dvd_prod_of_mem.{u_1, u_2} {ι : Type u_1} {M : Type u_2} [CommMonoid M] (f : ι → M) {a : ι} {s : Finset ι}
+  (ha : a ∈ s) : f a ∣ ∏ i ∈ s, f i
+Finset.dvd_sum.{u_1, u_4} {ι : Type u_1} {R : Type u_4} {s : Finset ι} [NonUnitalSemiring R] {f : ι → R} {a : R}
+  (h : ∀ i ∈ s, a ∣ f i) : a ∣ ∑ i ∈ s, f i
+Finset.prod_dvd_of_coprime.{u, v} {R : Type u} {I : Type v} [CommSemiring R] {z : R} {s : I → R} {t : Finset I}
+  (Hs : (↑t).Pairwise (Function.onFun IsCoprime s)) (Hs1 : ∀ i ∈ t, s i ∣ z) : ∏ x ∈ t, s x ∣ z
+Check.lean:56:7: error(lean.unknownIdentifier): Unknown constant `Matrix.det_one_add_replicateCol_mul_replicateRow`
+Check.lean:57:7: error(lean.unknownIdentifier): Unknown constant `Matrix.det_one_add_mul_comm`
+Check.lean:58:7: error(lean.unknownIdentifier): Unknown constant `Matrix.det_one_add_vecMulVec`
+Matrix.det_mul.{v, u_2} {n : Type u_2} [DecidableEq n] [Fintype n] {R : Type v} [CommRing R] (M N : Matrix n n R) :
+  (M * N).det = M.det * N.det
+Check.lean:60:7: error(lean.unknownIdentifier): Unknown constant `Matrix.det_ne_zero_iff`
+Matrix.mulVec_injective_iff.{u_1, u_4, u_5} {R : Type u_1} [CommSemiring R] {m : Type u_4} {n : Type u_5} [Fintype n]
+  {M : Matrix m n R} : Function.Injective M.mulVec ↔ LinearIndependent R M.col
+Matrix.mulVec_injective_iff_isUnit.{u, u_3} {m : Type u} [DecidableEq m] {K : Type u_3} [Field K] [Fintype m]
+  {A : Matrix m m K} : Function.Injective A.mulVec ↔ IsUnit A
+Check.lean:63:7: error(lean.unknownIdentifier): Unknown constant `Matrix.eq_zero_of_mulVec_eq_zero`

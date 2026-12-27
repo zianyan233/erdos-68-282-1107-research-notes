@@ -1,0 +1,101 @@
+{
+  "dependencies": {
+    "round35/r35-O/report.md": "7215c6a3f58f28e70d0df566809024b6e870db4b484393cf8ceb6a6a1cdbe0d7",
+    "round35/r35-X/report.md": "f03302249500783863f175fa91cfc3e79e2519bb29821e1fd524c6f3bead8480",
+    "round37/r37-X/report.md": "fceda3ce85c8ead834aa0cb27409489b34b272767b5b9b3df90beb72b746d388",
+    "round38/r38-O/report.md": "48660de900879234dcfd22e25336ba774027db35477669fb64a7141a22e02a50",
+    "round38/r38-X/lifting.md": "e7106870cfc010ff86f449bd2a8c35b11af4cd8efb27032cf60ee474144cef4a",
+    "round38/r38-X/report.md": "58404d6183a969e5f3f030f40febcc6593cd9c6f558ef1572160ca36c01bbcb3",
+    "../../math-sprint-20261215/sync-erdos282-square-greedy-notes/docs/THEORY_REPORT.md": "cd5a2e141efe8973a62f079e1ef0222b94a8d55c098d7c3259b7faee3b6d37f9"
+  },
+  "runs": [
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round37/r37-X/grid.py"
+      ],
+      "sha256": "e882af0db5eb1cd9f0442bbd48334d4f80fba4a76db6c71edd2c892636418ac2",
+      "stdout": "100003 328 4 Counter({'visits': 8919, 'overlap': 4664, 'grid crossing': 3333, 'following root exists': 3333})\n1000003 3114 4 Counter({'visits': 102918, 'overlap': 56346, 'grid crossing': 33333, 'following root exists': 33333})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round37/r37-X/words.py"
+      ],
+      "sha256": "44019c0211168fd320287721a5287f24ee0b50af52d34892b509daf6b223b8fc",
+      "stdout": "4 3 1 0.086643\n5 4 2 0.128755\n10 6 4 0.092103\n100 27 242 0.111445\n720 101 9373 0.118957\n1000 126 17285 0.119401\n10000 585 1337212 0.123162\n200000 4309 402377164 0.122786\nfinite max normalized load 0.288755\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round38/r38-O/payment.py"
+      ],
+      "sha256": "33d765556996fdffdd74c5b0c7251f4a7a112f3205b1bbce47d708334756f753",
+      "stdout": "Counter({'paying steps': 2505, 'full': 2436, 'partial': 69})\n4 mass after worst deletion 7/48 final exponent 17/24\n8 mass after worst deletion 127/768 final exponent 257/384\n16 mass after worst deletion 32767/196608 final exponent 65537/98304\n32 mass after worst deletion 2147483647/12884901888 final exponent 4294967297/6442450944\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round38/r38-O/threshold.py"
+      ],
+      "sha256": "12337078c7b87efd7b4f0be80e4fadd30b3ad27fd111a422762cb36535d17636",
+      "stdout": "log-scale thresholds OK\nP 1027243729 initial mass 674221625 stop mass 10007 losses 4 peak upper end 5458.65648\nP 1095912791 initial mass 134952125 stop mass 1375 losses 3 peak upper end 4.57075\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round38/r38-X/lift.py"
+      ],
+      "sha256": "b6254a66eeefd351b3d30b86865ea26904fb85ade06109476b4784d740b09e93",
+      "stdout": "degree 1 grid bits 408 normalized error 5.812155490621726e-13\ndegree 2 grid bits 612 normalized error 1.5499081308449845e-11\ndegree 3 grid bits 816 normalized error 4.339742767349663e-10\ndegree 4 grid bits 1020 normalized error 1.2498459251643579e-08\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round38/r38-redteam/audit_o.py"
+      ],
+      "sha256": "ffb306454d3ce416916791679b77ad781c853cf0cb564473add6bcb5021c25cd",
+      "stdout": "Counter({'stops': 58, 'two > cube root present': 10, 'above cap': 6, 'rare case': 4})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round38/r38-redteam/audit_lift.py"
+      ],
+      "sha256": "d9b059061bee7fd0d375ce8b14416623c06dc8e9a1d14f228218e91e277eeba2",
+      "stdout": "Counter({'translations': 800, 'derivatives': 480})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round38/r38-redteam/audit_grid.py"
+      ],
+      "sha256": "ea65eb4c75aeda4603c95a07d770a1b3d92617348895087832c86f6f8df7f3b8",
+      "stdout": "q 127 cells 37 3-offset bins seen 42\nq 256 cells 67 3-offset bins seen 15\nq 777 cells 179 3-offset bins seen 62\nq 1024 cells 251 3-offset bins seen 41\nq 1729 cells 423 3-offset bins seen 64\nq 4096 cells 900 3-offset bins seen 64\nq 6561 cells 1378 3-offset bins seen 64\nq 10007 cells 1989 3-offset bins seen 64\nq 23100 cells 4749 3-offset bins seen 64\nCounter({'crossing reduced': 14133, 'intervals': 9973, 'clipped or short': 6752, 'early nonordinary or small': 2141, 'ended before': 37})\n",
+      "stderr": "",
+      "exit": 0
+    }
+  ]
+}

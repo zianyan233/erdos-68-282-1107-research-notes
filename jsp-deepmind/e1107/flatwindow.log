@@ -1,0 +1,4 @@
+'Erdos1107.Flex.Flat.costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Flat.flat_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Flat.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Flat.small_sign' depends on axioms: [propext, Classical.choice, Quot.sound]

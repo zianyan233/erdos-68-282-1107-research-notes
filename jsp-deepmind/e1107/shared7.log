@@ -1,0 +1,2 @@
+'Erdos1107.Shared.rule7' depends on axioms: [propext]
+'Erdos1107.Shared.original7' depends on axioms: [propext, Classical.choice, Quot.sound]

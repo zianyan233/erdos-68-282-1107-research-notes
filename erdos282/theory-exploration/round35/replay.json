@@ -1,0 +1,77 @@
+{
+  "dependencies": {
+    "../../math-sprint-20261215/sync-erdos282-odd-greedy-notes/docs/THEORY_REPORT.md": "553579444fc17fc04d32c761e86b82498da5e1ca4c3be8166dbb0e54f32034d5",
+    "../../math-sprint-20261215/sync-erdos282-odd-greedy-notes/docs/R2_GROWTH.md": "1d598032f1a3df2e0dafd41425e4353a2d45d605b6a2d3a4bd85acd8ed5e3641",
+    "round34/r34-X/report.md": "0d48d06399d93c15e773f2a9300f97d79270276dc06ffd8672b9e605aa1630cc",
+    "round35/r35-O/report.md": "7215c6a3f58f28e70d0df566809024b6e870db4b484393cf8ceb6a6a1cdbe0d7",
+    "round35/r35-X/report.md": "f03302249500783863f175fa91cfc3e79e2519bb29821e1fd524c6f3bead8480"
+  },
+  "runs": [
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round34/r34-X/change.py"
+      ],
+      "sha256": "1918c823579a8a31f9a2090b9571399a7bf51c8fd4d89127109b3d22fb3f49c0",
+      "stdout": "Counter({'total': 24387, 'small': 668})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round34/r34-X/scales.py"
+      ],
+      "sha256": "edbc16b74a081aa3c924dba3d2d05f3276d84e04e21bdcf5370cdc7f0a388ce8",
+      "stdout": "PASS Counter({'pairs': 55200, 'overlap': 6977, 'small numerator': 3295, 'zero': 22})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round35/r35-O/suffix.py"
+      ],
+      "sha256": "f98042cf45169db0660752150a37e6e9e3add9cee83948c8bc4cb7cf36a36c23",
+      "stdout": "if first cofactor 3 and g=3: c between 657/2000 200000000/218562219\nc 1 relaxed options []\nc 19/20 relaxed options []\nc 9/10 relaxed options [(3, 5)]\nc 3/4 relaxed options [(3, 5)]\nc 1/2 relaxed options [(3, 5), (3, 7)]\nc 1/3 relaxed options [(3, 5), (3, 7), (3, 11), (3, 13)]\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round35/r35-X/linear.py"
+      ],
+      "sha256": "511249891e1dcf490cd0eddadc4a88f907ba00cef03525b545bdc5db5087e6d8",
+      "stdout": "Counter({'heads': 14096, 'large k gcd': 745, 'large z gcd': 161, 'second zero': 61})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round35/r35-redteam/audit_o.py"
+      ],
+      "sha256": "91a8c2b211d32b33cd8331a021ec2852639a2e774b528ee3b89dca4d51debc24",
+      "stdout": "CRT by orientation type [2881, 1397]\nactual reductions 34272\ncofactor-only limiting relaxation persists through 499\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round35/r35-redteam/audit_x.py"
+      ],
+      "sha256": "36fa89a472c081653df00af7195dceed5eb5a0f04ebf5fa9d5a69580a8a6345b",
+      "stdout": "Counter({'tests': 84542, 'large d': 7726, 'overlap': 2746, 'zero': 72})\nexponent endpoints OK\n",
+      "stderr": "",
+      "exit": 0
+    }
+  ]
+}

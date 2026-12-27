@@ -1,0 +1,30 @@
+mixed samples 17909
+square hits P k count 64 0 1
+square hits P k count 64 1 1
+square hits P k count 64 3 5
+square hits P k count 64 5 1
+square hits P k count 256 0 1
+square hits P k count 256 1 2
+square hits P k count 256 3 2
+square hits P k count 256 5 2
+square hits P k count 1024 0 1
+square hits P k count 1024 1 0
+square hits P k count 1024 3 1
+square hits P k count 1024 5 3
+square hits P k count 4096 0 1
+square hits P k count 4096 1 1
+square hits P k count 4096 3 3
+square hits P k count 4096 5 1
+n m log(lcm,U.den,D)/s 200 4 2.337164 2.337164 1.337164
+n m log(lcm,U.den,D)/s 350 5 2.356877 2.353505 1.356877
+Traceback (most recent call last):
+  File "$HOME/Documents/Codex/2026-12-22/https-github-com-zianyan233-erdos282-odd/work/jsp-deepmind/e68/arc.py", line 75, in <module>
+    for j in (set([m,int(sqrt(n)),min(8,n//2)]) if n<=150 else [m]):
+                   ^^^^^^^^^^
+  File "$HOME/Documents/Codex/2026-12-22/https-github-com-zianyan233-erdos282-odd/work/jsp-deepmind/e68/arc.py", line 39, in fcalc
+    K[j]=k-1
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/fractions.py", line 699, in forward
+    return monomorphic_operator(a, b)
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/fractions.py", line 798, in _add
+    g = math.gcd(da, db)
+KeyboardInterrupt

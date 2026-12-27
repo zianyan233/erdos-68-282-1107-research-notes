@@ -1,0 +1,79 @@
+[
+  {
+    "cmd": [
+      "/opt/homebrew/opt/python@3.15/bin/python3.15",
+      "-B",
+      "round13/r13-X/verify_r13_x.py"
+    ],
+    "sha256": "a214c345cef7c93bd7411f0668bdfb3b5b4f3cfca40e550b219454f3a991ea8e",
+    "stdout": "cells [('double', 208), ('end', 1335), ('gap', 771), ('gcd', 49353), ('pell', 302), ('repeat', 82), ('sharp', 2), ('sq', 3080), ('strict', 50148)]\npower ratios [(1, 1), (2, 1), (3, 2), (4, 3)] witnesses [(24, 2), (16, 2), (2385, 12), (140, 5)]\nodd exits 49 192 exit 3145168096063177073439746\nexit factor tests 1960\nrefill (h,D,V,dyadic price) [(3, 1360149, 28906332847, 3), (4, 44884917, 7869749117566, 6), (6, 365164422987, 32554945267438636231, 15), (8, 362314186440885, 2003045191899419799554437, 28)]\nX12 + [(1, 2), (1, 3), (2, 4), (3, 4)]\nreturn 5355 K6 orders [1, 3, 2] bits n23/M24/V24 152821 458268 458077\nreturn 472 lifts [38, 2518, 2637414, 38]\nstop index (9 = survived 9) [(0, 25), (1, 19), (2, 12), (3, 7), (4, 1), (9, 6441)]\nsharp 8 roots [8, 16, 64] post [17, 1, 0]\nsharp 12 roots [12, 29, 246, 4588] post [25, 289, 1393, 460921]\nsharp 120 roots [120, 928, 31040, 20253600] post [241, 181, 4, 0]\nguard fails [(13, 162, [2]), (63, 1134, [2]), (518, 810, [2, 7]), (60606, 81, [])]\nfixed (50, 50) guard misses [] changes 24 bits n23/M24/V24 27478 82339 82241\nfixed (144, 169) guard misses [0, 1, 2, 3] changes 22 bits n23/M24/V24 40029 120022 119958\n[EXACT COMPUTATION] R13-X PASS\n",
+    "stderr": "",
+    "exit": 0
+  },
+  {
+    "cmd": [
+      "/opt/homebrew/opt/python@3.15/bin/python3.15",
+      "-B",
+      "round14/r14-closeout/verify_character.py"
+    ],
+    "sha256": "83bfd0684d977a2c0e21d9721392bd455d53951ab7dc667ba42e588eddbe8816",
+    "stdout": "unit image: 169 vertices: 64 edges: 256\npaired edges: [5960, 602, 348, 304, 256] all source vertices diagonal by round 3\nPASS: 7 equal projected labels force identical central six-symbol state.\n",
+    "stderr": "",
+    "exit": 0
+  },
+  {
+    "cmd": [
+      "/opt/homebrew/opt/python@3.15/bin/python3.15",
+      "-B",
+      "round15/r15-X/verify.py"
+    ],
+    "sha256": "471f7e7bd99305de95d65c249466193534c7b32411ad20831fcc5143b6b07786",
+    "stdout": "fixed reset: [30, 494, 10, 794, 1546, 10, 42474]\nhistories, ABA ledger checks, noncoprime overlaps: 13081 712 1279\nbinary no-triple words: 1220\nPASS: finite arithmetic, history inequalities, pattern indices, constant slack\n",
+    "stderr": "",
+    "exit": 0
+  },
+  {
+    "cmd": [
+      "/opt/homebrew/opt/python@3.15/bin/python3.15",
+      "-B",
+      "round15/r15-O/verify.py"
+    ],
+    "sha256": "adc072a7e78556ba6c0921ec5744ba39c1c3730402b36382dedfdf6ca1d19069",
+    "stdout": "7 digits, shifts 1,2,3; pair counts: [670956, 61120, 20636, 12396, 9416, 8496, 8226]\nPASS: off-diagonal states 26 edges 34 ; no crossing or triangle\n",
+    "stderr": "",
+    "exit": 0
+  },
+  {
+    "cmd": [
+      "/opt/homebrew/opt/python@3.15/bin/python3.15",
+      "-B",
+      "round15/r15-O/mark.py"
+    ],
+    "sha256": "5c1cba5cdbb6137850d346bdcbad18b7fd711598753785067a031252276dce65",
+    "stdout": "s 1 two tags [3, 2]\ns 2 two tags [3, 2]\ns 3 two tags [3, 2]\nmarks (row,s,target,p,f): [(4, 1, 5, 29, 84), (4, 2, 13, 71, 65), (4, 3, 97, 73, 63), (12, 1, 0, 179, 169)] seed bits 2609\nPASS: 32 ordinary rows and four exact marked contributions\n",
+    "stderr": "",
+    "exit": 0
+  },
+  {
+    "cmd": [
+      "/opt/homebrew/opt/python@3.15/bin/python3.15",
+      "-B",
+      "round15/r15-redteam/audit_x.py"
+    ],
+    "sha256": "0d608374c33fa9eb0920653882915593a104831ba06dad50e358693c3d9d5037",
+    "stdout": "PASS: 5 relaxed contradictions; dropping the second bound leaves a feasible system\nfalse raw disjoint charge : seed 12 2 later change 1 lifts [2, 2, 14]\nfalse exact directional coprimality : seed 12 2 later change 1 lifts [2, 2, 14]\n",
+    "stderr": "",
+    "exit": 0
+  },
+  {
+    "cmd": [
+      "/opt/homebrew/opt/python@3.15/bin/python3.15",
+      "-B",
+      "round15/r15-redteam/audit_o.py"
+    ],
+    "sha256": "5733760cf22c8daf0e566a03c6bf0f291345dcf6106b1a7487b565fffaed991a",
+    "stdout": "PASS: inverse disks + coset masks + degree peeling: 2074 states, 8226 edges; no crossing/triangle\nnegative control: two distinct constant lap addresses, same tags: [10, 10, 10]\n",
+    "stderr": "",
+    "exit": 0
+  }
+]

@@ -1,0 +1,4 @@
+'Erdos1107.Flex.trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.exponent_top' depends on axioms: [propext, Quot.sound]
+'Erdos1107.Flex.smooth_fifth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.smooth_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]

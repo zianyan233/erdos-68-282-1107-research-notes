@@ -1,0 +1,4 @@
+'E68.Bins.load' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bins.level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bins.construct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bins.original' depends on axioms: [propext, Classical.choice, Quot.sound]

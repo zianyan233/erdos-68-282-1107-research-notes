@@ -1,0 +1,4 @@
+'E68.Orbit.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Orbit.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Orbit.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Orbit.error' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'E68.Part.weight_drop' depends on axioms: [propext, choice, Quot.sound]
+'E68.Part.step' depends on axioms: [propext, choice, Quot.sound]
+'E68.Part.descend' depends on axioms: [propext, choice, Quot.sound]

@@ -1,0 +1,2 @@
+'E68.Differences.stat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Differences.one_digit' depends on axioms: [propext, Classical.choice, Quot.sound]

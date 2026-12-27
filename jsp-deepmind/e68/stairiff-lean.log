@@ -1,0 +1,4 @@
+'E68.Stair.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Stair.ofMiss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Stair.missRat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Stair.erdos68_iff_stair' depends on axioms: [propext, Classical.choice, Quot.sound]

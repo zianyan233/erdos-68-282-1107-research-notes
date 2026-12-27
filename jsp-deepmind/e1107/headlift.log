@@ -1,0 +1,3 @@
+'Erdos1107.Heads.choose_j' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Heads.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Heads.family' depends on axioms: [propext, Classical.choice, Quot.sound]

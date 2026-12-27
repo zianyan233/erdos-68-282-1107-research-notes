@@ -1,0 +1,4 @@
+'Erdos1107.Fibre.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Fibre.rare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Fibre.inverse_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Fibre.forward_mass' depends on axioms: [propext, Classical.choice, Quot.sound]

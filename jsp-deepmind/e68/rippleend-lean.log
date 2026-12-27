@@ -1,0 +1,2 @@
+'E68.Ripple.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Ripple.reached' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+Z7 integer cyclotomic division r=1..8, cases, monomials 72 79092
+Z3 exhaustive boxes; checked, all zero fibers 26484 82
+P(0)=0: zero r-th layer r=1..9
+fixed m=1: P=X_2^k,D=2^k,Q=0,C=S<2 regardless of k
+distinct monomials same evaluation: X4=X2^2 X3

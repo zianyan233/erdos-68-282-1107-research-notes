@@ -1,0 +1,3 @@
+'E68.Bands.represented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bands.twoResidues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bands.twoJumps' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'E68.Sparse.thinSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Sparse.band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Sparse.countBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Sparse.zeroDensity' depends on axioms: [propext, Classical.choice, Quot.sound]

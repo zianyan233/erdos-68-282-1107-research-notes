@@ -1,0 +1,4 @@
+'Erdos1107.QuadraticCut.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.QuadraticCut.whole_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.QuadraticCut.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.QuadraticCut.shift_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

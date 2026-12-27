@@ -1,0 +1,4 @@
+'E68.Mirror.Digits.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mirror.Digits.perturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mirror.Digits.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mirror.Digits.image' depends on axioms: [propext, Classical.choice, Quot.sound]

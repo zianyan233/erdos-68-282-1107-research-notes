@@ -1,0 +1,3 @@
+'Erdos1107.Pivot.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Pivot.injective_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Pivot.pivot_missing' depends on axioms: [propext, Classical.choice, Quot.sound]

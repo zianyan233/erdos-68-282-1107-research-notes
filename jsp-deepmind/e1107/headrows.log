@@ -1,0 +1,4 @@
+'Erdos1107.Heads.plus_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Heads.head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Heads.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Heads.two_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'E68.Crown.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Crown.free' depends on axioms: [propext, Classical.choice, Quot.sound]

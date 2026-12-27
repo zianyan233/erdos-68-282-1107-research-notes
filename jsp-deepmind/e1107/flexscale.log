@@ -1,0 +1,4 @@
+'Erdos1107.Flex.choose_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.scale_facts' depends on axioms: [propext, Quot.sound]
+'Erdos1107.Flex.seed_size' depends on axioms: [propext, Quot.sound]
+'Erdos1107.Flex.window_size' depends on axioms: [propext]

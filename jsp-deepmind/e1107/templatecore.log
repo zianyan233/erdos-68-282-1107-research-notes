@@ -1,0 +1,3 @@
+'Erdos1107.Template.realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Template.hits_from_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Template.enlarge' depends on axioms: [propext, Classical.choice, Quot.sound]

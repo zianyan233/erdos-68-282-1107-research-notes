@@ -1,0 +1,3 @@
+'Erdos1107.Ray.evenMid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Ray.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Ray.noPair' depends on axioms: [propext, Classical.choice, Quot.sound]

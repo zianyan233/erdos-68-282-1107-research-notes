@@ -1,0 +1,2 @@
+'E68.Coupled.flow_deg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Coupled.good.flow_closed' depends on axioms: [propext, Classical.choice, Quot.sound]

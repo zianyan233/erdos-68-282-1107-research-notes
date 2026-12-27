@@ -1,0 +1,5 @@
+'Erdos1107.Descent.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Descent.get_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Descent.from_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Descent.amplification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Descent.original_of_lift' depends on axioms: [propext, Classical.choice, Quot.sound]

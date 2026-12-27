@@ -1,0 +1,2 @@
+'E68.Fiber.up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Fiber.room' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'Erdos1107.Moving.step' depends on axioms: [propext, Quot.sound]
+'Erdos1107.Moving.homogeneous' depends on axioms: [propext, Quot.sound]
+'Erdos1107.Moving.congrJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Moving.three_return' depends on axioms: [propext, Classical.choice, Quot.sound]

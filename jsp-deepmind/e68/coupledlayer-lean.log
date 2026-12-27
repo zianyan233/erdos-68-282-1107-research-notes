@@ -1,0 +1,2 @@
+'E68.Coupled.rot_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Coupled.solves_G' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,65 @@
+[
+  {
+    "command": "python3 -B theory-exploration/round14/r14-F/verify_r14_f.py",
+    "sha256": "29d7cf2350c9265358de5aa42ab674c91a0956dc007889b51d2413556251a149",
+    "exit": 0,
+    "stdout": "signs: pair, parity lengths 3..8; Fourier weight vectors: 754\nlocal tables: 64 dyadic cases; 276 odd prime pairs\ngrid: strict edges, double changes, negative norms, P=1 changes: 7578 7023 192 27\nlinked (D,U,Z,W): [(3381, 23, 46, 10571306), (147, 23, 2123, 62003), (4326, 14, 847, 28931231), (8385, 15, 6, 1689837), (23, 119, 110, 29), (18, 39, 183, 69951), (19, 87, 2039, 45535)]\nforbidden splice: 10 -> 6 -> 15, actual 2; five-cut 3-orders: [0, 0, 1, 0, 0]\nunlinked: rank 9; endpoint exponent <= 1/64; kernels: [2, 7, 3, 107, 427, 1707, 6827, 27307, 109227]\nP=1 linked (j,b,n bits,m bits): [(1, 23716, 453, 849), (2, 8266846, 1661, 3190), (3, 706790896, 3567, 6991), (4, 141535210201, 6292, 12371)]\nOdd (13 residues, quotient denominator, row-2 fee): [([11, 1, 11, 10, 9, 8, 1, 5], 1, 1), ([0, 0, 0, 0, 0, 0, 0, 0], 13, 13)]\n[EXACT COMPUTATION] R14-F PASS (finite checks only)\n",
+    "stderr": ""
+  },
+  {
+    "command": "python3 -B theory-exploration/round14/r14-O/verify_r14_o.py",
+    "sha256": "73259628ccf9031be340df0fda3ed9811757ae9ebe8b41a1bb352f58718675c0",
+    "exit": 0,
+    "stdout": "P first: continue/capture/fail = 2/4/7 at both phases; max lag = 5\nO2: shared exterior 127^1; P/unit C mod 2197 [1, 743]\nO1: pair digits [87536, 2892, 0] absolute children [17808862127330701, 63081551245]\nO1: lap carry bits 8305 mod 1000003 155096 rotation length 2197\nO2: cube states [126, 838, 971, 1215, 1348, 2060, 2190, 2193] cores [(678, 1), (1276, 1), (2030, 1), (2056, 3), (2108, 1)]\nO3: bounded 8 exact rows; seed bits 2466 private primes 80 largest 1693\nO3: rising 8 exact rows; seed bits 2449 private primes 80 largest 1657\nO3: fee-adjusted congruences 5646 nonunit steps 1745\n197: enter, move, hold, return verified; finite checks only\n",
+    "stderr": ""
+  },
+  {
+    "command": "python3 -B theory-exploration/round14/r14-X/verify_r14_x.py",
+    "sha256": "e59338610221be8bee19f57c29d8ab3a4b472a7cee541759385befef07b50f35",
+    "exit": 0,
+    "stdout": "X4 square strict/end/sharp-grid 46398 3558 499\nX4 near +1 / -1 Pell 48 336\nX4 aligned D/R/exits 2863 316 3015\nX3 Pell S samples 105\nX3 S 2385 52 1/2 [12, 3, 2, 8052377, 13667206980786848]\nX3 S 5630366 576 2/3 [2583, 287, 574, 574, 574]\nX3 S 15912 50 2/5 [975, 39, 3, 3, 3]\nX3 shifted-square certificates 16 primes [11, 13, 19, 3, 13, 11, 19, 13, 29, 19, 11, 11, 17, 31, 11, 19]\nX2 distances 1/2/3 tested [8801, 8734, 8714] matches [267, 262, 137]\nX2 return [203, 7, 203] J 1\nX2 return [3, 11, 211, 3675] J 85\nX2 adjacent ratios [(1, 1), (2, 1), (3, 2), (4, 3)]\nX5 scan B=30 peak>300 [(56, 30, [2, 5])]\nX5 seed 56 30 n g t U M+ v2 Q+ K+ factors(t)\n  11 1 11 494 616 3 56 1 [11]\n  28 28 1 10 616 3 56 28 []\n  195 1 195 794 120120 3 56 28 [3, 5, 13]\n  4263 21 203 1546 24384360 3 168 196 [7, 29]\n  620165 13195 47 10 1146064920 3 316680 1372 [47]\nX5 seed 95 81 n g t U M+ v2 Q+ K+ factors(t)\n  11 1 11 776 1045 0 95 1 [11]\n  38 19 2 79 2090 1 95 19 [2]\n  236 2 118 7971 246620 2 190 19 [2, 59]\n  2763 1 2763 30536699 681411060 2 190 19 [3, 3, 307]\n  123310 123310 1 23 681411060 2 123310 3610 []\nX5 seed 5355 43 n g t U M+ v2 Q+ K+ factors(t)\n  817 1 817 26002 4375035 0 5355 1 [19, 43]\n  27132 6783 4 7 17500140 2 101745 357 [2, 2]\nX5 seed 472 38 n g t U M+ v2 Q+ K+ factors(t)\n  77 1 77 2518 36344 3 472 1 [7, 11]\n  725 1 725 2637414 26349400 3 472 1 [5, 5, 29]\n  16225 16225 1 38 26349400 3 129800 59 []\nX5 5355 exit 103082258168984955935720010719767 K6 orders 2,19,43 [1, 3, 2]\nX5 reset next lifts [42474, 37617902, 1468582]\nX5 D=31 first unblocked (10001=censored) [11, 11, 59, 59, 299, 299, 299, 299, 299, 4259, 4259, 4259, 4259, 4259, 4259, 2771, 4259, 10001, 4259, 4259]\nX5 guard failures [(10, 199, 10), (37, 12331, 370), (170, 10, 37)] [1403, 8291, 10, 1, 0]\nX5 three-row record counts [(2, 1, 0)]\n[EXACT COMPUTATION] R14-X PASS (finite controls only)\n",
+    "stderr": ""
+  },
+  {
+    "command": "python3 -B theory-exploration/round14/r14-closeout/verify_character.py",
+    "sha256": "83bfd0684d977a2c0e21d9721392bd455d53951ab7dc667ba42e588eddbe8816",
+    "exit": 0,
+    "stdout": "unit image: 169 vertices: 64 edges: 256\npaired edges: [5960, 602, 348, 304, 256] all source vertices diagonal by round 3\nPASS: 7 equal projected labels force identical central six-symbol state.\n",
+    "stderr": ""
+  },
+  {
+    "command": "python3 -B theory-exploration/round14/r14-closeout/verify_decoder.py",
+    "sha256": "4f3defff276cbe75dcadf3f820e7309476d7e60a5014cd2b1199413223c6e7c1",
+    "exit": 0,
+    "stdout": "32 states, 128 edges; paired edge counts: [1414, 214, 170, 128]\nPASS: every surviving paired edge is diagonal; center forced by 7 unit labels.\nNo inference of existence or impossibility of an ordinary U orbit.\n",
+    "stderr": ""
+  },
+  {
+    "command": "python3 -B theory-exploration/round14/r14-closeout/verify_r14_f.py",
+    "sha256": "c1ffd8b2557072d471705fb486b5c673df931be3c47c4779b19ece009773bd24",
+    "exit": 0,
+    "stdout": "signs: pair, parity lengths 3..8; Fourier weight vectors: 754\nlocal tables: 64 dyadic cases; 276 odd prime pairs\ngrid: strict edges, double changes, negative norms, P=1 changes: 7578 7023 192 27\nlinked (D,U,Z,W): [(3381, 23, 46, 10571306), (147, 23, 2123, 62003), (4326, 14, 847, 28931231), (8385, 15, 6, 1689837), (23, 119, 110, 29), (18, 39, 183, 69951), (19, 87, 2039, 45535)]\nforbidden splice: 10 -> 6 -> 15, actual 2; five-cut 3-orders: [0, 0, 1, 0, 0]\nunlinked: rank 9; endpoint exponent <= 1/64; kernels: [2, 7, 3, 107, 427, 1707, 6827, 27307, 109227]\nP=1 linked (j,b,n bits,m bits): [(1, 23716, 453, 849), (2, 8266846, 1661, 3190), (3, 706790896, 3567, 6991), (4, 141535210201, 6292, 12371)]\nOdd (13 residues, quotient denominator, row-2 fee): [([11, 1, 11, 10, 9, 8, 1, 5], 1, 1), ([0, 0, 0, 0, 0, 0, 0, 0], 13, 13)]\n[EXACT COMPUTATION] R14-F PASS (finite checks only)\n",
+    "stderr": ""
+  },
+  {
+    "command": "python3 -B theory-exploration/round14/r14-redteam/verify_r14_rt_f.py",
+    "sha256": "6190946dcfa25d0e322cf97e93d226041a0316fbea002dda07ef69175728b393",
+    "exit": 0,
+    "stdout": "author: pinned; stdout exact; stderr empty; functions 22/22; missed statement lines [11, 359]\nauthor: first/second endpoint skips 224/227; shared/new triangle hits 3/3\nembeddings: printed tables, annihilators, equality and shifts; weight cases 4762\nlocal: primitive conics 1264 (64 dyadic); signed product tests 4096; reciprocity pairs 435\nresidual grid: strict, double changes, negative, P=1 [7578, 7023, 192, 27] ; transport strata 8\nelimination: 7 three-step determinants + joint norms; endpoint 8,16,48 -> 336; rational D=0\nnegative controls: both filter columns active; bad factors 2,3; splice 15 != 2; 16 subsets rejected\nlinked P=1: four sizes exact + j=5 + fresh pivots (11,13,19)\ntwo growing LCMs: a=1,2 rejected; a=3..8 independent, P=3 and P_L=n\nunlinked: 511 nonsquare products; eight light edges; seven failed joins\nOdd: both symbol laps pass; row-2 fees and reduced denominators 1 vs 13\nR14-RT-F PASS (finite checks; endpoint qualification required)\n",
+    "stderr": ""
+  },
+  {
+    "command": "python3 -B theory-exploration/round14/r14-redteam/verify_r14_rt_o.py",
+    "sha256": "76d4112fe7f47090bd1335f610c5dd4cccefcc22ec6891364268b1d8adfb7de3",
+    "exit": 0,
+    "stdout": "Charts: 13 forks 2/4/7 twice, 11 singular exits {7}, dyadic disks OK\nP: 8 phases; delayed forks through 40; w=1 transient; shifts through 2197 OK\nU: 8 states / 32 realized edges / 2028 units; cycle-to-cycle cores [678, 1276, 2030, 2056, 2108]\nEdge orders (3 means >=3): [16, 8, 4, 4]\nO2: both 127^1 replays, full exterior extraction; critical primes <400 [43, 269]\nO1: 124 CRT centers; both carry orders; 100 signed lap tests; rotation 2197 OK\nO3: fee windows 6455 negative controls {'extra': (2, 11, 0, 1), 'fee': (2, 11, 2, 4)}\n197: switch incl. depth one; waits 0,1,2,197,10000; wrong-offset control OK\nAuthor trace: functions 17 assert lines 67 only guard may be unhit\nFresh defect-zero prefixes: 2 x 4 rows; whole-product overlaps divide 2\nAuthor stdout exact; both seeds rechecked, 160 private primes; repeated 2 in D1,D3,D5,D7\nPASS: finite checks only; no infinite ordinary orbit inferred.\n",
+    "stderr": ""
+  },
+  {
+    "command": "python3 -B theory-exploration/round14/r14-redteam/verify_r14_rt_x.py",
+    "sha256": "6b1a7af152ef61ad8d9d0ec4b8c74fa3cad2951cd22f0d2731e5cd6b85da750f",
+    "exit": 0,
+    "stdout": "X4 square strict/end/n=1: 49553 3647 2415 integral exits: 3363\nX3 Pell prefixes: 128 explicit S: 3 direct polynomial certificates: 16\nX2 distances 1-5: [8801, 8734, 8714, 8709, 8709] same class: [267, 262, 137, 43, 12]\nX2 ramified 2,3 / rational / absorption / wrong reverse bound: checked\nX1 finite S/A/B/C priority: [7735, 6552, 1560, 960] sparse revisit control: checked\nX5 unique hit: [(56, 30, [2, 5])] lifts: [30, 494, 10, 794, 1546, 10, 42474]\nX5 guard: 20 cuts, step 15->16: [4259, 2771] step 18 capped; both failures replayed\nSubject coverage: functions 24 assert starts 65 unreached statement starts [410]\nSubject stdout: 38 lines identical; stderr empty\nR14-RT-X PASS (finite checks only)\n",
+    "stderr": ""
+  }
+]

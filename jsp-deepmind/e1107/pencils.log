@@ -1,0 +1,4 @@
+'Erdos1107.Pencils.pencil' depends on axioms: [propext, Quot.sound]
+'Erdos1107.Pencils.positive_ap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Pencils.twist' depends on axioms: [propext, Quot.sound]
+'Erdos1107.Pencils.quotient_interval' depends on axioms: [propext, Classical.choice, Quot.sound]

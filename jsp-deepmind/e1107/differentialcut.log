@@ -1,0 +1,4 @@
+'Erdos1107.Top.partial_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Top.partial_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Top.gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Top.powers' depends on axioms: [propext, Classical.choice, Quot.sound]

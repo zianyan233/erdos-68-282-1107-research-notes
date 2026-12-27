@@ -1,0 +1,4 @@
+'Erdos1107.Quadrature.Example.pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Quadrature.Example.c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Quadrature.Example.any_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Quadrature.Example.all_large' depends on axioms: [propext, Classical.choice, Quot.sound]

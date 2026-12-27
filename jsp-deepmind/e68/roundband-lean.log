@@ -1,0 +1,4 @@
+'E68.Squares.before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Squares.after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Squares.band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Squares.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]

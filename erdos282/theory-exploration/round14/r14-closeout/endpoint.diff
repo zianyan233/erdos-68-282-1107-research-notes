@@ -1,0 +1,33 @@
+--- a/verify_r14_f.py
++++ b/verify_r14_f.py
+@@ -276,6 +276,15 @@
+         denom *= n*n
+-        z = step(L, U)[2]
++        nxt = step(L, U)
++        if nxt is None:
++            # The next affordable root is exact, not a fourth strict debit.
++            z = isqrt(L*L//U)
++            assert z*z*U == L*L and r is rows[-1]
++        else:
++            z = nxt[2]
+         val = scale*(z*z-F(L*L, U))**degree
+         raw = denom*((1-X0*prefix)*z*z-X0)
+-        assert raw > 0 and val == raw**degree
++        if nxt is None:
++            assert raw == val == 0
++        else:
++            assert raw > 0 and val == raw**degree
+     assert degree == 8
+@@ -284,2 +293,12 @@
+ def chains():
++    # R14-RT-F §3.2: the three strict inputs do not ensure a strict evaluation.
++    rows = []
++    M, V = 336, 2255
++    for root in (8, 16, 48):
++        r = step(M, V)
++        assert r is not None and r[2] == root
++        rows.append(r)
++        M, V = r[-2:]
++    assert (M, V) == (336, 1) and step(M, V) is None
++    unroll(rows)
+     data = []

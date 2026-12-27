@@ -1,0 +1,3 @@
+'Erdos1107.Twist.preserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Twist.scale' depends on axioms: [propext, Quot.sound]
+'Erdos1107.Twist.advance' depends on axioms: [propext, Classical.choice, Quot.sound]

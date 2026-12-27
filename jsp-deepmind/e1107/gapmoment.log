@@ -1,0 +1,7 @@
+'Erdos1107.GapMoment.interp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.GapMoment.full_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.GapMoment.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.GapMoment.tiny_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.GapMoment.two_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.GapMoment.heavy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.GapMoment.strict_heavy' depends on axioms: [propext, Classical.choice, Quot.sound]

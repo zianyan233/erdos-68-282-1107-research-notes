@@ -1,0 +1,2 @@
+'E68.Phase.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Phase.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]

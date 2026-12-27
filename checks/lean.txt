@@ -1,0 +1,5 @@
+'ErdosCriteria.refuteOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosCriteria.refuteSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosCriteria.refuteFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosCriteria.series_of_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosCriteria.square_of_finite_survivors' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'Erdos1107.Flex.Contact.lift_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Contact.pick' depends on axioms: [propext, Classical.choice, Quot.sound]

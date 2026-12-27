@@ -1,0 +1,3 @@
+'Erdos1107.Contact.simple_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Contact.reduce_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Contact.zero_roots' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'E68.Grouped.tmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Grouped.distance' depends on axioms: [propext, Classical.choice, Quot.sound]

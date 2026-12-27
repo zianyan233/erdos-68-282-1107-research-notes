@@ -1,0 +1,5 @@
+'Erdos1107.Cloud.norm_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Cloud.row_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Cloud.norm_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Cloud.row_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Cloud.row_split' depends on axioms: [propext, Classical.choice, Quot.sound]

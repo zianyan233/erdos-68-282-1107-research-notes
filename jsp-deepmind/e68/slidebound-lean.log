@@ -1,0 +1,2 @@
+'E68.Slide.joint_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Slide.bound.lower' depends on axioms: [propext, Classical.choice, Quot.sound]

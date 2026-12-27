@@ -1,0 +1,5 @@
+'Erdos1107.Surface.penalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Surface.decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Surface.two_groups' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Surface.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Surface.balance_rat' depends on axioms: [propext, Classical.choice, Quot.sound]

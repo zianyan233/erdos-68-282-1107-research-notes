@@ -1,0 +1,7 @@
+'Erdos1107.Flex.Mixed.cube_new' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Mixed.step_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Mixed.tame_twists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Mixed.mixed_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Mixed.mixed_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Mixed.absorbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Mixed.mixed_seed' depends on axioms: [propext, Classical.choice, Quot.sound]

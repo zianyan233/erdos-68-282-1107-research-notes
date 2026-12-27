@@ -1,0 +1,4 @@
+'E68.Strict.rational_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Strict.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Strict.represent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Strict.first' depends on axioms: [propext, Classical.choice, Quot.sound]

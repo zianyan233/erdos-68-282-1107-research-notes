@@ -1,0 +1,82 @@
+{
+  "dependencies": {},
+  "runs": [
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round28/r28-redteam/audit_x.py"
+      ],
+      "sha256": "0d3c976d5eb02825b059d1ae8c4fe849a16f0c082fad4e31e43216c980609b6b",
+      "stdout": "PASS actual strict rational samples [('DD', 4387), ('after D, nonzero', 132), ('after D, zero', 12), ('cubic collision', 42), ('cubic plain', 3612), ('quintic plain', 2754)]\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round30/r30-O/badsigns.py"
+      ],
+      "sha256": "6ea37b6c67698f5bf244fe25d9a63eb0d23ea204df77d5e920cef7b224870275",
+      "stdout": "11 0 [2, 9] D zero True characters [0, 1, 10]\n11 1 [6] D zero False characters [10]\n11 2 [4, 5] D zero True characters [0, 1, 10]\n11 3 [7] D zero False characters [10]\n11 4 [9] D zero False characters [10]\n11 5 [3] D zero False characters [1]\n11 6 [1, 3, 6, 8, 10] D zero True characters [0, 1, 10]\n11 7 [4, 6, 10] D zero True characters [0, 1, 10]\n13 0 [4, 11] D zero True characters [0, 12]\n13 1 [1] D zero False characters [12]\n13 2 [11] D zero False characters [1]\n13 3 [10] D zero False characters [1]\n13 4 [6, 9] D zero True characters [0, 1]\n13 5 [8] D zero False characters [12]\n13 6 [1] D zero False characters [12]\n13 7 [5] D zero False characters [12]\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round30/r30-O/collapse.py"
+      ],
+      "sha256": "c5c77eae208c80efaa6cfdb685f05a3d701dd4c36461a7bc606a34da3dacb3c5",
+      "stdout": "branches (including singular) {(13, 0): {4: 12, 11: 1}, (13, 4): {6: 2, 9: 11}, (11, 2): {4: 5, 5: 6}, (11, 6): {1: 10, 3: 3, 6: 8, 8: 1, 10: 0}}\npossible collision half-laps 0 [11, 12]\npossible collision half-laps 4 [1, 12]\nPASS windows 140 unsigned prefixes [(2, 2, 2, 2, 2, 2, 2, 2, 2), (2, 4, 2, 4, 2, 4, 2, 4, 2), (4, 2, 4, 2, 4, 2, 4, 2, 4), (4, 4, 4, 4, 4, 4, 4, 4, 4)]\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round30/r30-X/right.py"
+      ],
+      "sha256": "c89eac6c62fa86df04fb390b936b760f96cd5ebd576a00a4c06f00519955bd81",
+      "stdout": "PASS [('all', 985), ('exact', 113), ('large k', 857), ('unit', 135)]\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round30/r30-X/band.py"
+      ],
+      "sha256": "5b446dad63bef5890919cfa8138847a32a38d0bc5022085ef61fe6854093fd5b",
+      "stdout": "PASS finite band [(('band', 0), 13258), (('band', 1), 4999), (('band', 2), 1720), (('return', 0), 2668), (('return', 2), 2)]\nexamples n,m,k,s [(('band', 0), (3, 4, 1, 0)), (('band', 1), (9, 19, 2, -1)), (('band', 2), (18, 53, 3, 3)), (('return', 0), (6, 17, 1, -1)), (('return', 2), (56, 312, 5, 9))]\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round30/r30-redteam/audit_o.py"
+      ],
+      "sha256": "42de652734dbb2fbfd6ca462e24c53257d2ed038027b81eafb4bd12926038af0",
+      "stdout": "PASS exhaustive reflection, exact lift survivors 140 patterns 4\nPASS angular collision lags 0 [11, 12]\nPASS angular collision lags 4 [1, 12]\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round30/r30-redteam/audit_x.py"
+      ],
+      "sha256": "3a46ee7c3e6a2fe42381095c9d253580f0c8a2476b0c4cf640f9b19572883324",
+      "stdout": "PASS [('return', 330), ('square', 239), ('triangle', 211)]\n",
+      "stderr": "",
+      "exit": 0
+    }
+  ]
+}

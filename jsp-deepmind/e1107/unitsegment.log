@@ -1,0 +1,4 @@
+'Erdos1107.UnitPencil.formula' depends on axioms: [propext, Quot.sound]
+'Erdos1107.UnitPencil.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.UnitPencil.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.UnitPencil.long' depends on axioms: [propext, Classical.choice, Quot.sound]

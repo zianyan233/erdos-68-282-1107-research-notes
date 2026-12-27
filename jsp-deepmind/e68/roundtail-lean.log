@@ -1,0 +1,3 @@
+'E68.Squares.euler_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Squares.resid_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Squares.θbound' depends on axioms: [propext, Classical.choice, Quot.sound]

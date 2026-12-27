@@ -1,0 +1,7 @@
+N 3 factorial [3, 4, 5] min (2, 10) min-set [4, 5]
+N 4 factorial [3, 4, 5, 6] min (2, 115) min-set [5, 6]
+N 5 factorial [4, 6, 7] min (3, 120) min-set [4, 6, 7]
+N 6 factorial [4, 5, 7, 8] min (4, 720) min-set [4, 5, 7, 8]
+N 7 factorial [4, 5, 8, 9] min (4, 5040) min-set [4, 5, 8, 9]
+N 8 factorial [4, 5, 6, 9, 10] min (5, 40320) min-set [4, 5, 6, 9, 10]
+overlap tests 15635

@@ -1,0 +1,3 @@
+'E68.Spine.Stable.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Spine.Stable.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Spine.Stable.first' depends on axioms: [propext, Classical.choice, Quot.sound]

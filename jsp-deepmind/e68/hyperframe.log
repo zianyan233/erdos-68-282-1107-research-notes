@@ -1,0 +1,7 @@
+frames 378
+1 5 5 H* bits 21 B bits 16
+2 6 12 H* bits 51 B bits 30
+4 8 32 H* bits 154 B bits 71
+10 14 140 H* bits 880 B bits 348
+20 24 480 H* bits 3742 B bits 1494
+40 44 1760 H* bits 16759 B bits 6956

@@ -1,0 +1,119 @@
+{
+  "dependencies": {
+    "round35/r35-O/report.md": "7215c6a3f58f28e70d0df566809024b6e870db4b484393cf8ceb6a6a1cdbe0d7",
+    "round35/r35-X/report.md": "f03302249500783863f175fa91cfc3e79e2519bb29821e1fd524c6f3bead8480",
+    "round37/r37-X/report.md": "fceda3ce85c8ead834aa0cb27409489b34b272767b5b9b3df90beb72b746d388",
+    "round38/r38-O/report.md": "48660de900879234dcfd22e25336ba774027db35477669fb64a7141a22e02a50",
+    "round38/r38-X/lifting.md": "e7106870cfc010ff86f449bd2a8c35b11af4cd8efb27032cf60ee474144cef4a",
+    "round38/r38-X/report.md": "58404d6183a969e5f3f030f40febcc6593cd9c6f558ef1572160ca36c01bbcb3",
+    "../../math-sprint-20261215/sync-erdos282-square-greedy-notes/docs/THEORY_REPORT.md": "cd5a2e141efe8973a62f079e1ef0222b94a8d55c098d7c3259b7faee3b6d37f9",
+    "round39/r39-X/report.md": "363d0e0838dfc84d6b125dfcc4abd5e7c9fb87a0f392003129c53421fa1963c3",
+    "round39/r39-O/report.md": "cc111b09b9d5a37e04adc4ff02c78bff2d5ca2dfe2ec47dbc6a5ed332703387c",
+    "../../math-sprint-20261215/sync-erdos282-odd-greedy-notes/docs/THEORY_REPORT.md": "553579444fc17fc04d32c761e86b82498da5e1ca4c3be8166dbb0e54f32034d5",
+    "../../math-sprint-20261215/sync-erdos282-odd-greedy-notes/docs/R2_GROWTH.md": "1d598032f1a3df2e0dafd41425e4353a2d45d605b6a2d3a4bd85acd8ed5e3641",
+    "round40/r40-O/report.md": "846566bb6f88014f0e2e833043cf1b83fd6946f6f5875b6367efa48d69a0e44c",
+    "round40/r40-X/report.md": "ad98589048b1a516aaf1538fd6b7850a04c2d85f9410f18f53ddf3efe6340253",
+    "round40/r40-X/split.md": "0104c3fb333053df80ba53e0ef5eb8eb65f278aaa2ac55e427a9a2e33af9f4a1"
+  },
+  "runs": [
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round39/r39-redteam/grid.py"
+      ],
+      "sha256": "b67633a77d7105b10a46d1fb690bcdfc692f5edecdc23c40a608dbd5ba09da6d",
+      "stdout": "Counter({'tested roots': 27077, 'nonunit gcd': 20148, 'nonunit cancellation': 19979, 'six roots': 4478, 'gcd but no cancellation': 169, 'ended earlier': 102})\nfinite lcm 4804\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round39/r39-redteam/audit_o.py"
+      ],
+      "sha256": "40d3855ff0eee56ba1d817d2d79dca3a5abc6b6e64424caaede666e99db5771a",
+      "stdout": "Counter({'partial': 14624, 'exception choices': 9649, 'schedules': 3880, 'multievent': 3272, 'groups': 3241, 'last simultaneous': 2908})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round40/r40-O/jumps.py"
+      ],
+      "sha256": "cb8102705d88560b9e590d76afd7dcd65510f9fcd097ada16264038dc406aa3a",
+      "stdout": "Counter({'models': 29520, 'low': 2700})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round40/r40-O/charge.py"
+      ],
+      "sha256": "553b702e3caa3fa7d475403aa86ddcb9ed6ec8154945c3fd5a33a033d5c4fae6",
+      "stdout": "Counter({'events': 6868, 'multiple-low': 4390, 'jump-high': 1416})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round40/r40-X/tail.py"
+      ],
+      "sha256": "7514da6cc4ea58417c90f50d3612f15f64ea80820bce493702598a97d1593e2e",
+      "stdout": "Counter({'inert present': 31813, 'tails': 20493, 'primitive': 0, 'small G': 0})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round40/r40-X/split.py"
+      ],
+      "sha256": "440d7c8f6e2f493c924c5caacadadbc6eaa905cc3361e0731706027cf0f05c15",
+      "stdout": "length 3 q 196 N 910 G 1\nlength 3 q 17969121 N 275535 G 1\nlength 3 q 286083396 N 1099410 G 1\nlength 4 q 24979474214809 N 12020062535 G 1\nlength 4 q 116250920208784 N 25930642660 G 1\nlength 4 q 791524600598209 N 67662383035 G 1\nlength 5 q 8375712336149470111396 N 38077818581888410 G 1\nlength 5 q 70028508773082866575321 N 110102865774963035 G 1\nlength 5 q 614592113208522182174596 N 326178007354186910 G 1\nlength 6 q 210789716725756103289000711121243729 N 323402112210931048935519035 G 1\nlength 6 q 912588572049288999866124111424917504 N 672907943311061344693460160 G 1\nlength 6 q 5972279827736271444523480572437146329 N 1721425436611452231967283535 G 1\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round40/r40-redteam/audit_o.py"
+      ],
+      "sha256": "853e15e8276df432ab3a36b2cb7a9db44f3456712c91f135adcbe0989309b97b",
+      "stdout": "Counter({'schedules': 10000, 'forced levels': 4074, 'nonnegative exponent': 3904, 'short pairs': 1485})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round40/r40-redteam/audit_x.py"
+      ],
+      "sha256": "2ae2dcccc7aece715007b23736b8c618ab32846ecea0737f540a14680f174789",
+      "stdout": "Counter({'words': 25091, 'ordinary': 7889, 'inert triple': 614, 'odd inert': 447, 'equal': 29})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round40/r40-redteam/sieve.py"
+      ],
+      "sha256": "ceeb219ce6e2d497230f1fc622c46f46c9c8fcf2b844fbd28c88c0b941126379",
+      "stdout": "Counter({'prefixes by root': 119996, 'overhangs': 1194, 'sieves': 64}) max normalized load 8.72065\n",
+      "stderr": "",
+      "exit": 0
+    }
+  ]
+}

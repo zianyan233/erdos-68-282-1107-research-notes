@@ -1,0 +1,4 @@
+'E68.Sail.read_wedge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Sail.G_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Sail.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Sail.actual_of_rat' depends on axioms: [propext, Classical.choice, Quot.sound]

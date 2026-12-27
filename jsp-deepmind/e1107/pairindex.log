@@ -1,0 +1,4 @@
+'Erdos1107.PairIndex.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.PairIndex.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.PairIndex.onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.PairIndex.image_count' depends on axioms: [propext, Classical.choice, Quot.sound]

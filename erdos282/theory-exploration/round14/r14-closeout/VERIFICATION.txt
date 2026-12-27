@@ -1,0 +1,147 @@
+R14-F endpoint correction. No change to hash-pinned audit inputs.
+Target: $HOME/.gemini/antigravity/scratch/erdos282-breakthrough-lab/theory-exploration/round14/r14-F/verify_r14_f.py
+sha256 29d7cf2350c9265358de5aa42ab674c91a0956dc007889b51d2413556251a149
+Symbol: unroll(rows), evaluation at an exact reciprocal-square endpoint.
+
+BASELINE
+cwd: $HOME/.gemini/antigravity/scratch/erdos282-breakthrough-lab/theory-exploration/round14/r14-F
+$ python3 -B -c 'import runpy
+f=runpy.run_path('"'"'verify_r14_f.py'"'"')
+rows=[]
+M,V=336,2255
+for _ in range(3):
+    r=f['"'"'step'"'"'](M,V)
+    rows.append(r)
+    M,V=r[-2:]
+assert (M,V)==(336,1) and f['"'"'step'"'"'](M,V) is None
+print('"'"'roots:'"'"',*[r[2] for r in rows], '"'"'endpoint:'"'"',M,flush=True)
+f['"'"'unroll'"'"'](rows)
+print('"'"'endpoint evaluation at 336: zero; stop'"'"')'
+status: 1
+stdout:
+roots: 8 16 48 endpoint: 336
+
+stderr:
+Traceback (most recent call last):
+  File "<string>", line 11, in <module>
+    f['unroll'](rows)
+    ~~~~~~~~~~~^^^^^^
+  File "verify_r14_f.py", line 277, in unroll
+    z = step(L, U)[2]
+        ~~~~~~~~~~^^^
+TypeError: 'NoneType' object is not subscriptable
+
+MODIFIED sha256 c1ffd8b2557072d471705fb486b5c673df931be3c47c4779b19ece009773bd24
+
+MODIFIED
+cwd: $HOME/.gemini/antigravity/scratch/erdos282-breakthrough-lab/theory-exploration/round14/r14-closeout
+$ python3 -B -c 'import runpy
+f=runpy.run_path('"'"'verify_r14_f.py'"'"')
+rows=[]
+M,V=336,2255
+for _ in range(3):
+    r=f['"'"'step'"'"'](M,V)
+    rows.append(r)
+    M,V=r[-2:]
+assert (M,V)==(336,1) and f['"'"'step'"'"'](M,V) is None
+print('"'"'roots:'"'"',*[r[2] for r in rows], '"'"'endpoint:'"'"',M,flush=True)
+f['"'"'unroll'"'"'](rows)
+print('"'"'endpoint evaluation at 336: zero; stop'"'"')'
+status: 0
+stdout:
+roots: 8 16 48 endpoint: 336
+endpoint evaluation at 336: zero; stop
+
+stderr:
+
+
+MODIFIED FULL SUITE
+cwd: $HOME/.gemini/antigravity/scratch/erdos282-breakthrough-lab/theory-exploration/round14/r14-closeout
+$ python3 -B verify_r14_f.py
+status: 0
+stdout:
+signs: pair, parity lengths 3..8; Fourier weight vectors: 754
+local tables: 64 dyadic cases; 276 odd prime pairs
+grid: strict edges, double changes, negative norms, P=1 changes: 7578 7023 192 27
+linked (D,U,Z,W): [(3381, 23, 46, 10571306), (147, 23, 2123, 62003), (4326, 14, 847, 28931231), (8385, 15, 6, 1689837), (23, 119, 110, 29), (18, 39, 183, 69951), (19, 87, 2039, 45535)]
+forbidden splice: 10 -> 6 -> 15, actual 2; five-cut 3-orders: [0, 0, 1, 0, 0]
+unlinked: rank 9; endpoint exponent <= 1/64; kernels: [2, 7, 3, 107, 427, 1707, 6827, 27307, 109227]
+P=1 linked (j,b,n bits,m bits): [(1, 23716, 453, 849), (2, 8266846, 1661, 3190), (3, 706790896, 3567, 6991), (4, 141535210201, 6292, 12371)]
+Odd (13 residues, quotient denominator, row-2 fee): [([11, 1, 11, 10, 9, 8, 1, 5], 1, 1), ([0, 0, 0, 0, 0, 0, 0, 0], 13, 13)]
+[EXACT COMPUTATION] R14-F PASS (finite checks only)
+
+stderr:
+
+
+RESTORE COPY
+cwd: /var/folders/1g/7w_zjkms7mnclg42b67pp1ww0000gn/T/tmp1nxteojl
+$ $HOME/.gemini/antigravity/scratch/erdos282-breakthrough-lab/theory-exploration/round14/r14-closeout/ROLLBACK.sh verify_r14_f.py
+status: 0
+stdout:
+
+stderr:
+
+RESTORED sha256 29d7cf2350c9265358de5aa42ab674c91a0956dc007889b51d2413556251a149
+
+ROLLBACK
+cwd: /var/folders/1g/7w_zjkms7mnclg42b67pp1ww0000gn/T/tmp1nxteojl
+$ python3 -B -c 'import runpy
+f=runpy.run_path('"'"'verify_r14_f.py'"'"')
+rows=[]
+M,V=336,2255
+for _ in range(3):
+    r=f['"'"'step'"'"'](M,V)
+    rows.append(r)
+    M,V=r[-2:]
+assert (M,V)==(336,1) and f['"'"'step'"'"'](M,V) is None
+print('"'"'roots:'"'"',*[r[2] for r in rows], '"'"'endpoint:'"'"',M,flush=True)
+f['"'"'unroll'"'"'](rows)
+print('"'"'endpoint evaluation at 336: zero; stop'"'"')'
+status: 1
+stdout:
+roots: 8 16 48 endpoint: 336
+
+stderr:
+Traceback (most recent call last):
+  File "<string>", line 11, in <module>
+    f['unroll'](rows)
+    ~~~~~~~~~~~^^^^^^
+  File "verify_r14_f.py", line 277, in unroll
+    z = step(L, U)[2]
+        ~~~~~~~~~~^^^
+TypeError: 'NoneType' object is not subscriptable
+
+
+REAPPLY FROM DIFF
+cwd: /var/folders/1g/7w_zjkms7mnclg42b67pp1ww0000gn/T/tmp1nxteojl
+$ patch -p1 -i $HOME/.gemini/antigravity/scratch/erdos282-breakthrough-lab/theory-exploration/round14/r14-closeout/endpoint.diff
+status: 0
+stdout:
+patching file verify_r14_f.py
+
+stderr:
+
+REAPPLIED sha256 c1ffd8b2557072d471705fb486b5c673df931be3c47c4779b19ece009773bd24
+
+REAPPLIED
+cwd: /var/folders/1g/7w_zjkms7mnclg42b67pp1ww0000gn/T/tmp1nxteojl
+$ python3 -B -c 'import runpy
+f=runpy.run_path('"'"'verify_r14_f.py'"'"')
+rows=[]
+M,V=336,2255
+for _ in range(3):
+    r=f['"'"'step'"'"'](M,V)
+    rows.append(r)
+    M,V=r[-2:]
+assert (M,V)==(336,1) and f['"'"'step'"'"'](M,V) is None
+print('"'"'roots:'"'"',*[r[2] for r in rows], '"'"'endpoint:'"'"',M,flush=True)
+f['"'"'unroll'"'"'](rows)
+print('"'"'endpoint evaluation at 336: zero; stop'"'"')'
+status: 0
+stdout:
+roots: 8 16 48 endpoint: 336
+endpoint evaluation at 336: zero; stop
+
+stderr:
+
+END OF VERIFIED TRANSACTION

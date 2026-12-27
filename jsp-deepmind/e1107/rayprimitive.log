@@ -1,0 +1,4 @@
+'Erdos1107.Ray.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Ray.primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Ray.pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Ray.descend' depends on axioms: [propext, Classical.choice, Quot.sound]

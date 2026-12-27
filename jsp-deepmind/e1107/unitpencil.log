@@ -1,0 +1,5 @@
+'Erdos1107.UnitPencil.scale' depends on axioms: [propext, Quot.sound]
+'Erdos1107.UnitPencil.Lpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.UnitPencil.bez' depends on axioms: [propext, Quot.sound]
+'Erdos1107.UnitPencil.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.UnitPencil.unit' depends on axioms: [propext, Classical.choice, Quot.sound]

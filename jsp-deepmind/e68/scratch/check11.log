@@ -1,0 +1,44 @@
+Check.lean:4:0: warning: 
+'Mathlib.Data.Real.Archimedean' has been deprecated: please replace this import by
+
+import Mathlib.Algebra.Order.Archimedean.Real.Basic
+Nat.factorial_mul_factorial_dvd_factorial_add (i j : ℕ) : i ! * j ! ∣ (i + j)!
+Nat.mul_div_le (m n : ℕ) : n * (m / n) ≤ m
+Nat.div_le_iff_le_mul {k x y : ℕ} (h : 0 < k) : x / k ≤ y ↔ x ≤ y * k + k - 1
+Nat.le_div_iff_mul_le {k x y : ℕ} (k0 : 0 < k) : x ≤ y / k ↔ x * k ≤ y
+Nat.div_add_mod (m n : ℕ) : n * (m / n) + m % n = m
+Nat.add_mul_div_left (x z : ℕ) {y : ℕ} (H : 0 < y) : (x + y * z) / y = x / y + z
+Nat.add_mul_div_right (x y : ℕ) {z : ℕ} (H : 0 < z) : (x + y * z) / z = x / z + y
+Nat.ModEq (n a b : ℕ) : Prop
+Nat.ModEq.add {n a b c d : ℕ} (h₁ : a ≡ b [MOD n]) (h₂ : c ≡ d [MOD n]) : a + c ≡ b + d [MOD n]
+Check.lean:15:7: error(lean.unknownIdentifier): Unknown constant `Nat.ModEq.sum`
+Nat.modEq_iff_dvd {n a b : ℕ} : a ≡ b [MOD n] ↔ ↑n ∣ ↑b - ↑a
+Nat.ModEq.symm {n a b : ℕ} : a ≡ b [MOD n] → b ≡ a [MOD n]
+Nat.ModEq.of_dvd {m n a b : ℕ} (d : m ∣ n) (h : a ≡ b [MOD n]) : a ≡ b [MOD m]
+Nat.modEq_zero_iff_dvd {n a : ℕ} : a ≡ 0 [MOD n] ↔ n ∣ a
+Nat.modEq_iff_dvd' {n a b : ℕ} (h : a ≤ b) : a ≡ b [MOD n] ↔ n ∣ b - a
+Nat.mod_eq_of_lt {a b : ℕ} (h : a < b) : a % b = a
+Nat.mod_add_mod (m n k : ℕ) : (m % n + k) % n = (m + k) % n
+Nat.add_mod_mod (m n k : ℕ) : (m + n % k) % k = (m + n) % k
+Nat.dvd_add_iff_left {k m n : ℕ} (h : k ∣ n) : k ∣ m ↔ k ∣ m + n
+Nat.mod_add_div (m k : ℕ) : m % k + k * (m / k) = m
+Nat.mod_mod_of_dvd {c b : ℕ} (a : ℕ) (h : c ∣ b) : a % b % c = a % c
+Int.natCast_emod (m n : ℕ) : ↑(m % n) = ↑m % ↑n
+Check.lean:28:7: error(lean.unknownIdentifier): Unknown constant `Rat.cast_den_ne_zero`
+Check.lean:29:7: error(lean.unknownIdentifier): Unknown identifier `not_irrational_iff_ratCast`
+def Irrational : ℝ → Prop :=
+fun x => x ∉ Set.range Rat.cast
+summable_nat_add_iff.{u_2} {G : Type u_2} [AddCommGroup G] [TopologicalSpace G] [IsTopologicalAddGroup G] {f : ℕ → G}
+  (k : ℕ) : (Summable fun n => f (n + k)) ↔ Summable f
+Summable.sum_add_tsum_nat_add.{u_2} {G : Type u_2} [AddCommGroup G] [TopologicalSpace G] [IsTopologicalAddGroup G]
+  [T2Space G] {f : ℕ → G} (k : ℕ) (h : Summable f) : ∑ i ∈ range k, f i + ∑' (i : ℕ), f (i + k) = ∑' (i : ℕ), f i
+Summable.tsum_le_tsum.{u_1, u_3} {ι : Type u_1} {α : Type u_3} {L : SummationFilter ι} [AddCommMonoid α] [Preorder α]
+  [IsOrderedAddMonoid α] [TopologicalSpace α] [OrderClosedTopology α] {f g : ι → α} [L.NeBot] (h : ∀ (i : ι), f i ≤ g i)
+  (hf : Summable f L) (hg : Summable g L) : ∑'[L] (i : ι), f i ≤ ∑'[L] (i : ι), g i
+summable_geometric_of_lt_one {r : ℝ} (h₁ : 0 ≤ r) (h₂ : r < 1) : Summable fun n => r ^ n
+tsum_geometric_of_lt_one {r : ℝ} (h₁ : 0 ≤ r) (h₂ : r < 1) : ∑' (n : ℕ), r ^ n = (1 - r)⁻¹
+Nat.div_div_eq_div_mul (m n k : ℕ) : m / n / k = m / (n * k)
+Nat.div_mul_le_self (m n : ℕ) : m / n * n ≤ m
+Nat.div_lt_iff_lt_mul {k x y : ℕ} (Hk : 0 < k) : x / k < y ↔ x < y * k
+Nat.mod_eq_sub_mod {a b : ℕ} (h : a ≥ b) : a % b = (a - b) % b
+Nat.add_mod (a b n : ℕ) : (a + b) % n = (a % n + b % n) % n

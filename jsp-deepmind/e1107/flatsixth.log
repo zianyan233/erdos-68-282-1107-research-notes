@@ -1,0 +1,3 @@
+'Erdos1107.Flex.Flat.pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Flat.sixth_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Flat.all_sixth' depends on axioms: [propext, Classical.choice, Quot.sound]

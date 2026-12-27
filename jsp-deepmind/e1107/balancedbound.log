@@ -1,0 +1,2 @@
+'Erdos1107.BalancedShape.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.BalancedShape.window' depends on axioms: [propext, Classical.choice, Quot.sound]

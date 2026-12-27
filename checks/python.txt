@@ -1,0 +1,44 @@
+jsp-deepmind/e68: appell.py
+Appell: inverse,congruence,prime,flat,det [240, 1200, 226, 612, 432] sum 2710
+jsp-deepmind/e68: shadow.py
+graded real product maps 99
+regularizer resonance through m=99
+8 loss/V 0.00026224 0.0014985 0.0055361 0.010361
+16 loss/V 2.404e-07 2.7406e-05 0.00081709 0.0034732
+32 loss/V 5.6066e-13 2.314e-08 4.2436e-05 0.00097982
+64 loss/V 7.1237e-24 4.3618e-14 2.6228e-07 0.00019871
+128 loss/V 2.4816e-45 2.8013e-25 2.1948e-11 1.5921e-05
+256 loss/V 6.2538e-88 2.8783e-47 3.3601e-19 2.294e-07
+512 loss/V 8.0928e-173 6.1181e-91 1.6287e-34 9.6845e-11
+jsp-deepmind/e1107/Artin387: check_cosets.py
+modulus pairs: 52 unit targets: 6952
+q=100: new inequalities strict; old even with P^1 fails for K=HR
+jsp-deepmind/e1107: projective-check.py
+n r p 1 3 7 surfaces 9072 Theta {0: 3240, 1: 5346, 4: 486} weight polynomial [16680, 16660, 16660, 16660, 16660, 16660, 16660] Z 140 343
+n r p 2 3 7 surfaces 9072 Theta {0: 162, 1: 4374, 2: 3402, 3: 648, 4: 486} weight polynomial [34452, 34434, 34434, 34434, 34434, 34434, 34434] Z 126 343
+n r p 1 4 5 surfaces 5120 Theta {-21: 1024, -20: 4096} weight polynomial [-662108, -661865, -661865, -661865, -661865] Z -1215 625
+[EXACT COMPUTATION] reduced bases 2740 ambient nonprimitive 218 counterexample J=25 c=126; g0=5 and horizontal checks OK
+[EXACT COMPUTATION] nonzero modular determinants 54 local changes {'descending': 42, 'ascending': 54} signed Vandermondes and polynomial constants OK
+[EXACT COMPUTATION] projective CRT and smooth discs 12 + 6 implicit quadratics; rectangular weights OK
+[EXACT COMPUTATION] 5 nonzero conic shears, exact J^8 factor
+[EXACT COMPUTATION] bilinear: 12 noise terms; coefficient map and rank-one discriminants
+[EXACT COMPUTATION] 1000 pure-cube witnesses; 16202 nonzero primitive-direction tests
+[EXACT COMPUTATION] HB21/22 noise assignments 8+216; prime discs, weight integrals and secants OK
+[EXACT COMPUTATION] exhaustive 9401 words 526 boxes 41 menus 733 alternatives
+  (applicable,worst ceiling log loss) (458, -2) conic_wtv_modJ
+  (applicable,worst ceiling log loss) (526, 0) L_JV1,L_JV2,L_JV3,L_JV4,L_JV5,L_JV6,Slope_JV1,Slope_JV2,Slope_JV3,Slope_JV4,Slope_JV5,Slope_JV6,P_JV7_10_2,P_JV7_10_3,L_WV1,L_WV2,L_WV3,L_WV4,L_WV5,L_WV6,Slope_WV1,Slope_WV2,Slope_WV3,Slope_WV4,Slope_WV5,Slope_WV6,P_WV7_10_2,P_WV7_10_3,HB21V,HB22V,HB21W,HB22W,HB21J,HB22J
+  (applicable,worst ceiling log loss) (11, -1) Gaus0V,Gaus1V
+  (applicable,worst ceiling log loss) (12, -1) Gaus0W,Gaus1W
+  (applicable,worst ceiling log loss) (0, None) Gaus0J,Gaus1J
+[EXACT COMPUTATION] targeted 8 words 7 boxes 41 menus 733 alternatives
+  (applicable,worst ceiling log loss) (7, -10) conic_wtv_modJ
+  (applicable,worst ceiling log loss) (7, -8) L_JV1,Slope_JV1,L_WV1,L_WV2,L_WV3,L_WV4,L_WV5,L_WV6,Slope_WV1,Slope_WV2,Slope_WV3,Slope_WV4,Slope_WV5,Slope_WV6,P_WV7_10_2,P_WV7_10_3
+  (applicable,worst ceiling log loss) (7, -7) L_JV2,Slope_JV2,P_JV7_10_2,P_JV7_10_3
+  (applicable,worst ceiling log loss) (7, -6) L_JV3,Slope_JV3
+  (applicable,worst ceiling log loss) (7, -5) L_JV4,L_JV5,L_JV6,Slope_JV4,Slope_JV5,Slope_JV6,HB21V,HB22V,HB21J,HB22J
+  (applicable,worst ceiling log loss) (1, -5) Gaus0V
+  (applicable,worst ceiling log loss) (1, -6) Gaus1V
+  (applicable,worst ceiling log loss) (7, -3) HB21W,HB22W
+  (applicable,worst ceiling log loss) (1, -3) Gaus0W,Gaus1W
+  (applicable,worst ceiling log loss) (2, -5) Gaus0J,Gaus1J
+[EXACT COMPUTATION] word-fiber coverage {'J>1': 3, 'shared v': 1, 'even v1': 0, 'square A1': 93, 'gcd(u,V)>1': 4, 'partial numerator gcd': 2196, 'horizontal': 18788, 'g0>1': 64}

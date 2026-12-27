@@ -1,0 +1,2 @@
+'E68.Newton.normed_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Newton.basis_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'E68.Lane.block_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Lane.AF2' depends on axioms: [propext, Classical.choice, Quot.sound]

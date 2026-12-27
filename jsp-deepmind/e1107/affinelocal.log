@@ -1,0 +1,3 @@
+'Erdos1107.Affine.of_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Affine.Part.away' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Affine.Part.lift' depends on axioms: [propext, Classical.choice, Quot.sound]

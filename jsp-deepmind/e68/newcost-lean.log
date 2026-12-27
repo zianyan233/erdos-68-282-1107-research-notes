@@ -1,0 +1,2 @@
+'E68.Newton.w_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Newton.cost_basis' depends on axioms: [propext, Classical.choice, Quot.sound]

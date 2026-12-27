@@ -1,0 +1,3 @@
+'E68.blockLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.twoPrefixes' depends on axioms: [propext, Classical.choice, Quot.sound]

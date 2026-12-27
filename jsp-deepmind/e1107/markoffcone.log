@@ -1,0 +1,3 @@
+'Erdos1107.Descent.amgm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Descent.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Descent.positive_cone' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,101 @@
+{
+  "dependencies": {
+    "round35/r35-O/report.md": "7215c6a3f58f28e70d0df566809024b6e870db4b484393cf8ceb6a6a1cdbe0d7",
+    "round35/r35-X/report.md": "f03302249500783863f175fa91cfc3e79e2519bb29821e1fd524c6f3bead8480",
+    "round36/r36-O/report.md": "ba1b5f70b6648d659ad8a2a72bdca34d4fcbfc3da463aabd36c11f28faa06e83",
+    "round36/r36-X/report.md": "976563d2719caadf4ef84dc5b574b9ce21ccd5bc56e0dce65bc925b533a31140",
+    "round37/r37-O/report.md": "ecea122380d5741ca35797478680c646b23126c721f77007c487a8f1f552800c",
+    "round37/r37-X/report.md": "fceda3ce85c8ead834aa0cb27409489b34b272767b5b9b3df90beb72b746d388",
+    "round37/r37-O/triples.py": "35ade4291bc9e2e198e68ab7c1eebc8e1f4e5cb6c55a453ed5f41258b74839b0"
+  },
+  "runs": [
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round36/r36-O/decode.py"
+      ],
+      "sha256": "2327173da93672f62454df3aa9d2361fb16966352b9f32f35e594b2e8dceb331",
+      "stdout": "Counter({'heads': 1096, 'orientation 1': 571, 'orientation 2': 525, 'within 10 percent': 74})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round36/r36-X/box.py"
+      ],
+      "sha256": "e3e94082732dfe33b80f547d32a181c36c7a2f26ac352819751370398b26cf64",
+      "stdout": "Counter({'heads': 374658, 'large v': 3294, 'large v and gcd(j,B)>1': 619, 'large v and j<n': 549, 'zero': 65})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round37/r37-O/triples.py"
+      ],
+      "sha256": "35ade4291bc9e2e198e68ab7c1eebc8e1f4e5cb6c55a453ed5f41258b74839b0",
+      "stdout": "N 9 valid triples 18 trimmed vertices 7 off diagonal 2 [(1, 3), (3, 9)]\nN 25 valid triples 69 trimmed vertices 19 off diagonal 6 [(1, 3), (1, 21), (3, 9), (5, 15), (7, 21), (9, 1)]\nN 49 valid triples 196 trimmed vertices 35 off diagonal 10 [(1, 3), (1, 21), (3, 9), (5, 15), (7, 21), (9, 1), (9, 27), (11, 33), (13, 39), (15, 45)]\nN 99 valid triples 534 trimmed vertices 72 off diagonal 22 [(1, 3), (1, 21), (1, 55), (3, 9), (3, 63), (5, 15), (7, 21), (9, 1), (9, 27), (11, 33)]\nN 159 valid triples 1016 trimmed vertices 118 off diagonal 38 [(1, 3), (1, 21), (1, 55), (3, 9), (3, 39), (3, 63), (5, 15), (5, 105), (7, 21), (7, 147)]\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round37/r37-O/turns.py"
+      ],
+      "sha256": "dd97602523719ca6c7fbcd1cb365f89462fc135963a5e3e925e8891da79072a2",
+      "stdout": "N 159 valid triples 1016 trimmed vertices 118 off diagonal 38 [(1, 3), (1, 21), (1, 55), (3, 9), (3, 39), (3, 63), (5, 15), (5, 105), (7, 21), (7, 147)]\noff-diagonal recurrent vertices 0\nidentities 81468 equalities 266 signed turns 38860\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round37/r37-X/grid.py"
+      ],
+      "sha256": "e882af0db5eb1cd9f0442bbd48334d4f80fba4a76db6c71edd2c892636418ac2",
+      "stdout": "100003 328 4 Counter({'visits': 8919, 'overlap': 4664, 'grid crossing': 3333, 'following root exists': 3333})\n1000003 3114 4 Counter({'visits': 102918, 'overlap': 56346, 'grid crossing': 33333, 'following root exists': 33333})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round37/r37-X/words.py"
+      ],
+      "sha256": "44019c0211168fd320287721a5287f24ee0b50af52d34892b509daf6b223b8fc",
+      "stdout": "4 3 1 0.086643\n5 4 2 0.128755\n10 6 4 0.092103\n100 27 242 0.111445\n720 101 9373 0.118957\n1000 126 17285 0.119401\n10000 585 1337212 0.123162\n200000 4309 402377164 0.122786\nfinite max normalized load 0.288755\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round37/r37-redteam/audit_o.py"
+      ],
+      "sha256": "45c2832b97ac412ac168c21d622230313d05d5a18112f210fc058e1b09063f9b",
+      "stdout": "signed test 29442 both cofactors nontrivial 2043 small-t turns 9953 CRT blocks 60\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round37/r37-redteam/audit_x.py"
+      ],
+      "sha256": "4865ffa0114991c6faabe41c9ec7f1189d89c613f65968cea91ccf3ff490ba18",
+      "stdout": "Counter({'steps': 122783, 'crossed': 34615, 'after crossing': 34604, 'gcd with q': 4239, 'terminal next': 14, 'terminal crossing': 11, 'early termination': 1})\ndirect word envelope at 720 9373\nmargins OK\n",
+      "stderr": "",
+      "exit": 0
+    }
+  ]
+}

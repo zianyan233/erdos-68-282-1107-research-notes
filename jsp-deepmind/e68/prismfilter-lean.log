@@ -1,0 +1,2 @@
+'E68.Prism.Stable.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Prism.Stable.dual' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'Erdos1107.Split.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Split.twist' depends on axioms: [propext, Classical.choice, Quot.sound]

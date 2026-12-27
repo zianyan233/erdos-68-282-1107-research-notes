@@ -1,0 +1,4 @@
+'Erdos1107.Layer.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Layer.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Layer.flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Layer.cut' depends on axioms: [propext, Classical.choice, Quot.sound]

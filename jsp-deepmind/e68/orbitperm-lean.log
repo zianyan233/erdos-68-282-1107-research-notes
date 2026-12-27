@@ -1,0 +1,4 @@
+'E68.Orbit.width_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Orbit.advance_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Orbit.walk_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Orbit.walk_nat' depends on axioms: [propext]

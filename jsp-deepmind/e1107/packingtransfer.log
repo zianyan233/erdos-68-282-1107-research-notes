@@ -1,0 +1,4 @@
+'Erdos1107.Packing.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Packing.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Packing.double_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Packing.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]

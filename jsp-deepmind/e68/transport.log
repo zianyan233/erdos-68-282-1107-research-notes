@@ -1,0 +1,10 @@
+n 5 odd h 1 log L/log n! (rounded) 0.991 k 1 first-digit bound log error/log n! -0.1797
+n 9 odd h 3 log L/log n! (rounded) 2.507 k 1 first-digit bound log error/log n! 0.0609
+n 19 odd h 9 log L/log n! (rounded) 6.734 k 1 first-digit bound log error/log n! 0.2097
+n 40 odd h 19 log L/log n! (rounded) 15.922 k 1 first-digit bound log error/log n! 0.0485
+n 100 odd h 49 log L/log n! (rounded) 42.574 k 1 first-digit bound log error/log n! -0.0522
+n 160 odd h 79 log L/log n! (rounded) 69.694 k 1 first-digit bound log error/log n! -0.0941
+integer row, determinant and interval sign tests: 945
+no k found for n: [] max k used: 2
+gcd(det,d_n)>1: 44 [9, 11, 15, 17, 21, 27, 29, 35, 37, 39, 41, 42, 44, 45, 48, 51, 52, 55]
+V=1 fails to freeze in 1 step: 158 [3, 4, 5, 6, 7, 8, 9, 10, 11, 12]

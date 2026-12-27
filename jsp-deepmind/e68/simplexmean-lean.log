@@ -1,0 +1,2 @@
+'E68.Simplex.share_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Simplex.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'E68.Slide.Network.obtain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Slide.Network.shear' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'E68.Part.swing_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Part.swing_dec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Part.Z_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Part.Z_mono_iter' depends on axioms: [propext, Classical.choice, Quot.sound]

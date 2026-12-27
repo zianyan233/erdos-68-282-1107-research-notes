@@ -1,0 +1,2 @@
+'Erdos1107.Curve.common_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Curve.normalized_classes' depends on axioms: [propext, Classical.choice, Quot.sound]

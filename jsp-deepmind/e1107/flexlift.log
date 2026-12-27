@@ -1,0 +1,3 @@
+'Erdos1107.Flex.tail_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.tail_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.tail_seed' depends on axioms: [propext, Classical.choice, Quot.sound]

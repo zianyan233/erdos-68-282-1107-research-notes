@@ -1,0 +1,2 @@
+'E68.Telescope.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Telescope.erdos68_iff_gate' depends on axioms: [propext, Classical.choice, Quot.sound]

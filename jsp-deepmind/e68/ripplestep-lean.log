@@ -1,0 +1,2 @@
+'E68.Ripple.freq_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Ripple.total_radius' depends on axioms: [propext, Classical.choice, Quot.sound]

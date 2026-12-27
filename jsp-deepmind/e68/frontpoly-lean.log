@@ -1,0 +1,3 @@
+'E68.Front.left_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Front.right_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Front.uv_sep' depends on axioms: [propext, Classical.choice, Quot.sound]

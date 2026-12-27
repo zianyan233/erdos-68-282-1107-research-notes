@@ -1,0 +1,2 @@
+'E68.Front.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Front.near' depends on axioms: [propext, Classical.choice, Quot.sound]

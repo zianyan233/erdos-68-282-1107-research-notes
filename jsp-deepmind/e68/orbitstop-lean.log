@@ -1,0 +1,4 @@
+'E68.Orbit.walk_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Orbit.stable_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Orbit.stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Orbit.stable_later' depends on axioms: [propext, Classical.choice, Quot.sound]

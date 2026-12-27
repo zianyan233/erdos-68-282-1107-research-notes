@@ -1,0 +1,8 @@
+SPDX-License-Identifier: LicenseRef-AllRightsReserved-NoClaude
+Copyright (c) 2026 Yuanhongde Wang (zianyan233). All rights reserved.
+
+# R45-X | active, not reviewed
+
+Investigate the integer $U=Q_0 WN/(s(L)^2 b(L)^3 T_2)$ in [R44](../../round44/r44-X/report.md) **without** a restriction on the last root. At each prime, remove the largest two (split), three (inert), or five (2) orders from any prefix. The sum of the remaining orders should lower bound $v_p(U)$ even if the maximum grows later: full word has enough top orders by the cancellation condition, and trimmed sums are monotone under extension. At 2 with odd q and top exponent at least two the fifth order must be at least h-1. [Finite local check](surplus.py) covers competing maxima; proof and independent adversarial tests pending.
+
+Target typical log of the resulting divisor from the R40 early list, with $l=\log\log q$, $r\sim l/\log(3/2)$. Truncate to primes at most r and count one log p per hit: mean per large integer about log r; discarding the first five hits at each prime costs only O(r) combined. Avoid independence assumptions on clipped greedy cells. The full widths of all possible children n of a parent j sum to $\Delta_j(1+O(j^{-3/2}))$ by telescoping. Try a conditional exponential weight for the truncated sum across the r early choices, with step parameter of size $1/\log r$ and a uniform second moment. Transfer after multiplying the full-width estimates, not one conditional law on an arbitrary clipped cylinder. For an upper check bound prime powers and collisions at primes above r by the corresponding sums of $(\log p)/p^2$. If successful this would exclude exact and near saturation for typical inputs even at arbitrary terminal height, but not exclude a large U.

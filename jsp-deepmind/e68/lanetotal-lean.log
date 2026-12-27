@@ -1,0 +1,4 @@
+'E68.Lane.real_bins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Lane.all_atoms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Lane.covering' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Lane.patch' depends on axioms: [propext, Classical.choice, Quot.sound]

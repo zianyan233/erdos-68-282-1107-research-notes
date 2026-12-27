@@ -1,0 +1,14 @@
+SPDX-License-Identifier: LicenseRef-AllRightsReserved-NoClaude
+Copyright (c) 2026 Yuanhongde Wang (zianyan233). All rights reserved.
+
+# R30 internal adversarial review
+
+Same-session review, not an external review or a Lean check.
+
+**Odd.** The opening phase-2 character idea does not by itself control a mixed pair. We dropped it. A trial slope comparison used the wrong side of the reflection; the derivative must start at the reflected argument, not the original one. The first collapse run exited 1 (AssertionError on the phase-0 slope ordering); the corrected signs are 4:12, 11:1 and 6:2, 9:11. [Separate digit implementation](audit_o.py) checks all first lifts without those constants, computes the mixed menus through the second block modulo 1331 at 11, and visits every length-ten word. There are 140 survivors, with four projected patterns. A singular residue cannot be removed by fiat: all its images give 7, inadmissible at phase 2. At 13 we allow either sign at every step. Distance 1 at phase 4 really can mimic the self-sum; fixing phase 0 on each class mod four removes that possibility before applying the probe principle.
+
+Local repetition alone gives no uniform period. The proof needs the second use of the probes and the bounded-order argument; q=2 is not an outside prime. Negative lags use forward lags for a divisible multiple of both periods, not backwards evaluation. For the binary runs test, a run of length four fails because at the penultimate center the second neighbor to the right starts the next run while its successor is still in that next run. For length three, the second successor after the right neighbor already leaves the run. The final p-adic contradiction uses agreement on both tracks. It is the assumption of finite prime supply at all late indicated cuts that fails, not the assumed orbit by itself.
+
+**Square.** [Independent subtraction](audit_x.py) takes reduced inputs with numerator 1 to 4 and denominator from 10 through 41999; it checks 239 exact squares and 330 return occurrences in the tested band. The separate triangle loop inverts the next-root inequalities and checks 211 strict cases. These are finite checks of the algebra, not of asymptotics. The numerator-one hypothesis is needed in the integral step of the argument. The positive gap cannot be upgraded to exclusion throughout the band: (56,312,5,9) is real. Negative-side and eventual zero-offset conclusions for the exceptional branch import the subpower hypothesis of R28. The short interval gives subpower copies per congruence only through exponent 1/2; beyond that we used a separate divisibility count. No passage from sparse pairs to sparse trajectories is justified.
+
+**Reproduction.** From theory-exploration run python3 -B round30/replay.py and compare with [ledger](../replay.json). Two full passes matched byte for byte; all seven exited 0 with empty stderr.

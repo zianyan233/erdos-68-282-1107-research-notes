@@ -1,0 +1,30 @@
+r 3 N 15000 H 1200 primes 94 raw_trivial_nonpowers 0 [] worst 14605 56/188 2b 14 menu_max 9
+ n 0 ordered 1 excess 0
+ n 1 ordered 4 excess 0
+ n 5 ordered 0 excess 5.82e-18
+ n 2039 ordered 0 excess 2.55e-08
+ n 14983 ordered 348 excess 1.06e-06
+ n 14999 ordered 228 excess 1.89e-07
+ n 15000 ordered 1240 excess 6.74e-07
+r 4 N 15000 H 1200 primes 95 raw_trivial_nonpowers 0 [] worst 2851 48/190 2b 12 menu_max 4
+ n 0 ordered 1 excess 0
+ n 1 ordered 5 excess 0
+ n 6 ordered 0 excess 3.03e-20
+ n 14983 ordered 300 excess 1.24e-05
+ n 14984 ordered 0 excess 1.17e-05
+ n 14999 ordered 660 excess 7.97e-06
+ n 15000 ordered 140 excess 7.9e-06
+r 6 N 15000 H 1200 primes 94 raw_trivial_nonpowers 0 [] worst 11093 47/188 2b 14 menu_max 6
+ n 0 ordered 1 excess 0
+ n 1 ordered 7 excess 0
+ n 8 ordered 0 excess 1.14e-15
+ n 14983 ordered 0 excess 8.32e-06
+ n 14999 ordered 2520 excess 3.78e-06
+ n 15000 ordered 0 excess 1.79e-06
+r 8 N 15000 H 1200 primes 44 raw_trivial_nonpowers 2 [16, 4096] worst 12477 48/176 2b 16 menu_max 6
+ n 0 ordered 1 excess 0
+ n 1 ordered 9 excess 0
+ n 10 ordered 0 excess 2.66e-21
+ n 14983 ordered 0 excess 3.75e-06
+ n 14999 ordered 0 excess 9.94e-06
+ n 15000 ordered 0 excess 3.06e-06

@@ -1,0 +1,3 @@
+'Erdos1107.Flex.allowed_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.two_moduli' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.moving_hit' depends on axioms: [propext, Classical.choice, Quot.sound]

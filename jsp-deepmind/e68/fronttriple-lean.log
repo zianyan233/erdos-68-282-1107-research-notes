@@ -1,0 +1,2 @@
+'E68.Front.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Front.cost' depends on axioms: [propext, Classical.choice, Quot.sound]

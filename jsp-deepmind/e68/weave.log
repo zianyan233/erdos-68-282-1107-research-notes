@@ -1,0 +1,7 @@
+p I J 43 40 45 x=0 37 most frequent B [(21, 93)] triple 165
+p I J 83 81 205 x=0 206 most frequent B [(41, 418)] triple 1556
+p I J 307 250 804 x=0 718 most frequent B [(153, 1503)] triple 15351
+p I J 541 500 100 x=0 88 most frequent B [(540, 201)] triple 4551
+p I J 983 977 100 x=0 103 most frequent B [(491, 210)] triple 9995
+box checks 5658 modp-cancellations 772 multirow nonzero individual 40
+l m p k i B exponent Z1 Z2 [(59, 3, 17, 1, 2, 1, 1, 11, 15), (119, 3, 29, 1, 3, -1, 1, 22, 20), (122, 3, 29, 1, 3, -1, 1, 22, 20), (131, 3, 19, 2, 2, 1, 3, 7, 8)]

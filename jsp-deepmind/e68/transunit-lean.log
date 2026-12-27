@@ -1,0 +1,3 @@
+'E68.Transfer.Sharp.unit_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Transfer.Sharp.norm_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Transfer.Sharp.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]

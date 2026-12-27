@@ -1,0 +1,2 @@
+'E68.Normalize.height_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Normalize.height_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]

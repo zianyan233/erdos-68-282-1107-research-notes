@@ -1,0 +1,3 @@
+'E68.Vert.put_err' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Vert.diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Vert.recover' depends on axioms: [propext, Classical.choice, Quot.sound]

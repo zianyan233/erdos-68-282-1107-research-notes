@@ -1,0 +1,4 @@
+'Erdos1107.Fibre.dominate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Fibre.total_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Fibre.tiny_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Fibre.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]

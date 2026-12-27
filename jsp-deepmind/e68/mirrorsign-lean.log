@@ -1,0 +1,4 @@
+'E68.Mirror.σbound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mirror.σstep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mirror.σtwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mirror.σunique' depends on axioms: [propext, Classical.choice, Quot.sound]

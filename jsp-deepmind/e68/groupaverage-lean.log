@@ -1,0 +1,2 @@
+'E68.Grouped.avg_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Grouped.row_rearrange' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'E68.Prism.F_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Prism.system' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'E68.Coupled.old' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Coupled.combi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Coupled.good.scale_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

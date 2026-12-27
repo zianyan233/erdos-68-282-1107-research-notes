@@ -1,0 +1,2 @@
+'E68.Arc.cardGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Arc.cells' depends on axioms: [propext, Classical.choice, Quot.sound]

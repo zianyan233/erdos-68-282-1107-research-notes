@@ -1,0 +1,2 @@
+'E68.Ripple.tuned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Ripple.close' depends on axioms: [propext, Classical.choice, Quot.sound]

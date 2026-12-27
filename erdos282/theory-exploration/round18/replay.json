@@ -1,0 +1,85 @@
+{
+  "dependencies": {
+    "round15/r15-O/verify.py": "adc072a7e78556ba6c0921ec5744ba39c1c3730402b36382dedfdf6ca1d19069",
+    "round16/r16-redteam/audit_o.py": "63b5c4813c903f590e2abd406eb25094bf1d3ef32bf1c33dd25fcd6531cb6a37"
+  },
+  "runs": [
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round16/r16-O/probe.py"
+      ],
+      "sha256": "88f35b8bb17d7a62d315fb82ec3ec68a2fb4e27ac6a6a2aa923f0f6d68f7bf9c",
+      "stdout": "projected digits 4 pruned edges [1786, 352, 302, 298] mismatches 8\nprojected digits 5 pruned edges [1460, 290, 256] mismatches 0\nPASS: lag-one alignment with five digits; four-digit relaxation not decisive\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round16/r16-redteam/audit_o.py"
+      ],
+      "sha256": "63b5c4813c903f590e2abd406eb25094bf1d3ef32bf1c33dd25fcd6531cb6a37",
+      "stdout": "PASS: backwards 64 residues; roots-of-unity test 1460 arcs; exact five-test centers 256\nPASS: old factors at precision four: 813 new entry checks: 24 small lag extra valuation (q,x,p): (107, 12, 53)\nPASS: captured disk samples (not a test of all integers)\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round17/r17-O/lag.py"
+      ],
+      "sha256": "544a185693f2e604e4d957d1055f450c7e451d6895eb9b97cb7f9a72f8f08ff3",
+      "stdout": "PASS: unpruned two-lag edges and simultaneous peel [12587, 115, 20, 16] ; exactly 16 period-two lap edges\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round18/r18-X/margins.py"
+      ],
+      "sha256": "2de1768ed26157d9a9533cbfe03acdb5f6dce70b239fcd5f574dc13fe6cffad4",
+      "stdout": "PASS: exact log budgets per L -259989499979/5250000000000 -59117998319/420000000000000 target -1/10000\nPASS: mesh, forms, cover, reset, powers and index spacing\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round18/r18-O/prefix.py"
+      ],
+      "sha256": "10b91667289fb24be590ac98e0b945359fa2b9c458f3946dfda522177a3e1b70",
+      "stdout": "PASS: prefix survives on 16384 patterns and uneven multiplicities\nPASS: form-index collision bound, toy sizes 2..11\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round18/r18-redteam/audit_x.py"
+      ],
+      "sha256": "9f1fb4fb14fdf077ba0da685e1997ca681438088d45c324e56515e330f122f4d",
+      "stdout": "PASS: raw rational remainders, common finite orders and pole cost: 331053\nPASS: every omitted index, inverse bases on ternary vectors d=2..7\nPASS: controls separate the two ingredients of the window theorem\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round18/r18-redteam/audit_o.py"
+      ],
+      "sha256": "1312ae792d772325edfe87f4c8a6c08c4f3351e7099ba3ae094ba4f8c0978361",
+      "stdout": "PASS: sharp 2r-1 group threshold r=1..9; all-scale intersection control\nPASS: all 64 endpoint/cut choices covered by 24 same-side pair events\n",
+      "stderr": "",
+      "exit": 0
+    }
+  ]
+}

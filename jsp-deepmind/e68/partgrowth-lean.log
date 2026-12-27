@@ -1,0 +1,3 @@
+'E68.Part.box_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Part.rect_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Part.col_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

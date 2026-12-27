@@ -1,0 +1,2 @@
+'E68.Prism.sb_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Prism.sw_step' depends on axioms: [propext, Classical.choice, Quot.sound]

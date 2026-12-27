@@ -1,0 +1,2 @@
+'Erdos1107.Short.partial_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Short.harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]

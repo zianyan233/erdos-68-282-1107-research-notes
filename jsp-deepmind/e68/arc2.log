@@ -1,0 +1,22 @@
+mixed samples 17909
+square hits P k count 64 0 1
+square hits P k count 64 1 1
+square hits P k count 64 3 5
+square hits P k count 64 5 1
+square hits P k count 256 0 1
+square hits P k count 256 1 2
+square hits P k count 256 3 2
+square hits P k count 256 5 2
+square hits P k count 1024 0 1
+square hits P k count 1024 1 0
+square hits P k count 1024 3 1
+square hits P k count 1024 5 3
+square hits P k count 4096 0 1
+square hits P k count 4096 1 1
+square hits P k count 4096 3 3
+square hits P k count 4096 5 1
+n m log(lcm,U.den,D)/s 200 4 2.337164 2.337164 1.337164
+n m log(lcm,U.den,D)/s 350 5 2.356877 2.353505 1.356877
+n m log(lcm,U.den,D)/s 600 7 2.37884 2.383498 1.383498
+n m log(lcm,U.den,D)/s 1200 9 2.341133 2.343502 1.344415
+factorial cuts 343 unique 2363 ties mentioning a 128 drops 86 samples [(8, 4, 3, [5, 6, 7, 8]), (9, 4, 2, [8, 9]), (10, 5, 2, [6, 10]), (10, 5, 3, [6, 9, 10])]

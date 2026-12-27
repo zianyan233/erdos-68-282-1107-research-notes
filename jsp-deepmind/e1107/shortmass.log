@@ -1,0 +1,2 @@
+'Erdos1107.Short.log_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Short.pairs_hit' depends on axioms: [propext, Classical.choice, Quot.sound]

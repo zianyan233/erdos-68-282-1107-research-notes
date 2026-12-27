@@ -1,0 +1,4 @@
+'Erdos1107.Flex.Flat.cheap_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Flat.cheap_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Flat.sixth_cheap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Flat.lifted_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]

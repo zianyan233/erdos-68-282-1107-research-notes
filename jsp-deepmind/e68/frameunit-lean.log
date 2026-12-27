@@ -1,0 +1,2 @@
+'E68.Frame.unitB_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Frame.unitB_hgt' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'Erdos1107.Cloud.fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Cloud.complementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Cloud.dot_counts' depends on axioms: [propext, Classical.choice, Quot.sound]

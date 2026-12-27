@@ -1,0 +1,2 @@
+'E68.Transfer.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Transfer.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]

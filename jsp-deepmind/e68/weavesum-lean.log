@@ -1,0 +1,2 @@
+'E68.Crown.Patch.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Crown.Patch.triple' depends on axioms: [propext, Classical.choice, Quot.sound]

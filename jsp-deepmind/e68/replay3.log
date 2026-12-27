@@ -1,0 +1,457 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lean -j1 Block.lean
+'E68.blockLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.twoPrefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 Hyperbola.lean
+'E68.Hyper.factGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Hyper.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 Growth.lean
+'E68.Hyper.frontPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Hyper.superPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 Tail.lean
+'E68.Hyper.originalSummable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Hyper.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Hyper.missingAtom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Hyper.clearedTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 Poles.lean
+'E68.Poles.LX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Poles.interp' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 PoleSign.lean
+'E68.Poles.nonnegEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Poles.dualLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 PoleRoot.lean
+'E68.Poles.entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Poles.reproduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Poles.rootIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Poles.intervalRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Poles.intervalObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 PoleTail.lean
+'E68.Poles.shortLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Poles.poleTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 Mixed.lean
+'E68.Mixed.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mixed.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mixed.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mixed.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mixed.twoScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 MixedScales.lean
+'E68.Mixed.scaleMiss' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 MixedTail.lean
+'E68.Mixed.unconditionalMiss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mixed.mixedTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 SparseMod.lean
+'E68.Sparse.column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Sparse.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Sparse.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 SparseCount.lean
+'E68.Sparse.thinSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Sparse.band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Sparse.countBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Sparse.zeroDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 LayerOverlap.lean
+'E68.Layers.legendreTight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Layers.overlapPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Layers.jointCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Layers.lcmCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 LayerSkip.lean
+'E68.Layers.triExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Layers.skips' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 SparseError.lean
+'E68.Sparse.error' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 SparseIff.lean
+'E68.Sparse.rationalOfInside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Sparse.insideOfRational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Sparse.erdos68_iff_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 CounterStep.lean
+'E68.Counter.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Counter.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 Counter.lean
+'E68.Counter.sum_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Counter.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Counter.rational_companion' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 DiffCM.lean
+'E68.Differences.piece_posdif' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Differences.binomBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 DiffTail.lean
+'E68.Differences.r_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Differences.r_posdif' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Differences.diff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Differences.central' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 DiffBasis.lean
+'E68.Differences.B_strict' depends on axioms: [propext, Quot.sound]
+'E68.Differences.B_low' depends on axioms: [propext, Quot.sound]
+'E68.Differences.pos_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 DiffRate.lean
+'E68.Differences.stat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Differences.one_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 DiffGreedy.lean
+'E68.Differences.greedy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Differences.endpt_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 DiffScale.lean
+'E68.Differences.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Differences.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Differences.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 DiffLayers.lean
+'E68.Differences.clear_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Differences.res_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Differences.res_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 DiffWindow.lean
+'E68.Differences.layers_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Differences.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 DiffIff.lean
+'E68.Differences.ofSafe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Differences.safeOfRat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Differences.erdos68_iff_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 Pade.lean
+'E68.Adjacent.Tlow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Adjacent.Thigh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Adjacent.pade_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 PadeSize.lean
+'E68.Adjacent.rem_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Adjacent.approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 PadeTail.lean
+'E68.Adjacent.weight_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Adjacent.relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Adjacent.sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 StrictStep.lean
+'E68.Strict.strict_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Strict.next_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Strict.rebound' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 StrictOrbit.lean
+'E68.Strict.rational_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Strict.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Strict.represent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Strict.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 QuadFactor.lean
+'E68.Quad.F_rel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Quad.F_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Quad.F_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 QuadProduct.lean
+'E68.Quad.cone_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Quad.reduced_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 QuadGap.lean
+'E68.Quad.part_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Quad.J_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 QuadUpper.lean
+'E68.Quad.J_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Quad.F_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Quad.J_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 QuadSwitch.lean
+'E68.Quad.faster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Quad.switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Quad.R_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Quad.R_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 QuadRate.lean
+'E68.Quad.fact_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Quad.fact_ceil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Quad.scale_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Quad.scale_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 QuadSign.lean
+'E68.Quad.c_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Quad.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Quad.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Quad.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 NewNode.lean
+'E68.Newton.normed_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Newton.basis_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 NewCost.lean
+'E68.Newton.w_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Newton.cost_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 NewOpt.lean
+'E68.Newton.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Newton.lock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Newton.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 NewAccel.lean
+'E68.Newton.digit_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Newton.acceleration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Newton.z_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 BandEuler.lean
+'E68.Bands.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bands.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 BandRate.lean
+'E68.Bands.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bands.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bands.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 BandGap.lean
+'E68.Bands.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bands.cannot_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 BandLift.lean
+'E68.Bands.lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bands.apart' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 BandJump.lean
+'E68.Bands.represented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bands.twoResidues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bands.twoJumps' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 BinCount.lean
+'E68.Bins.boxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bins.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 BinTaylor.lean
+'E68.Bins.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bins.translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bins.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 BinProject.lean
+'E68.Bins.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bins.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bins.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 BinOriginal.lean
+'E68.Bins.load' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bins.level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bins.construct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bins.original' depends on axioms: [propext, Classical.choice, Quot.sound]
+exact block checks 1392 N 100
+log2_X n isolated_ge17 ties log_B/log_X
+10 6 0 1 1.70768
+25 10 0 0 2.07381
+50 17 1 2 2.30288
+100 28 1 3 2.5362
+300 64 3 9 2.83405
+750 132 4 22 3.0356
+1500 232 6 38 3.1651
+3000 413 9 65 3.29056
+5000 634 14 95 3.38014
+10000 1146 18 165 3.48582
+strong gap fails 2 4 3
+4 2 500 (5, 168000, 84, {'clean': (1, 0, 1, Fraction(0, 1), Fraction(0, 1))})
+5 2 10000 (5, 12600, 409, {'clean': (1, 0, 1, Fraction(0, 1), Fraction(0, 1)), 'borrow': (6792, 623, 6169, Fraction(43, 840), Fraction(797, 840))})
+6 2 50000 (5, 17640, 415, {'clean': (1, 0, 1, Fraction(0, 1), Fraction(0, 1)), 'borrow': (28080, 14999, 13081, Fraction(1, 18), Fraction(17, 18))})
+7 3 30000 (4, 564480, 251, {'clean': (1, 0, 1, Fraction(0, 1), Fraction(0, 1))})
+9 3 50000 (2, 7920, 10, {'clean': (1, 0, 1, Fraction(0, 1), Fraction(0, 1))})
+L M log|C| sign(off) log|off| log(1/d_next) log den(H+off) 2 2 -0.903 -1 0.0 -0.699 0.0
+L M log|C| sign(off) log|off| log(1/d_next) log den(H+off) 3 5 -5.341 -1 -1.948 -1.362 2.939
+L M log|C| sign(off) log|off| log(1/d_next) log den(H+off) 4 9 -19.916 -1 -4.797 -2.076 8.749
+L M log|C| sign(off) log|off| log(1/d_next) log den(H+off) 5 14 -54.95 -1 -8.918 -2.857 28.255
+L M log|C| sign(off) log|off| log(1/d_next) log den(H+off) 6 20 -126.771 -1 -14.517 -3.702 41.18
+L M log|C| sign(off) log|off| log(1/d_next) log den(H+off) 7 27 -256.236 -1 -21.774 -4.606 97.721
+L M log|C| sign(off) log|off| log(1/d_next) log den(H+off) 8 35 -470.713 -1 -30.824 -5.56 157.826
+L 2 r=M-0 -------
+L 2 r=M-1 -------
+L 3 r=M-0 -------
+L 3 r=M-1 --+--+-
+L 3 r=M-2 +--+--+
+L 3 r=M-3 -------
+L 3 r=M-4 -------
+L 4 r=M-0 -------
+L 4 r=M-1 +-+-+-+
+L 4 r=M-2 ---+---
+L 4 r=M-3 -+---+-
+L 4 r=M-4 -------
+L 4 r=M-5 ----++-
+L 5 r=M-0 -------
+L 5 r=M-1 +-+-+--
+L 5 r=M-2 ---+--+
+L 5 r=M-3 -------
+L 5 r=M-4 -++---+
+L 5 r=M-5 -------
+L 6 r=M-0 -------
+L 6 r=M-1 +-+-+-+
+L 6 r=M-2 ---+---
+L 6 r=M-3 --+-+--
+L 6 r=M-4 -------
+L 6 r=M-5 -+++---
+L 7 r=M-0 -------
+L 7 r=M-1 +-+-+--
+L 7 r=M-2 ---+--+
+L 7 r=M-3 -+--+--
+L 7 r=M-4 -----++
+L 7 r=M-5 -+----+
+first exceptions [(3, 1, 2, '+', '47/5690'), (3, 1, 5, '+', '31/14420'), (3, 2, 0, '+', '3/5'), (3, 2, 3, '+', '23/210'), (3, 2, 6, '+', '1621/113220')]
+3 bits 3 logM/logX 0.898244 whole-only [3, 2] nodes 3
+4 bits 5 logM/logX 1.0 whole-only [2] nodes 5
+5 bits 7 logM/logX 1.0 whole-only [3, 2] nodes 9
+6 bits 12 logM/logX 1.210707 whole-only [3, 2] nodes 7
+7 bits 15 logM/logX 1.162612 whole-only [3, 2] nodes 11
+8 bits 22 logM/logX 1.386091 whole-only [3, 2] nodes 15
+9 bits 26 logM/logX 1.370645 whole-only [4, 3, 2] nodes 17
+10 bits 29 logM/logX 1.290116 whole-only [3, 2] nodes 15
+12 bits 45 logM/logX 1.539604 whole-only [4, 3, 2] nodes 25
+15 bits 61 logM/logX 1.500488 whole-only [4, 3, 2] nodes 33
+20 bits 92 logM/logX 1.500699 whole-only [5, 4, 3, 2] nodes 41
+30 bits 175 logM/logX 1.622356 whole-only [8, 6, 5, 4, 3, 2] nodes 127
+50 bits 368 logM/logX 1.714587 whole-only [9, 8, 7, 6, 5, 4, 3, 2] nodes 367
+80 bits 711 logM/logX 1.800319 whole-only [11, 10, 9, 8, 7, 6, 5, 4, 3, 2] nodes 1247
+100 bits 955 logM/logX 1.818543 whole-only [12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2] nodes 2623
+150 bits 1621 logM/logX 1.856683 whole-only [12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2] nodes 8087
+200 bits 2387 logM/logX 1.916422 whole-only [16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2] nodes 29509
+300 bits 3926 logM/logX 1.923273 whole-only [18, 17, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2] nodes 204889
+N 500 both formulas ok; outside upper 494 inside [53, 471] boundary []
+N 100 B 52 density 0.52 relative 2.05352
+N 300 B 142 density 0.47333 relative 1.78114
+N 1000 B 430 density 0.43 relative 1.59049
+N 3000 B 1201 density 0.40033 relative 1.48136
+N 10000 B 3709 density 0.3709 relative 1.38589
+N 30000 B 10519 density 0.35063 relative 1.3282
+N 3 factorial [3, 4, 5] min (2, 10) min-set [4, 5]
+N 4 factorial [3, 4, 5, 6] min (2, 115) min-set [5, 6]
+N 5 factorial [4, 6, 7] min (3, 120) min-set [4, 6, 7]
+N 6 factorial [4, 5, 7, 8] min (4, 720) min-set [4, 5, 7, 8]
+N 7 factorial [4, 5, 8, 9] min (4, 5040) min-set [4, 5, 8, 9]
+N 8 factorial [4, 5, 6, 9, 10] min (5, 40320) min-set [4, 5, 6, 9, 10]
+overlap tests 15635
+prefix through 11 goal bits 835 835 j[:9] [0, 0, 0, 0, 13, 158, 83, 129, 325] n checked through 149 residual < 2^- 1729
+prefix through 27 goal bits 6142 6142 j[:9] [0, 0, 0, 0, 0, 0, 1, 69, 281] n checked through 149 residual < 2^- 1729
+prefix through 49 goal bits 23264 23264 j[:9] [0, 0, 0, 0, 0, 0, 0, 0, 0] n checked through 149 residual < 2^- 1729
+s,h 100 6 k,rootLo,rootHi,vs1 (50, 0.69798, 0.69798, '<') limit 0.64872
+s,h 100 6 k,rootLo,rootHi,vs1 (65, 0.97595, 0.97595, '<') limit 0.91554
+s,h 100 6 k,rootLo,rootHi,vs1 (70, 1.0784, 1.0784, '>') limit 1.01375
+s,h 100 6 k,rootLo,rootHi,vs1 (100, 1.81537, 1.81537, '>') limit 1.71828
+s,h 240 10 k,rootLo,rootHi,vs1 (120, 0.68696, 0.68696, '<') limit 0.64872
+s,h 240 10 k,rootLo,rootHi,vs1 (156, 0.96277, 0.96277, '<') limit 0.91554
+s,h 240 10 k,rootLo,rootHi,vs1 (168, 1.06441, 1.06441, '>') limit 1.01375
+s,h 240 10 k,rootLo,rootHi,vs1 (240, 1.79527, 1.79527, '>') limit 1.71828
+s,h 500 14 k,rootLo,rootHi,vs1 (250, 0.67548, 0.67548, '<') limit 0.64872
+s,h 500 14 k,rootLo,rootHi,vs1 (325, 0.94866, 0.94866, '<') limit 0.91554
+s,h 500 14 k,rootLo,rootHi,vs1 (350, 1.0493, 1.0493, '>') limit 1.01375
+s,h 500 14 k,rootLo,rootHi,vs1 (500, 1.77248, 1.77248, '>') limit 1.71828
+m,h,b 8 2 1 Mbits,Pdenbits,err,dist,out (67, 21, 0.22344414609016242, 0.3694586191129401, True)
+m,h,b 8 2 2 Mbits,Pdenbits,err,dist,out (68, 20, 0.16007347736551, 0.4521024234110654, True)
+m,h,b 8 2 4 Mbits,Pdenbits,err,dist,out (69, 26, 0.22973252095568086, 0.18620958695320836, True)
+m,h,b 12 4 1 Mbits,Pdenbits,err,dist,out (175, 89, 0.04922931999211428, 0.35484017138049384, True)
+m,h,b 12 4 2 Mbits,Pdenbits,err,dist,out (176, 88, 0.03858827068657655, 0.3501900265366643, True)
+m,h,b 12 4 4 Mbits,Pdenbits,err,dist,out (177, 83, 0.057622169785885365, 0.2800655753394037, True)
+m,h,b 16 6 1 Mbits,Pdenbits,err,dist,out (343, 178, 0.038872525683281055, 0.3375183054401274, True)
+m,h,b 16 6 2 Mbits,Pdenbits,err,dist,out (344, 179, 0.017894417125689316, 0.384814023360618, True)
+m,h,b 16 6 4 Mbits,Pdenbits,err,dist,out (345, 174, 0.034465228410404614, 0.22904834743779004, True)
+m,h,b 24 8 1 Mbits,Pdenbits,err,dist,out (886, 423, 0.0039011755474385214, 0.11578388788655683, False)
+m,h,b 24 8 2 Mbits,Pdenbits,err,dist,out (887, 422, 0.024701560106248695, 0.214668566761742, True)
+m,h,b 24 8 4 Mbits,Pdenbits,err,dist,out (888, 425, 0.004828534689941394, 0.47391171904604, True)
+m,h,b 32 10 1 Mbits,Pdenbits,err,dist,out (1728, 722, 0.005675885515485559, 0.2999863140462883, True)
+m,h,b 32 10 2 Mbits,Pdenbits,err,dist,out (1729, 727, 0.014895547081932779, 0.3964835958564618, True)
+m,h,b 32 10 4 Mbits,Pdenbits,err,dist,out (1730, 726, 0.000867104978693729, 0.17810881910190451, True)
+m,h,b 48 14 1 Mbits,Pdenbits,err,dist,out (4409, 1700, 0.010451951208221795, 0.4964665360469851, True)
+m,h,b 48 14 2 Mbits,Pdenbits,err,dist,out (4410, 1699, 0.002030810233137712, 0.025940020089335655, False)
+m,h,b 48 14 4 Mbits,Pdenbits,err,dist,out (4411, 1699, 0.00823440912625382, 0.047707251518692914, False)
+Pade exact triples 2220
+rigorously positive bounds 304 negative when forcing k<4 [(2, 1, 4), (2, 1, 6), (2, 1, 10), (2, 1, 40)]
+m,b 8 1 Mbits,Udenbits,err,dist,out (67, 22, 0.2234446, 0.3694591, True)
+m,b 8 2 Mbits,Udenbits,err,dist,out (68, 14, 0.16007439, 0.4521033, True)
+m,b 8 4 Mbits,Udenbits,err,dist,out (69, 23, 0.22973437, 0.1862077, True)
+m,b 16 1 Mbits,Udenbits,err,dist,out (343, 39, 0.71956895, 0.0182147, False)
+m,b 16 2 Mbits,Udenbits,err,dist,out (344, 40, 0.62604981, 0.2233414, True)
+m,b 16 4 Mbits,Udenbits,err,dist,out (345, 38, 0.7904149, 0.015002, False)
+m,b 24 1 Mbits,Udenbits,err,dist,out (886, 58, 1.87656458, 0.2431205, True)
+m,b 24 2 Mbits,Udenbits,err,dist,out (887, 63, 1.85207721, 0.3872929, True)
+m,b 24 4 Mbits,Udenbits,err,dist,out (888, 65, 2.07851398, 0.4002263, True)
+m,b 32 1 Mbits,Udenbits,err,dist,out (1728, 85, 3.42466208, 0.2810275, True)
+m,b 32 2 Mbits,Udenbits,err,dist,out (1729, 85, 3.316669, 0.0947101, False)
+m,b 32 4 Mbits,Udenbits,err,dist,out (1730, 85, 3.3495672, 0.4731911, True)
+m,b 48 1 Mbits,Udenbits,err,dist,out (4409, 135, 4.01508602, 0.4988994, True)
+m,b 48 2 Mbits,Udenbits,err,dist,out (4410, 135, 4.13591366, 0.1079428, False)
+m,b 48 4 Mbits,Udenbits,err,dist,out (4411, 132, 4.18750075, 0.1315591, True)
+m,b 60 1 Mbits,Udenbits,err,dist,out (7359, 178, 3.90734261, 0.4580684, True)
+m,b 60 2 Mbits,Udenbits,err,dist,out (7360, 178, 3.92511203, 0.19429, True)
+m,b 60 4 Mbits,Udenbits,err,dist,out (7361, 177, 3.88607138, 0.4244274, True)
+m,b 72 1 Mbits,Udenbits,err,dist,out (11167, 216, 3.54162838, 0.3997813, True)
+m,b 72 2 Mbits,Udenbits,err,dist,out (11168, 216, 3.54777785, 0.2640837, True)
+m,b 72 4 Mbits,Udenbits,err,dist,out (11169, 217, 3.49516138, 0.072227, False)
+m 4 generic head [5, 10, 39, 43, 107, 284, 3795, 44593] dips at [] product bits 1124 steps 42
+m 4 forcing tie head [6, 5, 72, 80, 113, 189, 194, 197] dips at [1] product bits 397 steps 25
+m 7 generic head [8, 16, 16, 17, 41, 43, 43, 61] dips at [] product bits 975 steps 42
+m 7 forcing tie head [9, 8, 22680, 26880, 35498, 1047237, 1230941, 22594309] dips at [1] product bits 735 steps 25
+m 13 generic head [14, 28, 28, 28, 28, 28, 28, 32] dips at [] product bits 1117 steps 42
+m 13 forcing tie head [15, 14, 46702656000, 58118860800, 72114395294, 75763073819, 182431731909, 233676643860] dips at [1] product bits 1016 steps 25
+m 21 generic head [22, 44, 44, 44, 44, 44, 44, 44] dips at [] product bits 662 steps 42
+m 21 forcing tie head [23, 22, 587545834974658560000, 749333818518405120000, 899087275697108562580, 2385559854728702085983, 3757752111056945980128, 5492267067679079534458] dips at [1] product bits 1928 steps 25
+n=i+1; t,a,C,b = 0.79681213002002 0.1619025594729787 1.467637712943297 -0.07795386145788168
+n h_pair pred h_pair-pred
+6 5 5.360769 -0.360769 signs + - min_margin_bits 105
+8 10 9.738133 0.261867 signs + - min_margin_bits 114
+9 12 12.412523 -0.412523 signs + - min_margin_bits 114
+10 15 15.410717 -0.410717 signs + - min_margin_bits 117
+12 22 22.378522 -0.378522 signs + - min_margin_bits 124
+16 40 40.199793 -0.199793 signs + - min_margin_bits 140
+20 63 63.201947 -0.201947 signs + - min_margin_bits 156
+24 91 91.384982 -0.384982 signs + - min_margin_bits 172
+28 125 124.748899 0.251101 signs + - min_margin_bits 186
+32 163 163.293697 -0.293697 signs + - min_margin_bits 208
+36 207 207.019378 -0.019378 signs + - min_margin_bits 228
+40 256 255.925941 0.074059 signs + - min_margin_bits 246
+44 310 310.013385 -0.013385 signs + - min_margin_bits 266
+48 369 369.281712 -0.281712 signs + - min_margin_bits 288
+64 658 658.163836 -0.163836 signs + - min_margin_bits 376
+80 1030 1029.940072 0.059928 signs + - min_margin_bits 470
+96 1484 1484.610417 -0.610417 signs + - min_margin_bits 570
+128 2642 2642.63344 -0.63344 signs + - min_margin_bits 780
+160 4132 4132.232905 -0.232905 signs + - min_margin_bits 1000
+192 5953 5953.408811 -0.408811 signs + - min_margin_bits 1230
+240 9307 9306.878499 0.121501 signs + - min_margin_bits 1587
+polynomials 3900 D<=4, finite cost j<=D+5
+finite acceleration checked all N to 24
+D 1 proven minimizer s 3 cost upper bit-exponent <= -1
+D 2 proven minimizer s 3 cost upper bit-exponent <= -4
+D 4 proven minimizer s 4 cost upper bit-exponent <= -14
+D 8 proven minimizer s 7 cost upper bit-exponent <= -48
+D 16 proven minimizer s 11 cost upper bit-exponent <= -201
+D 24 proven minimizer s 16 cost upper bit-exponent <= -485
+D 32 proven minimizer s 21 cost upper bit-exponent <= -915
+D 48 proven minimizer s 30 cost upper bit-exponent <= -2261
+D 64 proven minimizer s 38 cost upper bit-exponent <= -4307
+D 96 proven minimizer s 56 cost upper bit-exponent <= -10691
+n 4 b_n 0.912719942 fourth scale -5.65630507
+n 8 b_n 0.977636243 fourth scale 3.60194909
+n 16 b_n 0.995332641 fourth scale 1.88004631
+n 32 b_n 0.998930564 fourth scale 1.38440998
+n 64 b_n 0.999744345 fourth scale 1.18130898
+n 96 b_n 0.999888089 fourth scale 1.11867701
+checked 28920 residue pairs by independent search
+jump and affine checks ok up to n = 180
+sample n 100 r 3 bitlength(P,H) 62 29 log(H)/n 0.2004
+sample n 300 r 8 bitlength(P,H) 203 100 log(H)/n 0.22977
+sample n 1000 r 25 bitlength(P,H) 677 339 log(H)/n 0.23432
+sample n 2000 r 45 bitlength(P,H) 1380 689 log(H)/n 0.2387
+sample n 4000 r 83 bitlength(P,H) 2779 1389 log(H)/n 0.24055
+sample n 8000 r 153 bitlength(P,H) 5588 2794 log(H)/n 0.24201
+sample n 12000 r 214 bitlength(P,H) 8417 4208 log(H)/n 0.24306
+dyadic start; sample count; H<=n^2; H<=n^10; H<=2^(n/3); min(log H/log P),arg
+2 2 2 2 2 0.0 2
+4 4 4 4 4 0.0 4
+8 8 8 8 8 0.301 13
+16 16 15 16 12 0.3243 16
+32 32 9 32 29 0.3309 36
+64 64 0 64 45 0.4407 67
+128 128 0 111 92 0.4579 170
+256 256 0 0 100 0.4863 340
+512 512 0 0 77 0.4912 717
+1024 1024 0 0 5 0.4946 1228
+2048 405 0 0 0 0.4976 2248
+4096 128 0 0 0 0.4987 4096
+8192 120 0 0 0 0.4995 8288
+total 2699 all n<=2400, then step 32
+finite identities 6504 tiny alphabet h>0 0 zero spills 0 extra double roots tested
+exact first cancellation 1 1 2 D 6 a [0, 1, -3] h 0 M 3
+exact first cancellation 1 1 3 D 6 a [0, 0, 1, -3] h 0 M 3
+exact first cancellation 2 3 2 D 60 a [0, 1, -25] h 0 M 35
+exact first cancellation 1 1 4 D 30 a [0, 0, 0, 1, -15] h 0 M 15
+exact first cancellation 1 1 6 D 30 a [0, 0, 0, 0, 0, 1, -15] h 0 M 15
+exact first cancellation 1 2 3 D 60 a [0, 0, 3, -85] h 0 M 95
+signed countermodel verified on 16 pairs
+2 1 1 h 0 log2 M 4.6 ratio 2.29 terms 3 a [-1, -3, 30]
+2 1 3 h 0 log2 M 20.9 ratio 3.49 terms 3 a [117, 3571, -116642]
+2 2 5 h 0 log2 M 40.3 ratio 4.03 terms 3 a [217613, -13968374, -816284763]
+2 4 10 h 0 log2 M 67.7 ratio 3.39 terms 3 a -
+2 8 20 h 0 log2 M 133.0 ratio 3.32 terms 3 a -
+3 1 1 h 0 log2 M 9.9 ratio 3.3 terms 4 a [5, 6, -27, -180]
+3 1 3 h 0 log2 M 51.9 ratio 5.77 terms 4 a [4486667, 2019690785, 213408231540, -81522804329400]
+3 2 5 h 0 log2 M 80.0 ratio 5.33 terms 4 a [-57745864903, 61076855956655, 14557662705614490, -24880369171240238040]
+3 4 10 h 0 log2 M 158.7 ratio 5.29 terms 4 a -
+3 8 20 h 0 log2 M 271.8 ratio 4.53 terms 4 a -
+4 1 1 h 0 log2 M 24.3 ratio 6.06 terms 5 a -
+4 1 3 h 0 log2 M 91.3 ratio 7.61 terms 5 a -
+4 2 5 h 0 log2 M 132.2 ratio 6.61 terms 5 a -
+4 4 10 h 0 log2 M 260.9 ratio 6.52 terms 5 a -
+4 8 20 h 0 log2 M 441.0 ratio 5.51 terms 5 a -
+6 1 1 h 0 log2 M 59.4 ratio 9.9 terms 7 a -
+6 1 3 h 0 log2 M 232.5 ratio 12.92 terms 7 a -
+6 2 5 h 0 log2 M 323.2 ratio 10.77 terms 7 a -
+6 4 10 h 0 log2 M 576.0 ratio 9.6 terms 7 a -
+6 8 20 h 0 log2 M 990.8 ratio 8.26 terms 7 a -
+10 1 1 h 0 log2 M 167.7 ratio 16.77 terms 11 a -
+10 1 3 h 0 log2 M 607.3 ratio 20.24 terms 11 a -
+10 2 5 h 0 log2 M 957.1 ratio 19.14 terms 11 a -
+10 4 10 h 0 log2 M 1687.8 ratio 16.88 terms 11 a -
+10 8 20 h 0 log2 M 3008.7 ratio 15.04 terms 11 a -
+16 1 1 h 0 log2 M 426.9 ratio 26.68 terms 17 a -
+16 1 3 h 0 log2 M 1396.7 ratio 29.1 terms 17 a -
+16 2 5 h 0 log2 M 2504.4 ratio 31.3 terms 17 a -
+16 4 10 h 0 log2 M 4248.8 ratio 26.56 terms 17 a -
+16 8 20 h 0 log2 M 7865.5 ratio 24.58 terms 17 a -

@@ -1,0 +1,8 @@
+SPDX-License-Identifier: LicenseRef-AllRightsReserved-NoClaude
+Copyright (c) 2026 Yuanhongde Wang (zianyan233). All rights reserved.
+
+# R26-O | Return to the unrestricted high branch
+
+The local tests for the five bounded words do not control high heads. Return to the [inventory argument](../../../../math-sprint-20261215/sync-erdos282-odd-greedy-notes/updates/2026-12-22/global-prime-inventory-and-attacks/unrestricted-prime-inventory.md) and its long prime corridors. On a cancellation-free climb with rises at most three, if $3,p$ divide the denominator throughout, the reduced heads avoid multiples of both. Model the remaining congruence $a_{i+1}=a_i n_i-b_i,\ b_{i+1}=b_i n_i$ with odd choices by residues of $(a_i,b_i)$ modulo $(24p,8)$. The [first relaxation](corridor.py) finds maximum gains 16 and 64 at $p=5,7$ and positive cycles at $11,13,17,19,23$ using rises from $\{-5,-1,3\}$. This does **not** establish realizability. Recheck with explicit potential certificates and seek a stronger obstruction for variable $p$.
+
+New two-step filter: for an odd initial head $a$, even middle $y$, odd final head $a'$, rises $s=y-a$, $t=a'-y$, $b^2\equiv st\bmod 2y$ by the exact secant identity. If $3\mid b$ then a net gain two cannot come from $1,1$. For $3,-1$ or $-1,3$, the middle $y$ must have exactly one factor of two and every odd prime divisor must be 1 modulo 3 (check exceptions). This should force the order $3,-1$. Audit the effect of downward switches, especially $-5,3$, and test whether a uniform bound on the gain can arise without a second large persistent prime. Avoid converting a finite residue cycle of the relaxation into a genuine greedy trajectory.

@@ -1,0 +1,5 @@
+'Erdos1107.Split.fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Split.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Split.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Split.Grid.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Split.split_positive' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'E68.Quad.cone_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Quad.reduced_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

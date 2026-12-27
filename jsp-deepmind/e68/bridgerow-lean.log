@@ -1,0 +1,4 @@
+'E68.Bridge.nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bridge.row_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bridge.real_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bridge.original' depends on axioms: [propext, Classical.choice, Quot.sound]

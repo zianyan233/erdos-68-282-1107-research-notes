@@ -1,0 +1,5 @@
+'Erdos1107.Slope.pencil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Slope.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Slope.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Slope.sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Slope.height_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

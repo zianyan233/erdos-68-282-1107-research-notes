@@ -1,0 +1,10 @@
+SPDX-License-Identifier: LicenseRef-AllRightsReserved-NoClaude
+Copyright (c) 2026 Yuanhongde Wang (zianyan233). All rights reserved.
+
+# R37-O | Beyond the fourth step: consecutive equality tests
+
+Use the [R35 chain](../../round35/r35-O/report.md) beyond the initial cancellations and the decoding in [R36](../../round36/r36-O/report.md). Take four successive reduced heads A,B,C,D with three cancellations one, choices $up,vq,\ldots$ where p,q are the large prime factors. Let $U=uv$, $\alpha=A-B,\ \beta=B-C,\ \gamma=C-D$. Write $f=(eC+vB)/p$ with e the signed CRT offset for p,q, hence $fp\equiv vB\bmod C$. By squaring the denominator $up(Aup-B)$ modulo C, the same elimination predicts
+$$ U^2\beta^3(U(\alpha+\beta)-f)^2-\gamma f^4\equiv0\bmod C . $$
+On a long block with small drops and very accurate simultaneous CRT heights, this must vanish at every row (make the word “small” quantitative using $u_{j+1}<25u_j^2$). For $g=f/U$ the equality reads $\beta^3(\alpha+\beta-g)^2=\gamma g^4$. Thus consecutive drops have the same sign and square class. With jumps bounded, the denominator of g divides both U and a bounded jump; only boundedly many nonintegral cases are possible by the disjoint cofactor support.
+
+Write three consecutive drops as $\lambda(a^2,b^2,c^2)$ with common signed squarefree $\lambda$ and positive odd a,b,c. Then $g/\lambda$ satisfies a quadratic, requiring $b^6\pm4 b^3 c(a^2+b^2)$ square. [First graph](triples.py) trims dead ends, not strongly connected components: do not interpret an off-diagonal bridge as a cycle. Test whether all long bounded paths under the sharpened conditions force a long constant jump run. Combine with the entering small primes: an initially present prime not dividing the common drop forbids a constant run of its own length, and the cofactor bounds give many fixed distinct arriving primes early in any long chain. Aim for a real bound on repeated CRT concentration; a failure of the test to contradict survival is not a proof of boundedness.

@@ -1,0 +1,5 @@
+'Erdos1107.Flex.Contact.val_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Contact.last_eq' depends on axioms: [propext, Quot.sound]
+'Erdos1107.Flex.Contact.positive_s' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Contact.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Contact.Data.lift' depends on axioms: [propext, Classical.choice, Quot.sound]

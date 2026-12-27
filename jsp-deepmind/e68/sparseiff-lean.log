@@ -1,0 +1,9 @@
+SparseIff.lean:40:4: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+SparseIff.lean:40:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'E68.Sparse.rationalOfInside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Sparse.insideOfRational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Sparse.erdos68_iff_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]

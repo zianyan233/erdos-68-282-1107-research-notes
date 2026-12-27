@@ -1,0 +1,4 @@
+'Erdos1107.Conic.Mark.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Conic.Mark.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Conic.Mark.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Conic.Mark.witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]

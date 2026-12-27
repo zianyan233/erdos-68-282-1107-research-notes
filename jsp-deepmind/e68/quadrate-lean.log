@@ -1,0 +1,4 @@
+'E68.Quad.fact_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Quad.fact_ceil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Quad.scale_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Quad.scale_top' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'Erdos1107.Top.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Top.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Top.cofactor_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

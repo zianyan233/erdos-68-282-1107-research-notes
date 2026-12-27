@@ -1,0 +1,2 @@
+'E68.Quad.part_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Quad.J_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

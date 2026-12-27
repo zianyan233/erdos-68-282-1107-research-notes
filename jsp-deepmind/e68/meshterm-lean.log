@@ -1,0 +1,5 @@
+'E68.Mesh.sum_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mesh.full_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mesh.base_deg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mesh.base_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mesh.full_low' depends on axioms: [propext, Classical.choice, Quot.sound]

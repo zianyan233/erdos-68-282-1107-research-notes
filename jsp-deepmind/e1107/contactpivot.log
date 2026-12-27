@@ -1,0 +1,4 @@
+'Erdos1107.Contact.pivot_one' depends on axioms: [propext, Quot.sound]
+'Erdos1107.Contact.pivot_two' depends on axioms: [propext, Quot.sound]
+'Erdos1107.Contact.all_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Contact.pivot' depends on axioms: [propext, Classical.choice, Quot.sound]

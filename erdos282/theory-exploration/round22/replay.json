@@ -1,0 +1,84 @@
+{
+  "dependencies": {
+    "../../math-sprint-20261215/sync-erdos282-odd-greedy-notes/updates/2026-12-21/atg-witt-jets-and-carries/experiments/residues.py": "6934468d2d33a9375b4483371c0f0a6f8f62ef0bd270c3e6db3ba64903d3df2c"
+  },
+  "runs": [
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round21/r21-X/decoder.py"
+      ],
+      "sha256": "c0ca838c6a44b3323dfc8375da441eeb1a32435af158c9e93f836fa7803a0f35",
+      "stdout": "PASS [('loss', 2380), ('pair', 230), ('retained', 2752), ('triple', 298), ('windows', 104334)]\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round21/r21-O/cover.py"
+      ],
+      "sha256": "ecb980761a976af68cf2fc199c20acfa6eaa8a1e5cf8cafde440ef55af59afc4",
+      "stdout": "PASS: all 4096 finite families, local marginal ratios through level four; constant 216/385\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round21/r21-redteam/audit_o.py"
+      ],
+      "sha256": "1a7821de5c05a9e11c441af2331eccc50315c215b67d323b85e5cce3f8e86aef",
+      "stdout": "PASS: complete periods 1575 families 1024 false independence cases (joint miss below product) 1023\nPASS: odd-shift obstruction and prime-power misses\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round22/r22-X/charge.py"
+      ],
+      "sha256": "9d4f376e609c14e925d24f610a17a5babdde06eb39da0a4b22a96c8ef4d8890e",
+      "stdout": "PASS: direct square histories [('blocks', 443374), ('charges', 12974), ('payments', 2655), ('steps', 147924)]\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round22/r22-O/shifts.py"
+      ],
+      "sha256": "d3dc05e915311ef44edb8fcc69581abac6a381b483999ee314576dc6af539bc7",
+      "stdout": "PASS: six shift menus; CRT inequalities 252\nPASS: exact shifted valuations at 17; all zero and single positive ratios\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round22/r22-redteam/audit_x.py"
+      ],
+      "sha256": "d4a3f207d6c71a8cb5821810c2700e2bc25411dec83d48cfa45acf39a54b6fa4",
+      "stdout": "PASS: local cases 41740 strict inert rise/switch/payment [12, 120, 120012] split exception 26869761065/671088641024\nPASS: one four-level supply funds two successive two-level drops; initial stock required on suffix\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round22/r22-redteam/audit_o.py"
+      ],
+      "sha256": "45d961deaa5d04b67c33daceca83a8928736c3721381a25c477d60e10264e56c",
+      "stdout": "PASS: two-lap prefixes, (start bits, quotient bits) [(65, 4019975), (92, 5658027), (98, 6088266), (93, 5723643), (95, 5855466)]\nPASS: 4860 distinct pair comparisons on auxiliary integral orbits\n",
+      "stderr": "",
+      "exit": 0
+    }
+  ]
+}

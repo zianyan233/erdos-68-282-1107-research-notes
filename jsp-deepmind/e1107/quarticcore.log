@@ -1,0 +1,2 @@
+'Erdos1107.Quartic.strong_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Quartic.glue' depends on axioms: [propext, Classical.choice, Quot.sound]

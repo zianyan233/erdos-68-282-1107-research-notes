@@ -1,0 +1,3 @@
+'Erdos1107.BalancedShape.hadamard' depends on axioms: [propext, Quot.sound]
+'Erdos1107.BalancedShape.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.BalancedShape.divide' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'E68.Crown.ridge_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Crown.digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Crown.keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Crown.survive' depends on axioms: [propext, Classical.choice, Quot.sound]

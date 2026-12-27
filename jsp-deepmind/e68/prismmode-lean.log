@@ -1,0 +1,5 @@
+'E68.Prism.p_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Prism.q_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Prism.jp_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Prism.jq_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Prism.independent' depends on axioms: [propext, Classical.choice, Quot.sound]

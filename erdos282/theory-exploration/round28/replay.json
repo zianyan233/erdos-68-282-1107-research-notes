@@ -1,0 +1,128 @@
+{
+  "dependencies": {
+    "../../math-sprint-20261215/sync-erdos282-odd-greedy-notes/verification/experiments/r2_jump_graph.py": "657b227b7db234ec53ce139a93e9f06e31b2a35dd579f521685106deff19df46"
+  },
+  "runs": [
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "../../math-sprint-20261215/sync-erdos282-odd-greedy-notes/verification/experiments/r2_jump_graph.py"
+      ],
+      "sha256": "657b227b7db234ec53ce139a93e9f06e31b2a35dd579f521685106deff19df46",
+      "stdout": "Extra inverse test, discriminants [-2821959, -3918815316, 885822480] all nonsquares mod 41.\nA nonconstant closed walk passes all tests on triples: [441, 81, 63, 7, 147, 147, 441]\nB=39, J≤1680: 133 edges, 20 loops, 109 vertices incident to non-loop edges. Longest path without loops = 7.\nB=999, J≤1002000: 13883 edges, 500 loops, 12153 vertices incident to non-loop edges. Longest path without loops = 27.\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round24/r24-redteam/audit_x.py"
+      ],
+      "sha256": "572920d8c4c3275bba45d3cf01b236bb63e924d531a46c3a6705e684c3d0905b",
+      "stdout": "PASS direct rationals [('den', 7), ('int', 631), ('one', 16)]\nPASS independent polynomial test\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round27/r27-O/links.py"
+      ],
+      "sha256": "8bcdf0d439e938cf9edf4f9b37bd6c0a0ef277a2e33e31e23f8ea7cd5358afe4",
+      "stdout": "PASS exit density x64 [(2, 1), (4, 10), (8, 283), (16, 2)] weak starts/closure 46 65\nPASS exceptional ratios 279 min post-center budgets x64 (exceptional, ordinary) 15 20\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round27/r27-redteam/audit_o.py"
+      ],
+      "sha256": "3c4deb5b8b3048ec532d3f04ed69879f53f0c246abbc9cc44aac9a6b0ad7c15a",
+      "stdout": "PASS uncompressed exits/weak/closure 919 46 65\nPASS shifted lower bounds x64 15 ordinary third-center conflicts 198\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round28/r28-O/turn.py"
+      ],
+      "sha256": "811677040e104537517cb3680fc59eb839df4d5428c292a57695dae682b65521",
+      "stdout": "1 total 49999 D2 lost 314 D3 lost 1 both lost []\n3 total 49996 D2 lost 181 D3 lost 1 both lost []\n5 total 49993 D2 lost 139 D3 lost 1 both lost []\n7 total 49990 D2 lost 118 D3 lost 1 both lost []\n9 total 49987 D2 lost 311 D3 lost 1 both lost []\n11 total 49984 D2 lost 93 D3 lost 1 both lost []\n15 total 49978 D2 lost 80 D3 lost 1 both lost []\n25 total 49963 D2 lost 308 D3 lost 4 both lost [831]\n81 total 49879 D2 lost 302 D3 lost 1 both lost []\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round28/r28-O/bridge.py"
+      ],
+      "sha256": "8a1a911be1260cf2ef82bb4392abff5c32b5f4b76e47b266f69d4e299e0dc18e",
+      "stdout": "PASS dips [((11, 3), 62), ((29, 15), 63), ((109, 21), 62)] exceptions [(909, 109, 21)]\nPASS seed/closure/shortfalls/incoming checks 919 2123 246 1016 [(8, 2), (16, 63), (32, 2056), (64, 2)]\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round28/r28-X/split.py"
+      ],
+      "sha256": "25739f88cbcad94c3f46fb827cdd7c73bf14e338883d373fa88e8952433d6fd9",
+      "stdout": "PASS [('D next', 904), ('equal', 1632), ('other', 653), ('resonant', 75), ('rows', 21358)]\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round28/r28-X/polynomial.py"
+      ],
+      "sha256": "41bfb8659b8ac2eba0a3e8d8278c5a525fef9ecc9c8e406024eca3c02a2ea1e3",
+      "stdout": "PASS degree, stripped multiplicities 3 [((0, 0), 25122), ((0, 1), 159)]\nPASS degree, stripped multiplicities 5 [((0, 0), 25202), ((0, 1), 79)]\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round28/r28-redteam/cross.py"
+      ],
+      "sha256": "91418f42ba38a4515153036b2d36ca1d4245106d11d5a81107b0add222eeb695",
+      "stdout": "PASS scaled dips 67 holes [(909, 109, 21)]\nPASS density x256 8 reachable 2\nPASS density x256 16 reachable 65\nPASS density x256 32 reachable 2121\nPASS density x256 64 reachable 2123\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round28/r28-redteam/audit_turn.py"
+      ],
+      "sha256": "6fc9eca21b2949469a2d680cc5fd29dcb13b48280bc54486009ff60445f88fb4",
+      "stdout": "PASS forward at actual finite-field centers [(0, 2961), (1, 1464), (2, 768), (3, 393), (4, 243), (5, 117), (6, 21), (7, 24), (8, 24), (10, 1438), (11, 538)]\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round28/r28-redteam/audit_x.py"
+      ],
+      "sha256": "0d3c976d5eb02825b059d1ae8c4fe849a16f0c082fad4e31e43216c980609b6b",
+      "stdout": "PASS actual strict rational samples [('DD', 4387), ('after D, nonzero', 132), ('after D, zero', 12), ('cubic collision', 42), ('cubic plain', 3612), ('quintic plain', 2754)]\n",
+      "stderr": "",
+      "exit": 0
+    }
+  ]
+}

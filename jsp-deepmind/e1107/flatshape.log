@@ -1,0 +1,3 @@
+'Erdos1107.Flex.Flat.cheap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Flat.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Flat.four' depends on axioms: [propext, Classical.choice, Quot.sound]

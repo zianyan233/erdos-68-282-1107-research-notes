@@ -1,0 +1,85 @@
+{
+  "dependencies": {
+    "round15/r15-O/verify.py": "adc072a7e78556ba6c0921ec5744ba39c1c3730402b36382dedfdf6ca1d19069",
+    "round16/r16-redteam/audit_o.py": "63b5c4813c903f590e2abd406eb25094bf1d3ef32bf1c33dd25fcd6531cb6a37"
+  },
+  "runs": [
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round17/r17-O/lag.py"
+      ],
+      "sha256": "544a185693f2e604e4d957d1055f450c7e451d6895eb9b97cb7f9a72f8f08ff3",
+      "stdout": "PASS: unpruned two-lag edges and simultaneous peel [12587, 115, 20, 16] ; exactly 16 period-two lap edges\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round17/r17-redteam/audit_o.py"
+      ],
+      "sha256": "4163f2b2dcd9cf7d5c86bd3bd690dccb7cb95b6af968e8c4acd9a9e686c2e134",
+      "stdout": "PASS: reverse disks, coset tags, length-7 centers: 16 ; one-lag relaxation fails\nPASS: truncated layers 31200 ; repeated prime (q,X,period,higher period) (31, 51, 1, 31)\nPASS: CRT pair classes; replacing lag +2 by +1 breaks the roughness argument\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round20/r20-X/budget.py"
+      ],
+      "sha256": "ad475f1e07a89a9279c3f15331da8f6cff6d3f5cfb5da85756a7d498b689fc15",
+      "stdout": "PASS: adjusted budgets -107421874796390813/66796875000000000000 -610273376572189/25650000000000000000000 and 160-root concentration\ninterior length 7 survivors ['DDDDDDD', 'DDDDDDR', 'RDDDDDD', 'RDDDDDR', 'SDDDDDD', 'SDDDDDR', 'TDDDDDD', 'TDDDDDR', 'TSDDDDD', 'TSDDDDR']\ninterior length 8 survivors ['DDDDDDDD', 'DDDDDDDR', 'RDDDDDDD', 'RDDDDDDR', 'SDDDDDDD', 'SDDDDDDR', 'TDDDDDDD', 'TDDDDDDR', 'TSDDDDDD', 'TSDDDDDR']\nPASS: exact ratio list and five consecutive D at interior length eight\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round21/r21-X/decoder.py"
+      ],
+      "sha256": "c0ca838c6a44b3323dfc8375da441eeb1a32435af158c9e93f836fa7803a0f35",
+      "stdout": "PASS [('loss', 2380), ('pair', 230), ('retained', 2752), ('triple', 298), ('windows', 104334)]\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round21/r21-O/cover.py"
+      ],
+      "sha256": "ecb980761a976af68cf2fc199c20acfa6eaa8a1e5cf8cafde440ef55af59afc4",
+      "stdout": "PASS: all 4096 finite families, local marginal ratios through level four; constant 216/385\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round21/r21-redteam/audit_x.py"
+      ],
+      "sha256": "2f6c6452e05c8d3b48ec80806ee04b809c4c579a568c2e0109284dc775a488d3",
+      "stdout": "PASS: 10 constructed strict runs; inert triples, higher-order cancellations, two residues modulo p^3\nPASS: admissible order tuples 65065\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round21/r21-redteam/audit_o.py"
+      ],
+      "sha256": "1a7821de5c05a9e11c441af2331eccc50315c215b67d323b85e5cce3f8e86aef",
+      "stdout": "PASS: complete periods 1575 families 1024 false independence cases (joint miss below product) 1023\nPASS: odd-shift obstruction and prime-power misses\n",
+      "stderr": "",
+      "exit": 0
+    }
+  ]
+}

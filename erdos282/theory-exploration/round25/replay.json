@@ -1,0 +1,84 @@
+{
+  "dependencies": {
+    "../../math-sprint-20261215/sync-erdos282-odd-greedy-notes/updates/2026-12-21/atg-witt-jets-and-carries/experiments/residues.py": "6934468d2d33a9375b4483371c0f0a6f8f62ef0bd270c3e6db3ba64903d3df2c"
+  },
+  "runs": [
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round23/r23-O/slots.py"
+      ],
+      "sha256": "5f03a4a6bf034df55caf51917099de3ad17918f07119e7b4721192b1509164e4",
+      "stdout": "PASS: word-prime menus 96 new levels, private slots, prime lifts [1750, 1264, 124]\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round24/r24-O/periods.py"
+      ],
+      "sha256": "1d23a00f321c0ff6cdc6b80e576742eac627511bb6784bb7a5959240ed65eb60",
+      "stdout": "PASS phase-prime pairs, periodic residues, vanishing quotients, first entries 808 2440 480 2409\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round24/r24-redteam/audit_x.py"
+      ],
+      "sha256": "572920d8c4c3275bba45d3cf01b236bb63e924d531a46c3a6705e684c3d0905b",
+      "stdout": "PASS direct rationals [('den', 7), ('int', 631), ('one', 16)]\nPASS independent polynomial test\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round25/r25-X/isolated.py"
+      ],
+      "sha256": "b7f1f115bde9e6ecdbaa5788e5c038000bdd66f124ad539879b2024c946af88f",
+      "stdout": "first non-D after D, next D 30912 0 []\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round25/r25-O/probe.py"
+      ],
+      "sha256": "7e27462c4590d8c9aab257bfc5769e01469e9a410de2c4bc2785266a31a418bb",
+      "stdout": "cycles, mixed signs 1216 247\nshortest mixed ((8, 11, 16, 13, 16, 11, 8, 13), 521, 1, [15, 39, 62], [1, 520, 520])\ncycles, regular, nonzero, nonsquare, locally distinct [4440, 4440, 4440, 1136, 1135] [((8, 11, 16, 13, 16, 11, 8, 13), 313, 0, 143, 159, 229), ((8, 11, 16, 13, 16, 11, 8, 13), 313, 1, 14, 283, 95), ((8, 11, 16, 13, 16, 11, 8, 13), 313, 1, 35, 262, 149), ((8, 11, 16, 13, 16, 11, 8, 13), 313, 1, 149, 148, 167), ((8, 11, 16, 13, 16, 11, 8, 13), 313, 1, 275, 22, 84)]\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round25/r25-redteam/audit_x.py"
+      ],
+      "sha256": "a74d25c5f0560c70c0c55f776b1d344aa556ea4bc8459ea84f232bc9d1182522",
+      "stdout": "reverse H divisors, relaxed squares, H>2C, squares there 1016240 378 534746 0\nincoming reciprocal identities, negative corrections 14146 31\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round25/r25-redteam/audit_o.py"
+      ],
+      "sha256": "cb13753a62452371a89fcc2e6ca32cc59428f1db26541e6f2538e43a8913b3c7",
+      "stdout": "PASS 521 cycle, ten exponent tests on all three residues\nPASS critical tests, max order, unstable starts 414 2 12\nPASS vanishing geometric sums 159\n",
+      "stderr": "",
+      "exit": 0
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+'E68.Front.two_rel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Front.q_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Front.small_cross' depends on axioms: [propext, Classical.choice, Quot.sound]

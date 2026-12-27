@@ -1,0 +1,7 @@
+'Erdos1107.Moving.Cone.residual' depends on axioms: [propext, Quot.sound]
+'Erdos1107.Moving.Cone.center' depends on axioms: [propext, Quot.sound]
+'Erdos1107.Moving.Cone.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Moving.Cone.parametrization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Moving.Cone.rescale' depends on axioms: [propext, Quot.sound]
+'Erdos1107.Moving.Cone.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Moving.Cone.original' depends on axioms: [propext, Classical.choice, Quot.sound]

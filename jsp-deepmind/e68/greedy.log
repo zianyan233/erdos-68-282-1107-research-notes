@@ -1,0 +1,8 @@
+m 4 generic head [5, 10, 39, 43, 107, 284, 3795, 44593] dips at [] product bits 1124 steps 42
+m 4 forcing tie head [6, 5, 72, 80, 113, 189, 194, 197] dips at [1] product bits 397 steps 25
+m 7 generic head [8, 16, 16, 17, 41, 43, 43, 61] dips at [] product bits 975 steps 42
+m 7 forcing tie head [9, 8, 22680, 26880, 35498, 1047237, 1230941, 22594309] dips at [1] product bits 735 steps 25
+m 13 generic head [14, 28, 28, 28, 28, 28, 28, 32] dips at [] product bits 1117 steps 42
+m 13 forcing tie head [15, 14, 46702656000, 58118860800, 72114395294, 75763073819, 182431731909, 233676643860] dips at [1] product bits 1016 steps 25
+m 21 generic head [22, 44, 44, 44, 44, 44, 44, 44] dips at [] product bits 662 steps 42
+m 21 forcing tie head [23, 22, 587545834974658560000, 749333818518405120000, 899087275697108562580, 2385559854728702085983, 3757752111056945980128, 5492267067679079534458] dips at [1] product bits 1928 steps 25

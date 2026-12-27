@@ -1,0 +1,3 @@
+'Erdos1107.Frame.square_hash' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Frame.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Frame.pair_hash' depends on axioms: [propext, Classical.choice, Quot.sound]

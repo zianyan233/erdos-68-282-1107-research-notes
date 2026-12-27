@@ -1,0 +1,36 @@
+Nat.floor_le.{u_1} {R : Type u_1} [Semiring R] [LinearOrder R] [FloorSemiring R] {a : R} (ha : 0 ≤ a) : ↑⌊a⌋₊ ≤ a
+Nat.lt_floor_add_one.{u_1} {R : Type u_1} [Semiring R] [LinearOrder R] [FloorSemiring R] (a : R) : a < ↑⌊a⌋₊ + 1
+Nat.floor_eq_iff.{u_1} {R : Type u_1} [Semiring R] [LinearOrder R] [FloorSemiring R] {a : R} {n : ℕ} (ha : 0 ≤ a) :
+  ⌊a⌋₊ = n ↔ ↑n ≤ a ∧ a < ↑n + 1
+Nat.floor_eq_iff'.{u_1} {R : Type u_1} [Semiring R] [LinearOrder R] [FloorSemiring R] {a : R} {n : ℕ} (hn : n ≠ 0) :
+  ⌊a⌋₊ = n ↔ ↑n ≤ a ∧ a < ↑n + 1
+Monotone.tendsto_atTop_atTop.{u_3, u_4} {α : Type u_3} {β : Type u_4} [Preorder α] [Preorder β] {f : α → β}
+  (hf : Monotone f) (h : ∀ (b : β), ∃ a, b ≤ f a) : Tendsto f atTop atTop
+Filter.tendsto_atTop.{u_3, u_4} {α : Type u_3} {β : Type u_4} [Preorder β] {m : α → β} {f : Filter α} :
+  Tendsto m f atTop ↔ ∀ (b : β), ∀ᶠ (a : α) in f, b ≤ m a
+Nat.sSup_mem {s : Set ℕ} (h₁ : s.Nonempty) (h₂ : BddAbove s) : sSup s ∈ s
+Nat.findGreatest_spec {m : ℕ} {P : ℕ → Prop} [DecidablePred P] {n : ℕ} (hmb : m ≤ n) (hm : P m) :
+  P (Nat.findGreatest P n)
+Nat.le_findGreatest {m : ℕ} {P : ℕ → Prop} [DecidablePred P] {n : ℕ} (hmb : m ≤ n) (hm : P m) : m ≤ Nat.findGreatest P n
+Nat.findGreatest_is_greatest {k : ℕ} {P : ℕ → Prop} [DecidablePred P] {n : ℕ} (hk : Nat.findGreatest P n < k)
+  (hkb : k ≤ n) : ¬P k
+Nat.le_induction {m : ℕ} {motive : (n : ℕ) → m ≤ n → Prop} (base : motive m ⋯)
+  (succ : ∀ (n : ℕ) (hmn : m ≤ n), motive n hmn → motive (n + 1) ⋯) (n : ℕ) (hmn : m ≤ n) : motive n hmn
+tendsto_pow_atTop_atTop_of_one_lt.{u_1} {α : Type u_1} [Semiring α] [LinearOrder α] [IsStrictOrderedRing α]
+  [ExistsAddOfLE α] [Archimedean α] {r : α} (h : 1 < r) : Tendsto (fun n => r ^ n) atTop atTop
+tendsto_pow_atTop_nhds_zero_of_lt_one.{u_4} {𝕜 : Type u_4} [Semifield 𝕜] [LinearOrder 𝕜] [IsStrictOrderedRing 𝕜]
+  [ExistsAddOfLE 𝕜] [Archimedean 𝕜] [TopologicalSpace 𝕜] [OrderTopology 𝕜] {r : 𝕜} (h₁ : 0 ≤ r) (h₂ : r < 1) :
+  Tendsto (fun n => r ^ n) atTop (𝓝 0)
+Filter.eventually_atTop.{u_3} {α : Type u_3} [Preorder α] [IsDirectedOrder α] {p : α → Prop} [Nonempty α] :
+  (∀ᶠ (x : α) in atTop, p x) ↔ ∃ a, ∀ (b : α), a ≤ b → p b
+Filter.tendsto_atTop_mono.{u_3, u_4} {α : Type u_3} {β : Type u_4} [Preorder β] {l : Filter α} {f g : α → β}
+  (h : ∀ (n : α), f n ≤ g n) : Tendsto f l atTop → Tendsto g l atTop
+Filter.tendsto_atTop_mono'.{u_3, u_4} {α : Type u_3} {β : Type u_4} [Preorder β] (l : Filter α) ⦃f₁ f₂ : α → β⦄
+  (h : f₁ ≤ᶠ[l] f₂) (h₁ : Tendsto f₁ l atTop) : Tendsto f₂ l atTop
+one_div_lt_one_div_of_lt.{u_1} {α : Type u_1} [Semifield α] [PartialOrder α] [PosMulReflectLT α] {a b : α} (ha : 0 < a)
+  (h : a < b) : 1 / b < 1 / a
+one_div_le_one_div_of_le.{u_1} {α : Type u_1} [Semifield α] [PartialOrder α] [PosMulReflectLT α] {a b : α} (ha : 0 < a)
+  (h : a ≤ b) : 1 / b ≤ 1 / a
+Check.lean:23:7: error(lean.unknownIdentifier): Unknown identifier `one_div_le_iff₀`
+div_le_iff₀.{u_3} {G₀ : Type u_3} [GroupWithZero G₀] [PartialOrder G₀] [MulPosReflectLT G₀] {a b c : G₀} (hc : 0 < c) :
+  b / c ≤ a ↔ b ≤ a * c

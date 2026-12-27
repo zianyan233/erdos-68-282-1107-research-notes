@@ -1,0 +1,2 @@
+'Erdos1107.two_full_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.primitive_in_progression' depends on axioms: [propext, Classical.choice, Quot.sound]

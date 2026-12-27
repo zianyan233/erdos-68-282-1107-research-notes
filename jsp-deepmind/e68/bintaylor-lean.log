@@ -1,0 +1,3 @@
+'E68.Bins.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bins.translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bins.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'E68.Mesh.Rule.read_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mesh.Rule.read_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mesh.Rule.markEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mesh.Rule.subst_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mesh.cost_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]

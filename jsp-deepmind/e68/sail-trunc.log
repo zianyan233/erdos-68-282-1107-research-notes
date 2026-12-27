@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "$HOME/Documents/Codex/2026-12-22/https-github-com-zianyan233-erdos282-odd/work/jsp-deepmind/e68/sail.py", line 100, in <module>
+    Hs={n:mat(n) for n in (*range(2,24),30,37,44)}
+          ~~~^^^
+  File "$HOME/Documents/Codex/2026-12-22/https-github-com-zianyan233-erdos282-odd/work/jsp-deepmind/e68/sail.py", line 48, in mat
+    assert (t-1)*G0-G1==sig*d*sum(y[1])-a*l*sum(p[1])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

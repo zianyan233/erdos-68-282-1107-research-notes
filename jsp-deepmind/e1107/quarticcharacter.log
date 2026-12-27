@@ -1,0 +1,2 @@
+'Erdos1107.CharacterJet.quartic_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.CharacterJet.many_squares' depends on axioms: [propext, Classical.choice, Quot.sound]

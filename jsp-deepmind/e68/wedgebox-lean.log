@@ -1,0 +1,1 @@
+'E68.Wedge.pigeon' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'Erdos1107.Flex.split_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.all_gaps_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.times_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.through_10000' depends on axioms: [propext, Classical.choice, Quot.sound]

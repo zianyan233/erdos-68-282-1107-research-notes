@@ -1,0 +1,2 @@
+'E68.Hyper.factGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Hyper.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]

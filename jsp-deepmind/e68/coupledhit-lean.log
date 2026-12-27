@@ -1,0 +1,2 @@
+'E68.Coupled.regular.part_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Coupled.part_pole' depends on axioms: [propext, Classical.choice, Quot.sound]

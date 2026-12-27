@@ -1,0 +1,4 @@
+'E68.Transfer.budget_of' depends on axioms: [propext]
+'E68.Transfer.save' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Transfer.J_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Transfer.δ_hi' depends on axioms: [propext, Classical.choice, Quot.sound]

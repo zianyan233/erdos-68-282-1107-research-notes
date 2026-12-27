@@ -1,0 +1,2 @@
+'E68.Grouped.fit_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Grouped.fit_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

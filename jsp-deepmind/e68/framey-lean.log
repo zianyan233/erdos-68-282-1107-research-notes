@@ -1,0 +1,4 @@
+'E68.Frame.Ydvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Frame.Yinc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Frame.Ywrap0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Frame.Ywrap' depends on axioms: [propext, Classical.choice, Quot.sound]

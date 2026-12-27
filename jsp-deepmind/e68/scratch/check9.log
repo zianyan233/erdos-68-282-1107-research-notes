@@ -1,0 +1,33 @@
+Nat.factorization_factorial {p : ℕ} (hp : Nat.Prime p) {n b : ℕ} :
+  log p n < b → n !.factorization p = ∑ i ∈ Finset.Ico 1 b, n / p ^ i
+Check.lean:6:7: error(lean.unknownIdentifier): Unknown constant `Nat.factorization_factorial_le`
+Check.lean:7:7: error(lean.unknownIdentifier): Unknown constant `Nat.Prime.factorization_factorial`
+Check.lean:8:7: error(lean.unknownIdentifier): Unknown constant `Nat.Prime.multiplicity_factorial`
+Check.lean:9:7: error(lean.unknownIdentifier): Unknown constant `Nat.multiplicity_factorial`
+Check.lean:10:7: error(lean.unknownIdentifier): Unknown constant `Nat.sub_one_mul_multiplicity_factorial`
+Check.lean:11:7: error(lean.unknownIdentifier): Unknown constant `Nat.sub_one_mul_multiplicity_factorial_lt_of_ne_zero`
+Nat.factorization_def (n : ℕ) {p : ℕ} (pp : Nat.Prime p) : n.factorization p = multiplicity p n
+Check.lean:13:7: error(lean.unknownIdentifier): Unknown constant `Nat.factorization_eq_multiplicity`
+Nat.factorization_le_iff_dvd {d n : ℕ} (hd : d ≠ 0) (hn : n ≠ 0) : d.factorization ≤ n.factorization ↔ d ∣ n
+Check.lean:15:7: error(lean.unknownIdentifier): Unknown constant `Nat.factorization_le_iff_dvd'`
+Nat.factorization_gcd {a b : ℕ} (ha_pos : a ≠ 0) (hb_pos : b ≠ 0) :
+  (a.gcd b).factorization = a.factorization ⊓ b.factorization
+Nat.factorization_pow (n k : ℕ) : (n ^ k).factorization = k • n.factorization
+Check.lean:18:7: error(lean.unknownIdentifier): Unknown constant `Nat.digits_len`
+Check.lean:19:7: error(lean.unknownIdentifier): Unknown constant `Nat.digits_length`
+Check.lean:20:7: error(lean.unknownIdentifier): Unknown constant `Nat.sum_digits_le`
+Nat.digits_lt_base {b m d : ℕ} (hb : 1 < b) (hd : d ∈ b.digits m) : d < b
+Nat.log_mono_right {b n m : ℕ} (h : n ≤ m) : log b n ≤ log b m
+Check.lean:23:7: error(lean.unknownIdentifier): Unknown constant `Nat.log_mono_left`
+Check.lean:24:7: error(lean.unknownIdentifier): Unknown constant `Nat.log_le_log_of_le`
+Nat.log_le_self (b x : ℕ) : log b x ≤ x
+Nat.factorial_dvd_factorial {m n : ℕ} (h : m ≤ n) : m ! ∣ n !
+Nat.dvd_factorial {m n : ℕ} : 0 < m → m ≤ n → m ∣ n !
+Check.lean:28:7: error(lean.unknownIdentifier): Unknown constant `Nat.Prime.dvd_factorial`
+Check.lean:29:7: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_factorial_of_dvd_factorial`
+Nat.gcd_mul_lcm (m n : ℕ) : m.gcd n * m.lcm n = m * n
+Check.lean:31:7: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_of_multiplicity_le`
+Nat.dvd_iff_prime_pow_dvd_dvd (n d : ℕ) : d ∣ n ↔ ∀ (p k : ℕ), Nat.Prime p → p ^ k ∣ d → p ^ k ∣ n
+Nat.pow_log_le_self (b : ℕ) {x : ℕ} (hx : x ≠ 0) : b ^ log b x ≤ x
+Nat.lt_pow_succ_log_self {b : ℕ} (hb : 1 < b) (x : ℕ) : x < b ^ (log b x).succ
+Check.lean:35:7: error(lean.unknownIdentifier): Unknown constant `Rat.den_dvd_iff`

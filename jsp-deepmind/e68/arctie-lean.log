@@ -1,0 +1,2 @@
+'E68.Arc.ticket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Arc.tieCount' depends on axioms: [propext, Classical.choice, Quot.sound]

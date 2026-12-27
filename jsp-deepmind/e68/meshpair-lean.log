@@ -1,0 +1,4 @@
+'E68.Mesh.Rule.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mesh.Rule.floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mesh.Rule.conserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mesh.Rule.total' depends on axioms: [propext, Classical.choice, Quot.sound]

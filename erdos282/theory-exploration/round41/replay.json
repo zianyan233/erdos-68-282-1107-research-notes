@@ -1,0 +1,122 @@
+{
+  "dependencies": {
+    "round35/r35-O/report.md": "7215c6a3f58f28e70d0df566809024b6e870db4b484393cf8ceb6a6a1cdbe0d7",
+    "round35/r35-X/report.md": "f03302249500783863f175fa91cfc3e79e2519bb29821e1fd524c6f3bead8480",
+    "round37/r37-X/report.md": "fceda3ce85c8ead834aa0cb27409489b34b272767b5b9b3df90beb72b746d388",
+    "round38/r38-O/report.md": "48660de900879234dcfd22e25336ba774027db35477669fb64a7141a22e02a50",
+    "round38/r38-X/lifting.md": "e7106870cfc010ff86f449bd2a8c35b11af4cd8efb27032cf60ee474144cef4a",
+    "round38/r38-X/report.md": "58404d6183a969e5f3f030f40febcc6593cd9c6f558ef1572160ca36c01bbcb3",
+    "../../math-sprint-20261215/sync-erdos282-square-greedy-notes/docs/THEORY_REPORT.md": "cd5a2e141efe8973a62f079e1ef0222b94a8d55c098d7c3259b7faee3b6d37f9",
+    "round39/r39-X/report.md": "363d0e0838dfc84d6b125dfcc4abd5e7c9fb87a0f392003129c53421fa1963c3",
+    "round39/r39-O/report.md": "cc111b09b9d5a37e04adc4ff02c78bff2d5ca2dfe2ec47dbc6a5ed332703387c",
+    "../../math-sprint-20261215/sync-erdos282-odd-greedy-notes/docs/THEORY_REPORT.md": "553579444fc17fc04d32c761e86b82498da5e1ca4c3be8166dbb0e54f32034d5",
+    "../../math-sprint-20261215/sync-erdos282-odd-greedy-notes/docs/R2_GROWTH.md": "1d598032f1a3df2e0dafd41425e4353a2d45d605b6a2d3a4bd85acd8ed5e3641",
+    "round40/r40-O/report.md": "846566bb6f88014f0e2e833043cf1b83fd6946f6f5875b6367efa48d69a0e44c",
+    "round40/r40-X/report.md": "ad98589048b1a516aaf1538fd6b7850a04c2d85f9410f18f53ddf3efe6340253",
+    "round40/r40-X/split.md": "0104c3fb333053df80ba53e0ef5eb8eb65f278aaa2ac55e427a9a2e33af9f4a1",
+    "round41/r41-O/report.md": "eb487bd2a4df6a59290342527bbcc43aa30cb0af49125dd37949c46ae8991a91",
+    "round41/r41-X/report.md": "38fd6ac1bc01cb55c30ecf36343319e0718cce5cde99ba44ba8609c8c44cce22",
+    "round41/r41-X/fixed.md": "10508be3d3535fecad653fedb1acb51dbb908586919ce665e6e6f47632cedf03"
+  },
+  "runs": [
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round38/r38-redteam/audit_lift.py"
+      ],
+      "sha256": "d9b059061bee7fd0d375ce8b14416623c06dc8e9a1d14f228218e91e277eeba2",
+      "stdout": "Counter({'translations': 800, 'derivatives': 480})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round40/r40-redteam/sieve.py"
+      ],
+      "sha256": "ceeb219ce6e2d497230f1fc622c46f46c9c8fcf2b844fbd28c88c0b941126379",
+      "stdout": "Counter({'prefixes by root': 119996, 'overhangs': 1194, 'sieves': 64}) max normalized load 8.72065\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round40/r40-redteam/audit_o.py"
+      ],
+      "sha256": "853e15e8276df432ab3a36b2cb7a9db44f3456712c91f135adcbe0989309b97b",
+      "stdout": "Counter({'schedules': 10000, 'forced levels': 4074, 'nonnegative exponent': 3904, 'short pairs': 1485})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round41/r41-O/barriers.py"
+      ],
+      "sha256": "fc26fdaae1d30e0284cce5c1dc4ea6607cc5c8567c8c28509f463ba6b9fa0ca9",
+      "stdout": "X 500 k 19 pairs 171 short 169 forced 113 periodic 1683\nX 1000 k 36 pairs 630 short 617 forced 430 periodic 6188\nX 2000 k 64 pairs 2016 short 1979 forced 1522 periodic 19866\nX 4000 k 119 pairs 7021 short 6924 forced 5673 periodic 69257\nX 10000 k 263 pairs 34453 short 33930 forced 31286 periodic 340237\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round41/r41-X/decode.py"
+      ],
+      "sha256": "e41deb0a2f8cc5d39752ada232b83e5d8bed8103649d36a136899cb47d3c9061",
+      "stdout": "Counter({'decoded': 28469, 'empty': 24267, 'small': 1569})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round41/r41-X/incidences.py"
+      ],
+      "sha256": "c88fb4cbf239593dc7fe0540e7c5a6be7460a5e2c0ded22553ef6a44e4a2a913",
+      "stdout": "Counter({'paired interval': 168, 'full periods': 28})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round41/r41-redteam/audit_o.py"
+      ],
+      "sha256": "c3f1c100d565dc1cc6b4740d2c2b07bef8937e3f3555702bb289f50a6b7311c6",
+      "stdout": "Counter({'barriers': 987143, 'forcing': 5105}) distinct levels 975524 peak 4\nstage sums 999\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round41/r41-redteam/grid.py"
+      ],
+      "sha256": "ed6f845b34be2427c6420497b85d6a1fe8439377656cbb75372a46e3ba24829f",
+      "stdout": "Counter({'inputs': 3448, 'repeat': 2928, 'failure if repeat ignored': 2877, 'verified': 442, 'ended': 26})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round41/r41-redteam/returns.py"
+      ],
+      "sha256": "034dc748294928b4699ce9bad14ea6f5a90261f00ada6e5316229f34f605cf40",
+      "stdout": "Counter({'decoded primes': 1426, 'joint pairs': 180, 'half tests': 42})\n",
+      "stderr": "",
+      "exit": 0
+    }
+  ]
+}

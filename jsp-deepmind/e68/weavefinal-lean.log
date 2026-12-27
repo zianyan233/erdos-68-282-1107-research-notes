@@ -1,0 +1,1 @@
+'E68.Crown.Patch.quad' depends on axioms: [propext, Classical.choice, Quot.sound]

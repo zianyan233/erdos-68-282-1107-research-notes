@@ -1,0 +1,3 @@
+'Erdos1107.NodeFour.initial' depends on axioms: [propext]
+'Erdos1107.NodeFour.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.NodeFour.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]

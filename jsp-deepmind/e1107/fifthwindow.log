@@ -1,0 +1,4 @@
+'Erdos1107.Flex.omega_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.subpower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.fifth_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.fifth_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]

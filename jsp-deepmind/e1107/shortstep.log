@@ -1,0 +1,5 @@
+'Erdos1107.ShortStep.pell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.ShortStep.arbitrarily_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.ShortStep.pencil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.ShortStep.progress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.ShortStep.family' depends on axioms: [propext, Classical.choice, Quot.sound]

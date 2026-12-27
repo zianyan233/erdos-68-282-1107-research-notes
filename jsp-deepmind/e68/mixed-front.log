@@ -1,0 +1,18 @@
+3 bits 3 logM/logX 0.898244 whole-only [3, 2] nodes 3
+4 bits 5 logM/logX 1.0 whole-only [2] nodes 5
+5 bits 7 logM/logX 1.0 whole-only [3, 2] nodes 9
+6 bits 12 logM/logX 1.210707 whole-only [3, 2] nodes 7
+7 bits 15 logM/logX 1.162612 whole-only [3, 2] nodes 11
+8 bits 22 logM/logX 1.386091 whole-only [3, 2] nodes 15
+9 bits 26 logM/logX 1.370645 whole-only [4, 3, 2] nodes 17
+10 bits 29 logM/logX 1.290116 whole-only [3, 2] nodes 15
+12 bits 45 logM/logX 1.539604 whole-only [4, 3, 2] nodes 25
+15 bits 61 logM/logX 1.500488 whole-only [4, 3, 2] nodes 33
+20 bits 92 logM/logX 1.500699 whole-only [5, 4, 3, 2] nodes 41
+30 bits 175 logM/logX 1.622356 whole-only [8, 6, 5, 4, 3, 2] nodes 127
+50 bits 368 logM/logX 1.714587 whole-only [9, 8, 7, 6, 5, 4, 3, 2] nodes 367
+80 bits 711 logM/logX 1.800319 whole-only [11, 10, 9, 8, 7, 6, 5, 4, 3, 2] nodes 1247
+100 bits 955 logM/logX 1.818543 whole-only [12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2] nodes 2623
+150 bits 1621 logM/logX 1.856683 whole-only [12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2] nodes 8087
+200 bits 2387 logM/logX 1.916422 whole-only [16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2] nodes 29509
+300 bits 3926 logM/logX 1.923273 whole-only [18, 17, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2] nodes 204889

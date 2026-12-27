@@ -1,0 +1,4 @@
+'Erdos1107.Flex.Horner.fifth' depends on axioms: [propext]
+'Erdos1107.Flex.Horner.cleared' depends on axioms: [propext]
+'Erdos1107.Flex.Horner.root_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Horner.leaf' depends on axioms: [propext, Classical.choice, Quot.sound]

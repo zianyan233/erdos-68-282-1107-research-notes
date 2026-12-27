@@ -1,0 +1,3 @@
+'Erdos1107.Contact.Red.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Contact.Red.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Contact.Red.inv' depends on axioms: [propext, Classical.choice, Quot.sound]

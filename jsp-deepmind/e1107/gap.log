@@ -1,0 +1,2 @@
+'Erdos1107.Cost.gap_every_large_r' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Cost.gap_every_block' depends on axioms: [propext, Classical.choice, Quot.sound]

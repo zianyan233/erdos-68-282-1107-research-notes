@@ -1,0 +1,4 @@
+'E68.Orbit.noInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Orbit.ofChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Orbit.rat_miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Orbit.erdos68_iff_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]

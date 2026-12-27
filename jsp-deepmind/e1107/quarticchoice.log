@@ -1,0 +1,5 @@
+'Erdos1107.Twist.track_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Twist.ok0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Twist.ok2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Twist.ok8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Twist.params' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'E68.Phase.strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Phase.directed' depends on axioms: [propext, Classical.choice, Quot.sound]

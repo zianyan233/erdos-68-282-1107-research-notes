@@ -1,0 +1,3 @@
+'Erdos1107.Window.relay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Window.two_channels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Window.fixed_window' depends on axioms: [propext, Classical.choice, Quot.sound]

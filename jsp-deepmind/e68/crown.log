@@ -1,0 +1,11 @@
+actual p tests 9679 excluded (large n not below or i>=p) 978 drops(all p) 137 drops(qualified) 109
+s m t p k i e-reduced: [(51, 2, 1, 13, 1, 4, 0), (57, 2, 3, 17, 3, 2, 2), (60, 2, 3, 17, 3, 2, 2), (72, 2, 2, 23, 1, 14, 0), (84, 2, 1, 19, 1, 6, 0), (87, 2, 1, 19, 1, 6, 0)] max exponent k: (528, 3, 3, 41, 9, 2, 7)
+s m c qualified-loss all-loss log2(lcm)/s log2(den)/s 1024 4 32 0 1 2.276031 2.2699862
+s m c qualified-loss all-loss log2(lcm)/s log2(den)/s 2048 5 52 0 0 2.3129657 2.3129657
+s m c qualified-loss all-loss log2(lcm)/s log2(den)/s 4096 7 84 1 1 2.3583634 2.3562971
+s m c qualified-loss all-loss log2(lcm)/s log2(den)/s 8192 10 134 1 1 2.2332841 2.2324516
+p,I,J,zero pairs 73 68 216 165
+p,I,J,zero pairs 127 122 120 129
+p,I,J,zero pairs 251 64 500 126
+p,I,J,zero pairs 541 501 60 53
+p,I,J,zero pairs 983 982 240 249

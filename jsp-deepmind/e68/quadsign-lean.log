@@ -1,0 +1,4 @@
+'E68.Quad.c_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Quad.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Quad.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Quad.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]

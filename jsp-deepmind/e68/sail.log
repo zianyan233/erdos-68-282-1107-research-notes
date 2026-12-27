@@ -1,0 +1,29 @@
+exact H,two gauges, q and shifted congruence, signed two rows: 25
+n,m,l,R,rank defect,correct rank: 17 1 5 1 25 45
+n,m,l,R,rank defect,correct rank: 17 1 5 2 15 45
+n,m,l,R,rank defect,correct rank: 17 1 5 3 5 45
+n,m,l,R,rank defect,correct rank: 17 1 8 3 32 72
+n,m,l,R,rank defect,correct rank: 17 1 8 4 22 72
+n,m,l,R,rank defect,correct rank: 17 1 8 6 2 72
+n,m,l,R,rank defect,correct rank: 17 1 10 4 40 90
+n,m,l,R,rank defect,correct rank: 17 1 10 5 30 90
+n,m,l,R,rank defect,correct rank: 17 1 10 8 0 90
+n,m,l,R,rank defect,correct rank: 17 2 5 1 65 125
+n,m,l,R,rank defect,correct rank: 17 2 5 2 35 125
+n,m,l,R,rank defect,correct rank: 17 2 5 3 5 125
+n,m,l,R,rank defect,correct rank: 17 2 8 3 80 200
+n,m,l,R,rank defect,correct rank: 17 2 8 4 50 200
+n,m,l,R,rank defect,correct rank: 17 2 8 6 0 200
+n,m,l,R,rank defect,correct rank: 17 2 10 4 100 250
+n,m,l,R,rank defect,correct rank: 17 2 10 5 70 250
+n,m,l,R,rank defect,correct rank: 17 2 10 8 0 250
+n,m,l,R,rank defect,correct rank: 17 3 5 1 135 275
+n,m,l,R,rank defect,correct rank: 17 3 5 2 65 275
+n,m,l,R,rank defect,correct rank: 17 3 5 3 5 275
+n,m,l,R,rank defect,correct rank: 17 3 8 3 160 440
+n,m,l,R,rank defect,correct rank: 17 3 8 4 90 440
+n,m,l,R,rank defect,correct rank: 17 3 8 6 0 440
+n,m,l,R,rank defect,correct rank: 17 3 10 4 200 550
+n,m,l,R,rank defect,correct rank: 17 3 10 5 130 550
+n,m,l,R,rank defect,correct rank: 17 3 10 8 0 550
+transpose identities: 108 positive defects: 88

@@ -1,0 +1,95 @@
+{
+  "dependencies": {
+    "../../math-sprint-20261215/sync-erdos282-odd-greedy-notes/verification/experiments/r2_jump_graph.py": "657b227b7db234ec53ce139a93e9f06e31b2a35dd579f521685106deff19df46"
+  },
+  "runs": [
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "../../math-sprint-20261215/sync-erdos282-odd-greedy-notes/verification/experiments/r2_jump_graph.py"
+      ],
+      "sha256": "657b227b7db234ec53ce139a93e9f06e31b2a35dd579f521685106deff19df46",
+      "stdout": "Extra inverse test, discriminants [-2821959, -3918815316, 885822480] all nonsquares mod 41.\nA nonconstant closed walk passes all tests on triples: [441, 81, 63, 7, 147, 147, 441]\nB=39, J≤1680: 133 edges, 20 loops, 109 vertices incident to non-loop edges. Longest path without loops = 7.\nB=999, J≤1002000: 13883 edges, 500 loops, 12153 vertices incident to non-loop edges. Longest path without loops = 27.\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round26/r26-O/exit.py"
+      ],
+      "sha256": "d29d7bcb00740f9d9ed2f5632cab8ef0a104fe03c0d3806611db053779636cb3",
+      "stdout": "PASS surviving transition ratios 296 maximum witness prime 59\nfirst-prime depth histogram [(3, 104), (4, 65), (5, 127)]\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round24/r24-redteam/audit_x.py"
+      ],
+      "sha256": "572920d8c4c3275bba45d3cf01b236bb63e924d531a46c3a6705e684c3d0905b",
+      "stdout": "PASS direct rationals [('den', 7), ('int', 631), ('one', 16)]\nPASS independent polynomial test\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round27/r27-O/rational.py"
+      ],
+      "sha256": "84deb9a151fff04bf1b33e0b18f5567f242bc26efd3dedbb7ac1a68d7a0bf503",
+      "stdout": "PASS surviving transition ratios 296 maximum witness prime 59\nfirst-prime depth histogram [(3, 104), (4, 65), (5, 127)]\n[((3, 3, False), 283), ((3, 4, False), 3), ((4, 3, False), 1), ((4, 4, False), 8), ((5, 5, False), 1)]\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round27/r27-O/links.py"
+      ],
+      "sha256": "8bcdf0d439e938cf9edf4f9b37bd6c0a0ef277a2e33e31e23f8ea7cd5358afe4",
+      "stdout": "PASS exit density x64 [(2, 1), (4, 10), (8, 283), (16, 2)] weak starts/closure 46 65\nPASS exceptional ratios 279 min post-center budgets x64 (exceptional, ordinary) 15 20\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round27/r27-X/coordinates.py"
+      ],
+      "sha256": "33a2443ba5a94dc576076061c6c277374b62a73ec92201d9422fc189fa63619d",
+      "stdout": "17047 119 339\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round27/r27-redteam/audit_o.py"
+      ],
+      "sha256": "3c4deb5b8b3048ec532d3f04ed69879f53f0c246abbc9cc44aac9a6b0ad7c15a",
+      "stdout": "PASS uncompressed exits/weak/closure 919 46 65\nPASS shifted lower bounds x64 15 ordinary third-center conflicts 198\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round27/r27-redteam/audit_x.py"
+      ],
+      "sha256": "b6fad02e1c07394a32b073fddd9b94224e461a89f3734a415af2be5e76e2faf6",
+      "stdout": "PASS [('D', 616), ('D t>1', 176), ('matched', 886), ('mismatch', 11592), ('negative finite', 109), ('nonunit triple', 4204), ('positive', 12478), ('triple', 4297), ('triple expansion', 4230)]\n",
+      "stderr": "",
+      "exit": 0
+    }
+  ]
+}

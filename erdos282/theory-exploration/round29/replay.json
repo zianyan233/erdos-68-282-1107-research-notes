@@ -1,0 +1,82 @@
+{
+  "dependencies": {},
+  "runs": [
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round28/r28-X/split.py"
+      ],
+      "sha256": "25739f88cbcad94c3f46fb827cdd7c73bf14e338883d373fa88e8952433d6fd9",
+      "stdout": "PASS [('D next', 904), ('equal', 1632), ('other', 653), ('resonant', 75), ('rows', 21358)]\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round29/r29-O/blocks.py"
+      ],
+      "sha256": "1bc4dc984252fb28c0dbeaf7220fd4f524ca610d911685fccbc63437ef9fcf0c",
+      "stdout": "PASS unique normalized starts [3, 19] first counts [(3, 1), (5, 3), (7, 5), (11, 5), (13, 5), (17, 5), (19, 1), (23, 9), (29, 21), (31, 27)]\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round29/r29-O/cylinder.py"
+      ],
+      "sha256": "59faab2e19e94b76459a8d62483877fd5999666898af8e04e4abb3ef622e7d9e",
+      "stdout": "PASS actual greedy inputs, peak bits 348 138816\nlog lower/upper per step at L=5000 2 1 1.46878 1.50357\nlog lower/upper per step at L=5000 8 3 2.88222 2.92466\nlog lower/upper per step at L=5000 8 5 3.2369 3.28589\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round29/r29-X/skip.py"
+      ],
+      "sha256": "8596853811f794df68da19a0c62f9cde88d660667a2be764854d6460fd69544a",
+      "stdout": "PASS [('skip', 21781), ('switch', 21772)]\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round29/r29-X/split.py"
+      ],
+      "sha256": "50ef4f7aa4fde37cac52b249e0e73e4b287e6b092b201a8a25399f64ad922499",
+      "stdout": "PASS sign split samples ((both nontrivial,tied,twist),count) [((False, False, False), 8970), ((False, False, True), 9751), ((False, True, False), 5), ((False, True, True), 1703), ((True, False, False), 28), ((True, False, True), 21), ((True, True, True), 2)]\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round29/r29-redteam/audit_o.py"
+      ],
+      "sha256": "d112cd6fa0d96e6f58bdd21b3c79385599f02a831c7420a5df0b9d439519fbe3",
+      "stdout": "PASS [('nonsingular', 1024), ('singular', 450), ('small lag certificates', 136)]\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round29/r29-redteam/audit_x.py"
+      ],
+      "sha256": "5138c0e98ea80344099f612871e856258aa13e53146bb6df9924fe075810d4c3",
+      "stdout": "PASS [('powers', 4097), ('prime', 126), ('returns', 1604), ('tied', 267), ('tied tests', 77), ('untied tests', 3357)]\n",
+      "stderr": "",
+      "exit": 0
+    }
+  ]
+}

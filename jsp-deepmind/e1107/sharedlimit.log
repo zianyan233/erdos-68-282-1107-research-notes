@@ -1,0 +1,4 @@
+'Erdos1107.Shared.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Shared.sample_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Shared.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Shared.unavailable' depends on axioms: [propext, Classical.choice, Quot.sound]

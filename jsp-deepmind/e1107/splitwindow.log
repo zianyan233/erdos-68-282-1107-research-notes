@@ -1,0 +1,5 @@
+'Erdos1107.Split.Grid.shift' depends on axioms: [propext, Quot.sound]
+'Erdos1107.Split.Grid.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Split.Grid.congr' depends on axioms: [propext, Quot.sound]
+'Erdos1107.Split.Grid.tail' depends on axioms: [propext]
+'Erdos1107.Split.Grid.linear' depends on axioms: [propext, Classical.choice, Quot.sound]

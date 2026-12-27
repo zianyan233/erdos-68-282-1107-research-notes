@@ -1,0 +1,2 @@
+'Erdos1107.Template.three_templates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Template.two_templates_fail' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,139 @@
+{
+  "dependencies": {
+    "round35/r35-O/report.md": "7215c6a3f58f28e70d0df566809024b6e870db4b484393cf8ceb6a6a1cdbe0d7",
+    "round35/r35-X/report.md": "f03302249500783863f175fa91cfc3e79e2519bb29821e1fd524c6f3bead8480",
+    "round37/r37-X/report.md": "fceda3ce85c8ead834aa0cb27409489b34b272767b5b9b3df90beb72b746d388",
+    "round38/r38-O/report.md": "48660de900879234dcfd22e25336ba774027db35477669fb64a7141a22e02a50",
+    "round38/r38-X/lifting.md": "e7106870cfc010ff86f449bd2a8c35b11af4cd8efb27032cf60ee474144cef4a",
+    "round38/r38-X/report.md": "58404d6183a969e5f3f030f40febcc6593cd9c6f558ef1572160ca36c01bbcb3",
+    "../../math-sprint-20261215/sync-erdos282-square-greedy-notes/docs/THEORY_REPORT.md": "cd5a2e141efe8973a62f079e1ef0222b94a8d55c098d7c3259b7faee3b6d37f9",
+    "round39/r39-X/report.md": "363d0e0838dfc84d6b125dfcc4abd5e7c9fb87a0f392003129c53421fa1963c3",
+    "round39/r39-O/report.md": "cc111b09b9d5a37e04adc4ff02c78bff2d5ca2dfe2ec47dbc6a5ed332703387c",
+    "../../math-sprint-20261215/sync-erdos282-odd-greedy-notes/docs/THEORY_REPORT.md": "553579444fc17fc04d32c761e86b82498da5e1ca4c3be8166dbb0e54f32034d5",
+    "../../math-sprint-20261215/sync-erdos282-odd-greedy-notes/docs/R2_GROWTH.md": "1d598032f1a3df2e0dafd41425e4353a2d45d605b6a2d3a4bd85acd8ed5e3641",
+    "round40/r40-O/report.md": "846566bb6f88014f0e2e833043cf1b83fd6946f6f5875b6367efa48d69a0e44c",
+    "round40/r40-X/report.md": "ad98589048b1a516aaf1538fd6b7850a04c2d85f9410f18f53ddf3efe6340253",
+    "round40/r40-X/split.md": "0104c3fb333053df80ba53e0ef5eb8eb65f278aaa2ac55e427a9a2e33af9f4a1",
+    "round41/r41-O/report.md": "eb487bd2a4df6a59290342527bbcc43aa30cb0af49125dd37949c46ae8991a91",
+    "round41/r41-X/report.md": "38fd6ac1bc01cb55c30ecf36343319e0718cce5cde99ba44ba8609c8c44cce22",
+    "round41/r41-X/fixed.md": "10508be3d3535fecad653fedb1acb51dbb908586919ce665e6e6f47632cedf03",
+    "round27/r27-O/report.md": "fd806ed07e491a7139d6746aaa51e8fe073f79b53402fe5b978c65fc719edadb",
+    "round28/r28-O/report.md": "5f944339161d982bc39c197b142f8f240fcdea4a7eaa3a2b97a82becbdac45ce",
+    "round42/r42-O/report.md": "d516a399c46b9c9788db4b0322bcddcb7a68e760af388df964bce73b1ffa9695",
+    "round42/r42-X/lift.md": "6397897b3a766b214bdcf0791c5da32b61c9d72ac7fcca33457ff67e48d16bfc",
+    "round42/r42-X/report.md": "32d3584db98050df7128279d8ca880aa465fd7dc68f30189ed11b49cfc11501b",
+    "round42/r42-X/returns.md": "eac0e69570de081751676a7f20f51ac2d5729cd828424b6b9df9b659d4ac063f"
+  },
+  "runs": [
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round28/r28-redteam/audit_turn.py"
+      ],
+      "sha256": "6fc9eca21b2949469a2d680cc5fd29dcb13b48280bc54486009ff60445f88fb4",
+      "stdout": "PASS forward at actual finite-field centers [(0, 2961), (1, 1464), (2, 768), (3, 393), (4, 243), (5, 117), (6, 21), (7, 24), (8, 24), (10, 1438), (11, 538)]\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round38/r38-redteam/audit_lift.py"
+      ],
+      "sha256": "d9b059061bee7fd0d375ce8b14416623c06dc8e9a1d14f228218e91e277eeba2",
+      "stdout": "Counter({'translations': 800, 'derivatives': 480})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round42/r42-O/phases.py"
+      ],
+      "sha256": "abeb069fddf4c1c27ff2335bfd1e2947d64225e5307d72b1f13a97d2b1b4c9d8",
+      "stdout": "Counter({'landings': 24480, 'levels': 6120})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round42/r42-O/union.py"
+      ],
+      "sha256": "4598d66a6183bcf8cf8f48fc218278c1dca857797b9a7a7a75ca70de012c84d8",
+      "stdout": "Counter({'assignments': 39348, 'sets': 28})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round42/r42-X/signs.py"
+      ],
+      "sha256": "983b47d1851907a316226ad8ca55301b45932421525987184353c73b19e0e354",
+      "stdout": "Counter({'starts': 12250, 'pivots': 803, 'multiple': 11})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round42/r42-X/witness.py"
+      ],
+      "sha256": "2eed943cae02db1c738f09fa95e4ab5afe53d54f34865e36bb324861e2d5cdcc",
+      "stdout": "p 7 collision-free target pairs [20, 28, 36, 24, 24] out of 36\np 11 collision-free target pairs [88, 88, 100, 100, 76] out of 100\np 19 collision-free target pairs [272, 304, 324, 288, 288] out of 324\np 23 collision-free target pairs [420, 460, 484, 440, 440] out of 484\np 31 collision-free target pairs [868, 868, 900, 900, 836] out of 900\np 43 collision-free target pairs [1720, 1720, 1764, 1764, 1676] out of 1764\nCounter({2: 10584, 1: 8232, 4: 7056, 3: 7056, 0: 5880, 'unit pairs': 3608})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round42/r42-redteam/grid.py"
+      ],
+      "sha256": "f051305809ffc81be765e165c7fc2d0a3daf266c1ea8a4748caa8882c7f93296",
+      "stdout": "Counter({'state primes': 8314, 'words': 2880, 'root primes': 1275, 'square start': 33, 'short': 22, 'full rank at tested primes': 7, 'full certificate': 1})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round42/r42-redteam/lift.py"
+      ],
+      "sha256": "bc780e61fbadc44e989a105949ba5335f56af8dbd6c9a5bd9bd72a9ab9eda344",
+      "stdout": "Counter({'values': 5520, 'translated': 1840})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round42/r42-redteam/late.py"
+      ],
+      "sha256": "628395d297cdcc7074eea9c6afc33a487aac7dff88d7c05c46f513a3791808ff",
+      "stdout": "Counter({'independent ratios': 200, 'opposite pivots': 90, 'words': 80})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round42/r42-redteam/odd.py"
+      ],
+      "sha256": "6412425ca5cfafa56d1c5c06f90809899ce7b973f71ac608065b2d37cbf31213",
+      "stdout": "Counter({'levels with triggers': 764072, 'index periods': 87, 'skipped': 12, 'finite intervals': 6})\n",
+      "stderr": "",
+      "exit": 0
+    }
+  ]
+}

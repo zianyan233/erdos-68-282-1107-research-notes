@@ -1,0 +1,5 @@
+'Erdos1107.DeepPole.unit_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.DeepPole.unit_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.DeepPole.ball_sq_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.DeepPole.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.DeepPole.inverse_pair' depends on axioms: [propext, Classical.choice, Quot.sound]

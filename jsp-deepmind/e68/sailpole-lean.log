@@ -1,0 +1,2 @@
+'E68.Sail.division_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Sail.quotient_pole' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'E68.Strict.strict_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Strict.next_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Strict.rebound' depends on axioms: [propext, Classical.choice, Quot.sound]

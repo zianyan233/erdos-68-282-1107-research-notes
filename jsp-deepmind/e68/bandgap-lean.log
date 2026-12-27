@@ -1,0 +1,2 @@
+'E68.Bands.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bands.cannot_move' depends on axioms: [propext, Classical.choice, Quot.sound]

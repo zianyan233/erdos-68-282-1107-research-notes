@@ -1,0 +1,3 @@
+'E68.Lane.implicit_eq' depends on axioms: [propext, Quot.sound]
+'E68.Lane.hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Lane.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'E68.Crown.Patch.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Crown.Patch.marked_base' depends on axioms: [propext, Classical.choice, Quot.sound]

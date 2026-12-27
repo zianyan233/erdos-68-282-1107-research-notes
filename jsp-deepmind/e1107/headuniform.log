@@ -1,0 +1,3 @@
+'Erdos1107.Heads.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Heads.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Heads.nonsplit' depends on axioms: [propext, Classical.choice, Quot.sound]

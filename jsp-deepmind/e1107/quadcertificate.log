@@ -1,0 +1,5 @@
+'Erdos1107.Quadrature.Row.ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Quadrature.first_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Quadrature.Cert.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Quadrature.Cert.original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Quadrature.Cert.eventually' depends on axioms: [propext, Classical.choice, Quot.sound]

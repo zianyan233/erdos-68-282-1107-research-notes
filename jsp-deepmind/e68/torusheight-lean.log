@@ -1,0 +1,4 @@
+'E68.Torus.G_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Torus.P_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Torus.bound.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Torus.bound.size' depends on axioms: [propext, Classical.choice, Quot.sound]

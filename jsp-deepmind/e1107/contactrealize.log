@@ -1,0 +1,5 @@
+'Erdos1107.Contact.Clean.eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Contact.first_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Contact.third_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Contact.last_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Contact.realize' depends on axioms: [propext, Classical.choice, Quot.sound]

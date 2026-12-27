@@ -1,0 +1,2 @@
+'E68.Lane.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Lane.detect' depends on axioms: [propext, Classical.choice, Quot.sound]

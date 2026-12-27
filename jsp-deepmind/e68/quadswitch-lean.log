@@ -1,0 +1,4 @@
+'E68.Quad.faster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Quad.switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Quad.R_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Quad.R_upper' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'Erdos1107.Descent.smaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Descent.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Descent.tight.no_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Descent.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Descent.pivot' depends on axioms: [propext, Classical.choice, Quot.sound]

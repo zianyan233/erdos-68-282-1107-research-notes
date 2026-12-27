@@ -1,0 +1,7 @@
+'Erdos1107.Wronski.point_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Wronski.local_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Wronski.exception_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Wronski.roots_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Wronski.global_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Wronski.no_low_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Wronski.two_low' depends on axioms: [propext, Classical.choice, Quot.sound]

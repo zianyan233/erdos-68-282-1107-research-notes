@@ -1,0 +1,2 @@
+'E68.Bands.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bands.move' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'E68.Prism.rise_cb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Prism.rise_ce' depends on axioms: [propext, Classical.choice, Quot.sound]

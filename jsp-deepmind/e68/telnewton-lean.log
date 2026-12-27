@@ -1,0 +1,2 @@
+'E68.Telescope.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Telescope.size' depends on axioms: [propext, Classical.choice, Quot.sound]

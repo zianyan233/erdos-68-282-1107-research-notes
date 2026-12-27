@@ -1,0 +1,4 @@
+'E68.Hyper.originalSummable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Hyper.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Hyper.missingAtom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Hyper.clearedTail' depends on axioms: [propext, Classical.choice, Quot.sound]

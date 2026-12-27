@@ -1,0 +1,29 @@
+Check.lean:6:7: error(lean.unknownIdentifier): Unknown constant `Rat.den_add_dvd`
+Rat.add_den_dvd (q₁ q₂ : ℚ) : (q₁ + q₂).den ∣ q₁.den * q₂.den
+Check.lean:8:7: error(lean.unknownIdentifier): Unknown constant `Rat.den_sub_dvd`
+Rat.sub_den_dvd (q₁ q₂ : ℚ) : (q₁ - q₂).den ∣ q₁.den * q₂.den
+Rat.den_inv (a : ℚ) : a⁻¹.den = if a.num = 0 then 1 else a.num.natAbs
+Check.lean:11:7: error(lean.unknownIdentifier): Unknown constant `Rat.inv_den`
+Rat.den_intCast (a : ℤ) : (↑a).den = 1
+Rat.den_natCast (n : ℕ) : (↑n).den = 1
+Rat.num_natCast (n : ℕ) : (↑n).num = ↑n
+Rat.den_div_eq_of_coprime {a b : ℤ} (hb0 : 0 < b) (h : a.natAbs.Coprime b.natAbs) : ↑(↑a / ↑b).den = b
+Nat.gcd_mul_lcm (m n : ℕ) : m.gcd n * m.lcm n = m * n
+Nat.lcm_dvd {m n k : ℕ} (H1 : m ∣ k) (H2 : n ∣ k) : m.lcm n ∣ k
+Check.lean:18:7: error(lean.unknownIdentifier): Unknown constant `Nat.gcd_mul_dvd_mul_gcd`
+Check.lean:19:7: error(lean.unknownIdentifier): Unknown constant `Nat.gcd_mul_dvd_mul_gcd_mul_gcd`
+Nat.gcd_dvd_gcd_of_dvd_left {m k : ℕ} (n : ℕ) (H : m ∣ k) : m.gcd n ∣ k.gcd n
+Check.lean:21:7: error(lean.unknownIdentifier): Unknown constant `Nat.gcd_dvd_gcd`
+Check.lean:22:7: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_mul_gcd_of_dvd_mul`
+Check.lean:23:7: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_gcd_mul_of_dvd_mul`
+Nat.gcd_mul_left (m n k : ℕ) : (m * n).gcd (m * k) = m * n.gcd k
+Nat.gcd_mul_right (m n k : ℕ) : (m * n).gcd (k * n) = m.gcd k * n
+Nat.factorial_mul_ascFactorial (n k : ℕ) : n.factorial * (n + 1).ascFactorial k = (n + k).factorial
+Nat.ascFactorial_le_pow_add (n k : ℕ) : (n + 1).ascFactorial k ≤ (n + k) ^ k
+Check.lean:28:7: error(lean.unknownIdentifier): Unknown constant `Nat.ascFactorial_le_pow_add_sub_one`
+Nat.factorial_le {m n : ℕ} (h : m ≤ n) : m.factorial ≤ n.factorial
+Nat.mul_dvd_mul {a b c d : ℕ} : a ∣ b → c ∣ d → a * c ∣ b * d
+Nat.dvd_sub {k m n : ℕ} (h₁ : k ∣ m) (h₂ : k ∣ n) : k ∣ m - n
+Check.lean:32:7: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_sub'`
+Nat.le_of_dvd {m n : ℕ} (h : 0 < n) : m ∣ n → m ≤ n
+Nat.pow_le_pow_right {n : ℕ} (hx : n > 0) {i j : ℕ} : i ≤ j → n ^ i ≤ n ^ j

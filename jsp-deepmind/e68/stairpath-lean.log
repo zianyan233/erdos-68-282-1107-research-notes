@@ -1,0 +1,4 @@
+'E68.Stair.debtCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Stair.child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Stair.good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Stair.sound' depends on axioms: [propext, Classical.choice, Quot.sound]

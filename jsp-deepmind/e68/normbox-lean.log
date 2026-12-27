@@ -1,0 +1,2 @@
+'E68.Normalize.box_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Normalize.small_pair' depends on axioms: [propext, Classical.choice, Quot.sound]

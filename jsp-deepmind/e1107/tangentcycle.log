@@ -1,0 +1,3 @@
+'Erdos1107.Moving.Jrat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Moving.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Moving.no_return' depends on axioms: [propext, Classical.choice, Quot.sound]

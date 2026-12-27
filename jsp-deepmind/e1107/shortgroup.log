@@ -1,0 +1,3 @@
+'Erdos1107.Short.cls_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Short.quotient_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Short.short_classes_of_cover' depends on axioms: [propext, Classical.choice, Quot.sound]

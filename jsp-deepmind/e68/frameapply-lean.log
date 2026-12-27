@@ -1,0 +1,3 @@
+'E68.Frame.form_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Frame.form_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Frame.form_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'E68.Telescope.col_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Telescope.series_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Telescope.top_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Telescope.build_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

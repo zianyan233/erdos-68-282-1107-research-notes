@@ -1,0 +1,3 @@
+'E68.Part.Z_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Part.Z_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Part.erdos68_iff_tri' depends on axioms: [propext, Classical.choice, Quot.sound]

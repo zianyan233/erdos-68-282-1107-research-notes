@@ -1,0 +1,2 @@
+'E68.Grouped.distinct_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Grouped.lvl_inj' depends on axioms: [propext, Classical.choice, Quot.sound]

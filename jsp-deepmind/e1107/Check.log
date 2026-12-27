@@ -1,0 +1,23 @@
+Nat.choose : ℕ → ℕ → ℕ
+Nat.add_one_mul_choose_eq (n k : ℕ) : (n + 1) * n.choose k = (n + 1).choose (k + 1) * (k + 1)
+add_pow.{u_1} {R : Type u_1} [CommSemiring R] (x y : R) (n : ℕ) :
+  (x + y) ^ n = ∑ m ∈ Finset.range (n + 1), x ^ m * y ^ (n - m) * ↑(n.choose m)
+Rat.num_div_den (r : ℚ) : ↑r.num / ↑r.den = r
+Check.lean:6:7: error(lean.unknownIdentifier): Unknown constant `Rat.num_div_den_cast`
+Check.lean:7:7: error(lean.unknownIdentifier): Unknown constant `Rat.cast_den_ne_zero`
+Rat.den_pos (self : ℚ) : 0 < self.den
+Rat.cast_def.{u_1} {K : Type u_1} [DivisionRing K] (q : ℚ) : ↑q = ↑q.num / ↑q.den
+Rat.num_pos {a : ℚ} : 0 < a.num ↔ 0 < a
+Rat.num_nonneg {q : ℚ} : 0 ≤ q.num ↔ 0 ≤ q
+Int.toNat_of_nonneg {a : ℤ} (h : 0 ≤ a) : ↑a.toNat = a
+Check.lean:13:7: error(lean.unknownIdentifier): Unknown constant `Int.toNat_pos`
+Finset.sum_range_succ'.{u_4} {M : Type u_4} [AddCommMonoid M] (f : ℕ → M) (n : ℕ) :
+  ∑ k ∈ Finset.range (n + 1), f k = ∑ k ∈ Finset.range n, f (k + 1) + f 0
+Nat.cast_list_sum.{u_4} {R : Type u_4} [AddMonoidWithOne R] (s : List ℕ) : ↑s.sum = (List.map Nat.cast s).sum
+List.prod_pos.{u_1} {R : Type u_1} [CommMonoidWithZero R] [PartialOrder R] [ZeroLEOneClass R] [PosMulStrictMono R]
+  [NeZero 1] {s : List R} (h : ∀ a ∈ s, 0 < a) : 0 < s.prod
+List.dvd_prod.{u_3} {M : Type u_3} [CommMonoid M] {a : M} {l : List M} (ha : a ∈ l) : a ∣ l.prod
+Nat.cast_ofNat.{u_1} {R : Type u_1} {n : ℕ} [NatCast R] [n.AtLeastTwo] : ↑(OfNat.ofNat n) = OfNat.ofNat n
+Rat.den_ne_zero (q : ℚ) : q.den ≠ 0
+def Erdos1107.NodeFour.seq : List (ℚ × ℚ) → ℕ → ℚ :=
+fun x x_1 => List.brecOn (motive := fun x => ℕ → ℚ) x Erdos1107.NodeFour.seq._f x_1

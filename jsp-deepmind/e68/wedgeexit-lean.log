@@ -1,0 +1,3 @@
+'E68.Wedge.original_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Wedge.read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Wedge.original' depends on axioms: [propext, Classical.choice, Quot.sound]

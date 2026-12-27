@@ -1,0 +1,4 @@
+'E68.Part.shortest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Part.Apos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Part.sign_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Part.sign_strict' depends on axioms: [propext, Classical.choice, Quot.sound]

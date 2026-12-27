@@ -1,0 +1,2 @@
+'E68.Differences.piece_posdif' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Differences.binomBound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'Erdos1107.Descent.reducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Descent.divide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Descent.drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Descent.land' depends on axioms: [propext, Classical.choice, Quot.sound]

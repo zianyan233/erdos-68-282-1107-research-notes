@@ -1,0 +1,2 @@
+'E68.Slide.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Slide.everywhere' depends on axioms: [propext, Classical.choice, Quot.sound]

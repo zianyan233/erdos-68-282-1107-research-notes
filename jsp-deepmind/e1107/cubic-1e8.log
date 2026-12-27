@@ -1,0 +1,39 @@
+X=100000000 positive_full=1645 triples=505251206
+four_misses: 5 6 7 12 13 14 15 20 21 22 23 31 38 39 46 47 53 58 69 77 79 85 95 101 103 111 175 196 212 228 231 247 327 444 458 490 606 662 860 975 1167 1470 1821 1967 2039
+four_miss_count=45 last_miss=2039 three_miss_count=8370585
+min 0 count 91629415 first 1 last 100000000
+min 1 count 7933162 first 4 last 99999988
+witness 99999988 = 1 + 74088 + 9393931 + 90531968
+min 8 count 387922 first 78 last 99999844
+witness 99999844 = 8 + 2744 + 24310125 + 75686967
+min 16 count 39985 first 102 last 99995154
+witness 99995154 = 16 + 533871 + 10744731 + 88716536
+min 27 count 8815 first 167 last 99995486
+witness 99995486 = 27 + 55296 + 38021875 + 61918288
+min 32 count 507 first 319 last 98067156
+witness 98067156 = 32 + 5184 + 11089567 + 86972373
+min 64 count 98 first 570 last 99358582
+witness 99358582 = 64 + 21296 + 84375 + 99252847
+min 81 count 37 first 1446 last 92184330
+witness 92184330 = 81 + 2744 + 33076161 + 59105344
+min 125 count 5 first 941 last 854778
+witness 854778 = 125 + 864 + 400000 + 453789
+min 128 count 2 first 1847 last 15735
+witness 15735 = 128 + 2187 + 6561 + 6859
+min 216 count 2 first 10695 last 13972
+witness 13972 = 216 + 256 + 3375 + 10125
+min 243 count 1 first 8122 last 8122
+witness 8122 = 243 + 343 + 2048 + 5488
+min 256 count 1 first 3818 last 3818
+witness 3818 = 256 + 432 + 729 + 2401
+min 343 count 3 first 1743 last 9823
+witness 9823 = 343 + 1024 + 3456 + 5000
+longest_no_min_le_0 length 7 start 1908
+longest_no_min_le_1 length 6 start 1909
+longest_no_min_le_8 length 4 start 12
+longest_no_min_le_16 length 4 start 12
+longest_no_min_le_27 length 4 start 12
+longest_no_min_le_32 length 4 start 12
+longest_no_min_le_64 length 4 start 12
+longest_no_min_le_100 length 4 start 12
+cpu_seconds 1.204

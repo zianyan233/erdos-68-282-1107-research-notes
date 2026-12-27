@@ -1,0 +1,7 @@
+'Erdos1107.Norm.center_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Norm.center_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Norm.pencil_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Norm.translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Norm.norm_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Norm.even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Norm.odd' depends on axioms: [propext, Classical.choice, Quot.sound]

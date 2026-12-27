@@ -1,0 +1,1 @@
+'Erdos1107.two_full_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

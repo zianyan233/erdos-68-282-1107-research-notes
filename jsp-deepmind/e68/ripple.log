@@ -1,0 +1,9 @@
+nonperiodic B example 100 1 101 u= (0, 0) t= 7 rolled 0.0 actual 0.726662
+n,K,R 100 1 101 samples 10201 max n*err 0.990099 n*enderr 3.21453e-155 fixed-x perm count 10201
+nonperiodic B example 120 4 149 u= (117, 23, 145, 16, 39) t= (large) rolled 0.208361 actual 0.062562
+n,K,R 120 4 149 samples 200 max n*err 2.37117 n*enderr 0.627648 fixed-x perm count 0
+nonperiodic B example 180 7 227 u= (128, 98, 217, 158, 15, 34, 176, 83) t= (large) rolled 0.887586 actual 0.067815
+n,K,R 180 7 227 samples 80 max n*err 2.28981 n*enderr 0.5481 fixed-x perm count 0
+truncated n=40 J=120 size=5000 mean=0.00751 sd=1.00242 KS=0.01193
+truncated n=100 J=300 size=5000 mean=0.01088 sd=1.00511 KS=0.01339
+truncated n=160 J=480 size=5000 mean=0.00846 sd=1.02025 KS=0.01571

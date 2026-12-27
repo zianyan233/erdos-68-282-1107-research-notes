@@ -1,0 +1,4 @@
+'Erdos1107.RootComm.doubling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.RootComm.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.RootComm.image_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.RootComm.intersection' depends on axioms: [propext, Classical.choice, Quot.sound]

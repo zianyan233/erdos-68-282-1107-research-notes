@@ -1,0 +1,2 @@
+'E68.Ripple.send_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Ripple.law' depends on axioms: [propext, Classical.choice, Quot.sound]

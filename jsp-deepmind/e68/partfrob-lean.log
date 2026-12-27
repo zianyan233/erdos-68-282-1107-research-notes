@@ -1,0 +1,3 @@
+'E68.Part.frob_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Part.mult_cong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Part.mult_kill' depends on axioms: [propext, Classical.choice, Quot.sound]

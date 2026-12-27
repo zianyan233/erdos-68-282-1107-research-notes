@@ -1,0 +1,4 @@
+'Erdos1107.Kernel.mono_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Kernel.full_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Kernel.row_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Kernel.full_iff_unique_row' depends on axioms: [propext, Classical.choice, Quot.sound]

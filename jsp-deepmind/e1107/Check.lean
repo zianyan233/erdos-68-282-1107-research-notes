@@ -1,0 +1,21 @@
+import SharedLimit
+#check Nat.choose
+#check Nat.add_one_mul_choose_eq
+#check add_pow
+#check Rat.num_div_den
+#check Rat.num_div_den_cast
+#check Rat.cast_den_ne_zero
+#check Rat.den_pos
+#check Rat.cast_def
+#check Rat.num_pos
+#check Rat.num_nonneg
+#check Int.toNat_of_nonneg
+#check Int.toNat_pos
+#check Finset.sum_range_succ'
+#check Nat.cast_list_sum
+#check List.prod_pos
+#check List.dvd_prod
+#check Nat.cast_ofNat
+#check Rat.den_ne_zero
+#print Erdos1107.NodeFour.seq
+

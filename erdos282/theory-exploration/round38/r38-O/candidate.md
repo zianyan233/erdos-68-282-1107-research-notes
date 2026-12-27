@@ -1,0 +1,8 @@
+SPDX-License-Identifier: LicenseRef-AllRightsReserved-NoClaude
+Copyright (c) 2026 Yuanhongde Wang (zianyan233). All rights reserved.
+
+# R38-O | Charge the cofactor chain after losing P
+
+Use the actual [R35](../../round35/r35-O/report.md) first loss t, $H=P^3$, $g_t=P^2$, $a_{t+1}=O(P)$. The cofactors $u_2,\ldots,u_{l-1}\le P^{1/3}$ all entered without cancellation, are pairwise coprime and remain in $b_{t+1}$, even though P itself was lost. Do not require any CRT saturation rate. Target: before the height returns above a constant times P, force a further descent to $P^{2/3+o(1)}$ or better.
+
+Track a fixed finite backwards list $u_{l-j}$ for $1\le j\le J$, then let J grow after taking limits. By $u_l>P^{1/3}$ and $u_{i+1}<25u_i^2$, each has log mass at least $(2^{-j}/3-o(1))\log P$. Until at most one tracked prime survives, from every new height the shifted two-prime obstruction limits the next gain before a loss to $3P^{2/3}$. At a loss of a tracked p from exponent h to h' the payment in g is $p^{2(h-h')+h'}$. For partial losses the extra p covers the height factor 2; full erasures may cost 2 apiece but at most $P^{o(1)}$ in total for a fixed list. Track capped exponents, stopping each prime at its first complete erasure even when it reenters. Sum the intervening additive gains with the true geometric contraction at paying steps. Once all but one prime leave, at least $(1/6-o(1))\log P$ of log mass should have been erased. [Finite payment test](payment.py) includes partial losses and the limiting exponents. Check whether a sharper scheduling bound follows by varying the two active primes; do not confuse a later low visit with a single-step inequality.

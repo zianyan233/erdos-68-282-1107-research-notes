@@ -1,0 +1,26 @@
+tests 105 prime poles 594
+Y1 rank-guaranteed 32 all rank successes 105
+K,N,h,extra vanishing,active,extra shifts,budget,primes,full
+1 0 0 0 True 0 0 12 True
+1 1 1 0 True 1 2 12 True
+1 2 1 0 True 1 2 12 True
+1 4 1 0 True 1 2 11 True
+1 6 1 0 True 1 2 10 True
+1 10 1 0 True 1 2 7 True
+1 14 1 0 True 1 2 6 True
+1 2 2 0 True 2 4 12 True
+1 4 2 0 True 2 4 11 True
+1 6 2 0 True 2 4 10 True
+1 10 2 0 True 2 4 7 True
+1 14 2 0 True 2 4 6 True
+2 0 0 0 False 0 3 12 True
+2 4 1 0 True 1 7 8 True
+2 6 1 0 True 1 7 5 True
+2 10 1 0 True 1 7 2 True
+2 14 1 0 True 1 7 0 True
+2 10 2 0 True 2 11 2 True
+2 14 2 0 True 2 11 0 True
+3 0 0 0 False 0 15 12 True
+4 0 0 0 False 0 45 11 True
+5 0 0 0 False 0 105 9 True
+6 0 0 0 False 0 210 6 True

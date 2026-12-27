@@ -1,0 +1,3 @@
+'E68.Normalize.wr_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Normalize.wr_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Normalize.gap_ne' depends on axioms: [propext, Classical.choice, Quot.sound]

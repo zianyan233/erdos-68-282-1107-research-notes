@@ -1,0 +1,3 @@
+'Erdos1107.Affine.prime_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Affine.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Affine.original_lanes' depends on axioms: [propext, Classical.choice, Quot.sound]

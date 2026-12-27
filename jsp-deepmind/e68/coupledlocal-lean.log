@@ -1,0 +1,3 @@
+'E68.Coupled.regular.sigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Coupled.regular.inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Coupled.pole' depends on axioms: [propext, Classical.choice, Quot.sound]

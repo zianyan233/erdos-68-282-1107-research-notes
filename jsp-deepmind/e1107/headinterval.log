@@ -1,0 +1,2 @@
+'Erdos1107.Shared.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Shared.interval' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'E68.Torus.dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Torus.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Torus.extract' depends on axioms: [propext, Classical.choice, Quot.sound]

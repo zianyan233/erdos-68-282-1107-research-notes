@@ -1,0 +1,7 @@
+L M log|C| sign(off) log|off| log(1/d_next) log den(H+off) 2 2 -0.903 -1 0.0 -0.699 0.0
+L M log|C| sign(off) log|off| log(1/d_next) log den(H+off) 3 5 -5.341 -1 -1.948 -1.362 2.939
+L M log|C| sign(off) log|off| log(1/d_next) log den(H+off) 4 9 -19.916 -1 -4.797 -2.076 8.749
+L M log|C| sign(off) log|off| log(1/d_next) log den(H+off) 5 14 -54.95 -1 -8.918 -2.857 28.255
+L M log|C| sign(off) log|off| log(1/d_next) log den(H+off) 6 20 -126.771 -1 -14.517 -3.702 41.18
+L M log|C| sign(off) log|off| log(1/d_next) log den(H+off) 7 27 -256.236 -1 -21.774 -4.606 97.721
+L M log|C| sign(off) log|off| log(1/d_next) log den(H+off) 8 35 -470.713 -1 -30.824 -5.56 157.826

@@ -1,0 +1,3 @@
+'Erdos1107.Small.one_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Small.bad_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Small.split_box' depends on axioms: [propext, Classical.choice, Quot.sound]

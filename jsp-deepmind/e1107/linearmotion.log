@@ -1,0 +1,3 @@
+'Erdos1107.Poly.reduce_motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Poly.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Poly.required' depends on axioms: [propext, Classical.choice, Quot.sound]

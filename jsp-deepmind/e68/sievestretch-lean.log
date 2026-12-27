@@ -1,0 +1,2 @@
+'E68.Sieve.stretch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Sieve.upgrade' depends on axioms: [propext, Classical.choice, Quot.sound]

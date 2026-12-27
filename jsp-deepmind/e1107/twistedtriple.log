@@ -1,0 +1,3 @@
+'Erdos1107.Twisted.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Twisted.sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Twisted.arbitrary_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

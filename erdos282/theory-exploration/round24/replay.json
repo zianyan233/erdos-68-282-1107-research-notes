@@ -1,0 +1,84 @@
+{
+  "dependencies": {
+    "../../math-sprint-20261215/sync-erdos282-odd-greedy-notes/updates/2026-12-21/atg-witt-jets-and-carries/experiments/residues.py": "6934468d2d33a9375b4483371c0f0a6f8f62ef0bd270c3e6db3ba64903d3df2c"
+  },
+  "runs": [
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round23/r23-X/gaps.py"
+      ],
+      "sha256": "60bd253325694f4e630e9118082856a3175498224687f4876bd993a359fa2949",
+      "stdout": "PASS: local square gap cases [('even full', 625), ('odd full', 1), ('odd partial', 1353), ('one', 2479), ('other', 36786)]\nPASS: exact one-halving exit accounting 2217\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round23/r23-O/slots.py"
+      ],
+      "sha256": "5f03a4a6bf034df55caf51917099de3ad17918f07119e7b4721192b1509164e4",
+      "stdout": "PASS: word-prime menus 96 new levels, private slots, prime lifts [1750, 1264, 124]\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round23/r23-redteam/audit_o.py"
+      ],
+      "sha256": "6fd39b1cac46e09c21eada9cf175e1e82acdf969503ddf601be8ff1436138553",
+      "stdout": "PASS: auxiliary displacement tests, raw overlaps and critical contacts [63, 52]\nPASS: periods 3,15,165,1815; auxiliary (a,q,x,prime lift) for x(x+a) (2, 3, 3, 2)\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round24/r24-X/gaps.py"
+      ],
+      "sha256": "bc8026df3ac1aefcdd567916d9d14a6f05780747a45027464f623f4bef92770a",
+      "stdout": "PASS mod 7 vertices/edges 12 16 no-DD paths [16, 8, 4, 0] exponent 2/91\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round24/r24-O/periods.py"
+      ],
+      "sha256": "1d23a00f321c0ff6cdc6b80e576742eac627511bb6784bb7a5959240ed65eb60",
+      "stdout": "PASS phase-prime pairs, periodic residues, vanishing quotients, first entries 808 2440 480 2409\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round24/r24-redteam/audit_x.py"
+      ],
+      "sha256": "572920d8c4c3275bba45d3cf01b236bb63e924d531a46c3a6705e684c3d0905b",
+      "stdout": "PASS direct rationals [('den', 7), ('int', 631), ('one', 16)]\nPASS independent polynomial test\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round24/r24-redteam/audit_o.py"
+      ],
+      "sha256": "a33fd0debd936441601425605a5a32d977ac064cf22b71b3810f6c2bf030abf9",
+      "stdout": "PASS monic exact factors; multiplier one, other collision, exact nonzero, odd valuation 3 2 136 133\n",
+      "stderr": "",
+      "exit": 0
+    }
+  ]
+}

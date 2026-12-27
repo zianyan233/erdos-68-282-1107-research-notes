@@ -1,0 +1,2 @@
+'E68.Coupled.when_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Coupled.first_cell' depends on axioms: [propext, Classical.choice, Quot.sound]

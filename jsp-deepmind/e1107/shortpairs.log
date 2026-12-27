@@ -1,0 +1,2 @@
+'Erdos1107.Short.diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Short.fibres' depends on axioms: [propext, Classical.choice, Quot.sound]

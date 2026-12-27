@@ -1,0 +1,3 @@
+'Erdos1107.Short.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Short.edge_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Short.edge_right' depends on axioms: [propext, Classical.choice, Quot.sound]

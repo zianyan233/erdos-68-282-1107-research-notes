@@ -1,0 +1,3 @@
+'E68.Frame.evaluate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Frame.version0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Frame.version1' depends on axioms: [propext, Classical.choice, Quot.sound]

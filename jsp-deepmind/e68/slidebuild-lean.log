@@ -1,0 +1,2 @@
+'E68.Slide.build_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Slide.weight_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

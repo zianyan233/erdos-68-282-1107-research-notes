@@ -1,0 +1,3 @@
+'Erdos1107.Moving.wedge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Moving.root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Moving.arc' depends on axioms: [propext, Classical.choice, Quot.sound]

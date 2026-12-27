@@ -1,0 +1,2 @@
+'E68.Crown.test_deg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Crown.bad_count' depends on axioms: [propext, Classical.choice, Quot.sound]

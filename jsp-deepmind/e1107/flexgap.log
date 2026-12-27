@@ -1,0 +1,3 @@
+'Erdos1107.Flex.cubic_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.last_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.hit_window' depends on axioms: [propext, Classical.choice, Quot.sound]

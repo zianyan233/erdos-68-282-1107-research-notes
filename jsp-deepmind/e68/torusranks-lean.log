@@ -1,0 +1,4 @@
+'E68.Torus.slow' depends on axioms: [propext, Quot.sound]
+'E68.Torus.ranks' depends on axioms: [propext, Quot.sound]
+'E68.Torus.short_image' depends on axioms: [propext, Quot.sound]
+'E68.Torus.robust_step' depends on axioms: [propext, Quot.sound]

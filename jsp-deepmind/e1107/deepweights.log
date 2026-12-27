@@ -1,0 +1,4 @@
+'Erdos1107.DeepPole.local_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.DeepPole.far_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.DeepPole.far_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.DeepPole.old_weight' depends on axioms: [propext, Classical.choice, Quot.sound]

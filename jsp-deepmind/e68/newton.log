@@ -1,0 +1,18 @@
+polynomials 3900 D<=4, finite cost j<=D+5
+finite acceleration checked all N to 24
+D 1 proven minimizer s 3 cost upper bit-exponent <= -1
+D 2 proven minimizer s 3 cost upper bit-exponent <= -4
+D 4 proven minimizer s 4 cost upper bit-exponent <= -14
+D 8 proven minimizer s 7 cost upper bit-exponent <= -48
+D 16 proven minimizer s 11 cost upper bit-exponent <= -201
+D 24 proven minimizer s 16 cost upper bit-exponent <= -485
+D 32 proven minimizer s 21 cost upper bit-exponent <= -915
+D 48 proven minimizer s 30 cost upper bit-exponent <= -2261
+D 64 proven minimizer s 38 cost upper bit-exponent <= -4307
+D 96 proven minimizer s 56 cost upper bit-exponent <= -10691
+n 4 b_n 0.912719942 fourth scale -5.65630507
+n 8 b_n 0.977636243 fourth scale 3.60194909
+n 16 b_n 0.995332641 fourth scale 1.88004631
+n 32 b_n 0.998930564 fourth scale 1.38440998
+n 64 b_n 0.999744345 fourth scale 1.18130898
+n 96 b_n 0.999888089 fourth scale 1.11867701

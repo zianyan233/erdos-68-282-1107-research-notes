@@ -1,0 +1,3 @@
+'Erdos1107.Poly.bound_rad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Poly.cube_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Poly.not_pair' depends on axioms: [propext, Classical.choice, Quot.sound]

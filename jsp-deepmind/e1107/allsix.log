@@ -1,0 +1,2 @@
+'Erdos1107.positive_sixth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.all_sixth' depends on axioms: [propext, Classical.choice, Quot.sound]

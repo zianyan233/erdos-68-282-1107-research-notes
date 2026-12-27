@@ -1,0 +1,357 @@
+% SPDX-License-Identifier: LicenseRef-AllRightsReserved-NoClaude
+% Copyright (c) 2026 Yuanhongde Wang (zianyan233). All rights reserved.
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,microtype}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\newcommand{\arxivref}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\title{Fourier decay and sparse orbit statistics\\on nonstationary $p$-adic polynomial repellers}
+\author{Yuanhongde Wang}
+\date{Manuscript draft}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study inverse trees of polynomials over $\mathbb Q_p$ in which the polynomial,
+the selected inverse balls and the common expansion at a level are prescribed
+by an arbitrary sequence from a finite alphabet. Uniform independent choices
+give power Fourier decay at every conductor, also after integral analytic
+changes of coordinate with unit affine reduction. The proof uses entire
+inverses of limiting normalized histories, a bound on their affine symmetries
+after forward composition, and a digit moment with moving boundaries. We obtain
+joint estimates for arbitrarily many anchored linear observations and for
+boundedly many polynomial observations with no bound on the gaps. The latter
+require a support condition only before the final observation and a probability
+estimate for the loss of conductor. Applications include a Poisson limit for
+visits of leading residues to shrinking targets and an integer count strictly
+below the dimension exponent for a switching polynomial system.
+\end{abstract}
+
+\section*{Introduction}
+For a contracting symbolic coding the number of occupied balls is often
+immediate. This does not tell us how their representatives lie in an ordinary
+integer interval. For example, allowing just the ternary digits zero and one
+leaves a large Fourier coefficient at every scale. Our first question is
+whether a polynomial forward map forces sufficiently many distinct slopes to
+preclude this obstruction, without assuming a specific nonzero second jet.
+A second question concerns joint characters along a single orbit: cancellation
+between observations can make a direct application of a one-coordinate
+estimate invalid.
+
+Sections 1--3 construct a separating pair inside uniformly bounded words.
+Theorem A turns it into Fourier decay. Lemma B permits analytic phases.
+Theorems C and D separate two ways of controlling long observations: an
+anchor near the endpoint, or bounded observation count. Theorem E and
+Corollary F distinguish a sieve on ordinary integers from a product of local
+laws. Sections 10--11 give counterexamples and applications. All schedules,
+observation times and tests are deterministic; the expectation is over
+letters, not over an environment.
+
+\subsection*{Related work}
+Stationary transitive weak repellers admit isometric symbolic models
+\cite{fan}; dimension theory for non-autonomous conformal systems is
+developed in \cite{rempe}. A metric coding alone need not preserve
+characters of the additive group. For $p$-adic affine iterated systems,
+finite-state digit descriptions and essential classes are studied in
+\cite{hare}. Fraser and Hambrook \cite{fraser} construct explicit Salem
+sets by Diophantine approximation. We instead fix the coding law and seek
+some power saving, not an optimal Fourier dimension. The analytic
+van der Corput estimate of Cluckers \cite{clu} concerns Haar integrals;
+our exceptional-set estimate must work for a possibly singular law.
+
+The real and complex literature supplies close methodological parallels.
+Bourgain and Dyatlov \cite{bd} treat oscillatory integrals on hyperbolic
+limit sets, and Sahlsten and Stevens \cite{ss} prove decay for Gibbs
+measures under total nonlinearity. The cocycle approach of
+Algom, Rodriguez Hertz and Wang \cite{arw} and the analytic interval
+result of Baker and Banaji \cite{bb} also address automatic decay in
+real settings. Smoothness by itself is not enough, as the pseudo-affine
+examples of \cite{pseudo} illustrate. The general pairing of a sparse
+large spectrum with derivative non-concentration is prominent in
+\cite{bks}. Here the absolute derivative sizes are constant within a
+level. We work with their unit parts instead, and replace real flattening
+estimates by a conditional moment on cyclic prime-power groups. The
+infinite-history argument is also used after arbitrarily long gaps,
+where a finite-degree substitution bound would lose uniformity.
+
+\section{Coding and scale}
+
+Fix a prime $p$, $|p|=p^{-1}$, $v=v_p$, $v(0)=+\infty$. In $\mathcal A=\mathbb Q_p\langle x\rangle$ use the supremum of coefficient norms, with coefficients tending to zero. ``Integral'' means norm at most one, not merely integer-valued. Write $[g]=g-g(0)$ and $\operatorname{ord}g$ for the minimum coefficient valuation of a centered series. An admissible isometry is integral with \textbf{formal polynomial} reduction affine of unit slope. Substitution of an integral series, differentiation, translation by an integral point and divided differences have operator norm at most one (substitution here acts on the outer series). Indeed expand monomials: the order-$d$ difference of $x^n$ is the sum of all monomials of total degree $n-d$ in the $d+1$ nodes for $n\ge d$, zero otherwise, by the difference recursion. This also proves continuity across coincidences. A series $a+ux+pR(x)$ with $u$ a unit and $R$ integral preserves distances by first differences and has an admissible inverse by iterating $x=u^{-1}(y-a-pR(x))$ in the complete integral algebra. Substitution by it preserves norm in both directions. A nonzero restricted series has isolated zeros: translate to a zero, use the first nonzero term on a sufficiently small ball; translation is invertible. Compactness then gives finitely many zeros on the disk. Rescaling proves the analogous identity principle on any closed disk of convergence.
+
+A finite alphabet $\mathcal F$ consists of types $(f,e,\mathcal B)$ with $f\in\mathbb Q_p[x]$, $1\le e\le E$, $2\le b=\#\mathcal B\le B$, and branches $w=c+p^e U$, $c\in\mathbb Z_p$, $U$ admissible, $f\circ w=x$. Their image balls are disjoint within type. Thus $\deg f\ge2$ by the distinct preimages of zero. An alphabet is fixed throughout each theorem. A deterministic sequence of types is indexed from 0; choices at level $i$ are independent with probabilities $1/b_i$. A word $W=w_a\circ\cdots\circ w_{b'-1}$ has precision $t=\sum_{a\le i<b'}e_i$, forward undoing polynomial $P_W=f_{b'-1}\circ\cdots\circ f_a$, and is a constant plus $p^t$ times an admissible isometry (expand about the inner center). In particular $\Lambda_W=W'/p^t$ has constant unit reduction, hence an integral reciprocal by geometric expansion. Distances scale \textbf{exactly} by $p^{-t}$.
+
+Assign each cylinder the product of letter probabilities. Consistency and finite additivity give a premeasure on finite unions of cylinders (a clopen disjoint cover of a clopen set reduces to finitely many by compactness); extend by the probability extension theorem. Nested image balls shrink to singletons. Coding is continuous and injective by disjointness, and the suffix points satisfy $X_{i+1}=f_i(X_i)$. Here $X_i$ is the singleton coded by letters from time $i$ onward. A depth-$a$ ball is a coset modulo $p^a$. At full boundaries $t$ the projection is uniform on $H_t=\prod b_i$ residues modulo $p^t$; at partial boundaries one must project, not assume uniformity. Any depth-$a$ ball has mass at most $2^{-\lfloor a/E\rfloor}$, also for a finite word evaluated at zero if its precision is at least $a$, since that many initial choices are forced. The Hausdorff dimension of the support is $\liminf_t\log H_t/(t\log p)$ along boundaries: cylinder covers give the upper bound; below the liminf use the preceding complete boundary within $E$ digits to bound ball masses by a constant times radius to that power, then sum over any cover.
+
+Simple-root entry. If $f=G/p^e$, $G\in\mathbb Z_p[x]$, each simple residue root lifts uniquely to $a$ by choosing successive digits using $G'(a)$ a unit. The map $G(a+p^e z)/p^e=G'(a)z+p^e R(z)$ is admissible. Within the root class $v(G(x))=v(x-a)$ by differencing. If these are all residue roots, the selected tree describes exactly the integral forward tests. Selecting fewer branches instead bounds only the selected paths, not every survivor. No information about roots over extension fields is required.
+
+\section{Compact geometry of the past}
+
+Put $H_W=[W]/W'(0)$, including the identity. It reduces to $x$. Composition on bounded integral inputs is jointly continuous, since $\|F(U)-F(V)\|\le\|F\|\|U-V\|$ by monomial differencing. For every older outer word $A$, even with one arbitrary admissible output map attached,
+\[
+ \|H_{A\circ W}-H_W\|\le p^{-t}. \tag{1}
+\]
+Indeed expand the normalized outer isometry about $W(0)$ and divide by its unit derivative and $W'(0)$; each nonlinear term has at least one remaining $p^t$. The closure $\mathcal H$ of the unadorned histories is compact: bounded lengths are finite; otherwise extract successively fixed innermost suffixes and use (1) to get a Cauchy subsequence. In particular a bounded sequence of coefficients alone would not suffice for this compactness.
+
+Every $H\in\mathcal H$ has an entire inverse extension $L$ (a single Taylor series converging on every bounded disk). For finite words it is $P_W(W(0)+W'(0)z)$. For a limit along lengths tending to infinity, fix an extracted suffix $J$ of precision $t$ and a subsequential older limit $K$. Continuity of substitution and unit division gives
+\[
+ \begin{gathered} H(x)=\frac{K(J(x))-K(J(0))}{K'(J(0))J'(0)},\\
+ L(z)=P_J\left(K^{-1}\left(K(J(0))+K'(J(0))J'(0)z\right)\right)
+ \quad (|z|\le p^t).\end{gathered}
+\]
+The second expression converges there by rescaling the argument, and equals the inverse on the unit disk. Thus the Taylor coefficients agree for every extracted suffix; no interchange of unbounded-domain limits is needed. The argument through $K^{-1}$ bijects this larger rational disk onto $\mathbb Z_p$. All alternate words of the same types give distinct zeros of $P_J$ there in the input coordinate, at least $2^{|J|}$ with $|J|$ the letter count. Hence the infinite-history $L$ has infinitely many zeros and $L'(0)=1$. In particular, for every infinite history $H$ and every nonconstant polynomial $V$, $V(H)$ cannot agree with a polynomial $D$ on even one ball in the unit disk: otherwise $V=D\circ L$ first locally by inversion and identity, then everywhere, so $V-D(0)$ has infinitely many roots.
+
+The affine symmetry group over $\mathbb Q_p$ of a nonconstant entire function has size at most $w_p=p-1$ for odd $p$, $w_2=2$. A nonzero period yields periods $p^j$ times itself tending to zero, forcing the derivative identically zero, impossible in characteristic zero. Thus the slope map is injective. Expanding at the fixed point of any symmetry of slope $u\ne1$ gives $u^n=1$ for some $n>0$. Torsion injects modulo $p$ (modulo 4 for 2): for $v(a)\ge1$ (at least 2 for 2), the first term of $(1+a)^m-1$ dominates for $p\nmid m$ and for $m=p$ by binomial expansion, so iteration gives valuation $v(a)+v(m)$.
+
+\section{Separation without a prescribed jet}
+
+Choose $k$ with $2^k>w_p$. For any $H\in\mathcal H$ and next $k$ types, two words $W_1,W_2$ have nonconstant ratio $R=(H\circ W_1)'/(H\circ W_2)'$. Divide both derivatives by the common precision power first; they are units in the integral algebra. Otherwise integration makes all $H\circ W$ affine transforms of a reference one. These transforms are distinct by disjointness and are symmetries of $P_W\circ L$ (the forward polynomial is common): equality holds on the reference image ball, hence everywhere. This contradicts the preceding bound.
+
+For any continuation, its infinite attractor cannot be contained in the zeros of $R'$. At a point where $R'\ne0$ shrink to a cylinder $T$ on whose entire ball the first divided difference of $R$ has constant finite valuation $b_*$, including the diagonal. This persists under coefficient errors of norm $<p^{-b_*}$ and on schedules with the indicated finite prefix. More explicitly, for each fixed $k$-type string take the open cover of $\mathcal H$ times the one-sided \textbf{type} space furnished by these choices; dependence on $H$ is continuous after the fixed power division. A finite subcover and the finitely many strings bound $b_*\le b_0$ and $|T|\le a_0$ simultaneously; pad $T$ inward to $a_0$. This selection uses no sampled letters. Finite schedules may be extended arbitrarily.
+
+In a slot put a prescribed guard $D=b_0+1$ letters long, followed by one of the two $k$-words selected for the guard history, then the prescribed $T$. By (1), adding different older histories changes each normalized derivative after the $k$-word by norm $\le p^{-D}$ after scaling out its precision and the older constant unit. Taking the ratio preserves that error. Hence for two histories whose last differing slot has these alternatives and common suffix of precision $\ell$ after the choice (including $T$), their ratio $\mathcal R$ of normalized derivatives satisfies
+\[
+ v(\mathcal R(y)-\mathcal R(z))=b_*+\ell+v(y-z)\quad(y\ne z). \tag{2}
+\]
+Indeed the suffix derivative cancels; the suffix scales distances and the omitted unit is constant. Reciprocation preserves the result. An arbitrary admissible output is allowed in the older histories, \textbf{not} in the compact set used to select the slot.
+
+Stationary alternative. For branches $g,h$ at width $e$, let $q=p^e$, $\xi=g(\xi)$ by contraction, $\lambda=g'(\xi)$. The series $\lambda^{-n}(g^n-\xi)$ converge in norm: $\|g^n-\xi\|\le q^{-n}$ and successive differences have norm $\le p^{-1}q^{-n}$ by affine reduction after scaling. The limit $H$ reduces to $x-\xi$, has derivative 1 at $\xi$, and $H\circ g=\lambda H$. Its inverse extends via $f^n(L(\lambda^n z))$ on $|z|\le q^n$, giving $f(L(z))=L(z/\lambda)$. Constant derivative ratio for $H\circ g,H\circ h$ would give $H\circ h=a+dH$ with $a\ne0$ by disjointness and $d\ne0$. Applying $f$ after inversion gives $L(A+Bz)=L(z)$ with $A=a/\lambda$, $B=d/\lambda$. Applying $f$ once more and rescaling yields the same identity with $A/\lambda$, a forbidden nonzero translation difference. Repeating $g$ as guard approximates this ratio in norm after the common derivative scaling (the older normalized derivatives evaluated there differ from their values at $\xi$ by $\le q^{-D}$). Thus even the two-branch stationary argument needs no specified low-order curvature.
+
+\section{Uniform one-coordinate decay}
+
+\textbf{Theorem A.} For any admissible output $U_0$, $p\nmid h$, $n\ge1$, and any schedule,
+\[
+ |\mathbb E e_{p^n}(hU_0(X_0))|\le C p^{-\delta_0 n},\qquad
+ e_m(x)=\exp(2\pi i(x\bmod m)/m).
+\]
+Here and below the Fourier transform is the expectation of the displayed positive character, with $x\bmod m$ the least nonnegative representative; for a function on a cyclic group use normalized counting measure unless otherwise specified. Both constants depend only on $(p,\mathcal F)$. This includes every reduced conductor at finite complete depth.
+
+\begin{proof}
+Truncate at first precision $n'\ge n$, $j=n'-n<E$. Take a maximal suffix $W$ of precision $w\le n'/3$, then the shortest adjacent middle $V$ of precision $v'\ge w$, leaving outer $U$ of precision $u$ (incorporate $U_0$ into $U$). These are $n'/3+O(E)$; enlarge constants at small depths. For fixed $V$ let $\nu_V$ be the law of $c=\Lambda_U(V(0))\Lambda_V(0)\bmod p^w$. Fit $N=\lfloor w/(2EL_0)\rfloor$ slots of length $L_0=D+k+a_0$ at the end of $U$ for sufficiently large $w$. A slot succeeds if it equals one of its two prescribed strings, guard and continuation included. Reveal the success indicators and every letter outside successful slots. Success probability is at least $2B^{-L_0}$ independently in each slot and the hidden bit is fair. For a law $\nu$ on residues the collision probability of two independent draws is $\sum_c\nu(c)^2$. By convexity the collision probability is at most the mean collision probability \textbf{within} a reveal. Two independent draws there coincide with mean probability at most $(1-B^{-L_0})^N$. Otherwise fix the draws before sampling $V$. By (2), collision forces $\mathcal R(V(0))\equiv1\bmod p^w$, so all eligible centers lie in a ball of depth at least $\lfloor w/2\rfloor-b_0$. The last different choice has at most $NEL_0\le w/2$ digits after it, so the bound uses only $V$ at available precision. The mass bound gives
+\[
+ \mathbb E_V\sum_c\nu_V(c)^2\ll\sigma^w,\qquad
+ \sigma=\max\{(1-B^{-L_0})^{1/(2EL_0)},2^{-1/(2E)}\}<1. \tag{3}
+\]
+
+Taylor expansion modulo $p^{n'}$ gives $U(V(W(0)))=U(V(0))+p^{u+v'}cY$, where $Y=(V(W(0))-V(0))/(p^{v'}\Lambda_V(0))$; the error has valuation at least $u+2v'$. At fixed $V$ the law $\eta$ of $Y$ is an isometric image of the suffix tree. For its levels set $d_i$ temporarily equal to the minimum valuation of two different branch-center differences, $0\le d_i<e_i$, with $d_{\rm next}=0$ after the last level. Skip the initial $d_1$ fixed digits and use widths $e_i-d_i+d_{i+1}$, between 1 and $2E$. Before each digit the entire preceding word is determined and the common initial part of the next choice is fixed. The digit ends after the whole current split and just the common part of the following split. Exact distance scaling proves these assertions even after isometry: two paths first differing at $i$ have difference valuation equal to preceding precision plus the center difference valuation. Thus each conditional digit law is uniform on distinct residues with at least one unit difference. No pairwise unit condition is needed.
+
+Let $\theta<1$ be the finite maximum of the absolute normalized character averages over such digit sets and nontrivial characters of the corresponding cyclic groups. Strictness follows from the unit difference: a nontrivial character cannot take equal values on both of those residues. Orthogonality expresses $\sum_{a\bmod p^w}|\widehat\eta(a)|^{2r}$ as $p^w$ times the probability of equality modulo $p^w$ of two sums of $r$ independent samples. Given all lower digits, the carry is fixed; inversion bounds the conditional probability of a digit match by $p^{-\mathrm{width}}D_r$, $D_r=1+(p^{2E}-1)\theta^{2r}$. Iterating gives $\le p^E D_r^w$ for the moment sum. In the simple-root constant-width case there is no skip and the bound is $(1+(q-1)\theta_q^{2r})^{\#\text{levels}}$ using only width $e$. Here $\theta_q<1$ is the finite maximum of the absolute normalized character averages over the admissible digit sets modulo $q=p^e$ and nontrivial characters of $\mathbb Z/q\mathbb Z$.
+
+Average over $W$ first and discard the constant phase. Jensen and Cauchy--Schwarz bound the $2r$-th power by
+\[
+ \left(\mathbb E_V\sum_c\nu_V(c)|\widehat\eta(p^jhc)|^r\right)^2
+ \le \left(\mathbb E_V\sum_c\nu_V(c)^2\right)p^{j+E}D_r^w .
+\]
+Here $c\mapsto p^jhc$ has multiplicity at most $p^j$. Choose $r$ with $\sigma D_r<1$; one may take $\delta_0=-\log_p(\sigma D_r)/(6r)$, absorbing rounding, small depths and finite-cover constants in $C$. The proof supplies existence, not efficient numerical bounds on the cover.
+
+\end{proof}
+
+\section{Derivative exceptions and analytic tests}
+
+\textbf{Lemma B.} For a compact family $\mathcal C$ of integral restricted phases containing no constant function (in particular $0\notin\mathcal C$) and any continuation point $Y$,
+\[
+ \Pr(v(\Phi'(Y))\ge h)\le C_1p^{-\eta h},\qquad
+ |\mathbb E e_{p^r}(\Phi(Y))|\le C_2p^{-\delta_1 r} . \tag{4}
+\]
+
+\begin{proof}
+At each $(\Phi,x)$ some Taylor coefficient of $\Phi'$ of order $d\ge0$ is nonzero, by translation and characteristic zero. Its divided difference has fixed valuation $c$ on all nodes of a small ball and nearby phases. Use a finite rectangular cover of $\mathcal C\times\mathbb Z_p$. For $d=0$ the exception is empty there for $h>c$. Otherwise put $a=\lfloor(h-c-1)/d\rfloor$ for large $h$. More than $d$ occupied depth-$a$ balls give $d+1$ nodes distinct modulo $p^a$; in $\sum_i\Phi'(x_i)/\prod_{k\ne i}(x_i-x_k)$ each term has valuation at least $h-d(a-1)>c$, impossible. The prefix mass bound proves the first estimate, for instance with $\eta=\log_p2/(E\max(1,d_{\max}))$ and increased constant.
+
+Condition at first precision $u\ge r/2$, writing $Y=z+p^u U(Y')$ with $U$ admissible and $Y'$ independent. Modulo $p^r$ the phase is $\Phi(z)+p^u\Phi'(z)U(Y')$. Prefixes with $v(\Phi'(z))\ge\lfloor r/4\rfloor$ are exceptional for the entire cylinder by integrality. Otherwise use A at remaining exponent $\ge r/4-O(E+1)$. Thus $\delta_1=\min(\eta,\delta_0)/4$ works. Only $\mathcal C,p,\mathcal F$ enter. For fixed graph polynomials substitute forward maps first; if the resulting polynomial is nonconstant, remove the constant and divide by its nonconstant content $p^v$ (possibly fractional), using the additive character on $\mathbb Q_p$ trivial on $\mathbb Z_p$ for constants. The remaining exponent is $r-v$ if positive; bounded substituted degree gives compact normalized tests, not uniformity in unbounded composition degree.
+
+\end{proof}
+
+\section{Anchored linear chains}
+
+\textbf{Theorem C.} At endpoint $m$ write $J_j$ for the inverse word undoing the last $j$ steps, of precision $t_j$, $J_0=x$. Use linear characters of $X_{m-j}$ with unit numerators $h_j$ and conductor exponents $n_j$, or both zero for a trivial factor. Set
+\[
+ R=\max_j(n_j-t_j)>0,\qquad a_j=h_jp^{R+t_j-n_j}.
+\]
+If some $j\le K$ has $v(a_j)\le K$, the absolute expectation of the product is $\ll_K p^{-\epsilon_K R}$ regardless of the number of observations. For two endpoints no anchor is needed. Dependence on $p,\mathcal F$ is implicit throughout. For $R\le0$ use 1.
+
+\begin{proof}
+Conditional on the first $m$ letters the centered phase modulo $p^R$ is $\sum_j a_j [J_j]/p^{t_j}$; constants give only unit complex factors. Its closure is compact: each summand before weighting is a unit multiple of a history, so modulo each $p^l$ the generators have finitely many images, whose additive span over the finite ring is finite. Use completeness. To exclude zero in the anchored closure, suppose sums tend to zero. Pad with arbitrary older letters and zero coefficients, then pass diagonally to stabilized finite reverse words and convergent coefficients $a_j^*$, some finite one nonzero. With $f_i$ now undoing the $i$-th reverse letter and $q_i=p^{t_i-t_{i-1}}$, form
+\[
+ P_0=a_0^*z,\qquad P_i=q_i P_{i-1}(f_i(z))+a_i^*z.
+\]
+For fixed $i$, multiply by $p^{t_i}$ and use $z=J_i(y)$. The terms through $i$ tend, modulo constants, to $P_i(z)$; the remaining terms centered in $z$ are again sums of the compact kind. Extract a tail limit for this $i$ and subtract the value at $J_i(0)$ to dispose of constants. Thus $P_i$ plus an integral restricted series is constant on that ball, hence on the whole unit disk. Every nonconstant coefficient of every $P_i$ has norm at most one. No inequality on a small ball was analytically continued.
+
+For a type put $r_f=\|f\|\ge p^e$ by differentiation at a branch point. Dividing by a maximal coefficient gives reduction of degree at least two: a nonzero constant reduction has no integral zero, an affine unit is injective, and there are two distinct integral zeros. For $P=\sum c_l z^l$ nonconstant, the norm in degrees at least two of $P(f)$ equals $\max_{l>0}|c_l|r_f^l$: omit $c_0$, normalize by an element of this norm and reduce; the largest maximizing index has unique highest degree. Following the first nonzero limiting coefficient, one more recursion creates a nonzero high part, and every further one increases its norm by at least $r_f^2/p^e\ge p$. Linear additions cannot change this. Contradiction. Apply B. For pairs a unit terminal coefficient gives $K=0$; otherwise the older unit times its history plus the terminal term still reduces to a unit-linear polynomial. This also excludes zero uniformly.
+
+\end{proof}
+
+\section{Sparse polynomial observations: arbitrary gaps}
+
+\textbf{Theorem D.} For fixed positive integers $s,M$, observe $i_1<\cdots<i_l=m$, $l\le s$. Let $G_\nu\in\mathbb Z_p[x]$ be centered, degree $\le M$, with a unit coefficient. At each nonfinal observation every supported exponent is positive and \textbf{not divisible by} $d_{i_\nu}=\deg f_{i_\nu}$; there is no final restriction. Write $t_\nu=\sum_{i=i_\nu}^{m-1}e_i$, $R=\max_\nu(n_\nu-t_\nu)>0$, $n_\nu\ge1$. Then
+\[
+ \left|\mathbb E\prod_\nu e_{p^{n_\nu}}(G_\nu(X_{i_\nu}))\right|
+ \le C_{s,M}p^{-\epsilon_{s,M}R}. \tag{5}
+\]
+Only $(p,\mathcal F,s,M)$ enter. Trivial factors may be deleted; appending an unobserved later endpoint only weakens the resulting exponent. C allows unboundedly many linear observations with an anchor; D allows no anchor but a bounded count. Neither compactness argument by itself proves an unrestricted unanchored dense chain theorem.
+
+\begin{proof}
+\textbf{Projective induction.} For nonzero centered $g$ put $N(g)=p^{-\operatorname{ord}g}g$. For a gap $W$ of precision $t$ use $\mathcal T_W\Phi=p^{-t}[\Phi\circ W]$, integral by expansion. Starting with one observation, allow integral scalar multiples, apply gap transforms, add new scaled observations, and normalize nonzero results; allow a zero summand. At any stage which will be extended impose the nonfinal rule also at that stage. We prove compactness after closure of the normalized phases and, for scaled transformed old term $A$ and new term $B'$ not both zero,
+\[
+ \operatorname{ord}(A+B')\le\min(\operatorname{ord}A,\operatorname{ord}B')+c_{s,M}. \tag{6}
+\]
+In particular exact cancellation is excluded. Normalization here records a direction; the actual accumulated scalar is tracked separately.
+
+The inductive description of a subsequential limit at coordinate $y$, pulled back to the start $z$ of its last cluster of bounded gaps, is, up to constants,
+\[
+ V(H(z))+\sum_j B_j(P_j(z)),\qquad y=P_{\rm end}(z). \tag{7}
+\]
+This holds on the chosen inverse ball, $P_j$ are forward compositions from cluster start ($P_{\rm start}=x$), $B_j$ are limiting polynomials over $\mathbb Q_p$ with the required supports or zero, and the first term is absent or $V$ is nonconstant and $H$ an infinite history. At least one term survives. For one observation this follows from compactness of the norm-one coefficient vectors. Extract endpoint types and bounded words on subsequences; the number of gaps is bounded.
+
+For a fixed nonempty next word the transform of an old limit is nonzero by the identity principle; its valuation stabilizes by norm convergence. Its normalization cannot be polynomial at the new endpoint. Indeed pulling such an identity back on the narrower ball makes $V(H)$ polynomial if present, impossible by \S2. Otherwise the nonzero old terms and a proposed nonconstant new polynomial have distinct leading degrees: for an earlier term divide degrees by $\deg P_j$; its degree is not a multiple of the immediate outgoing $d_{i_j}$, whereas every later one is. This uses the first type of each gap, not a common degree. A highest degree survives even on a ball by polynomial identity. The cluster extends with constant scalings absorbed.
+
+For unbounded gaps pass to $\Phi_n\to\Phi$, $z_n=W_n(0)\to z_*$, $H_{W_n}\to H$ and $t_n\to\infty$. Then
+\[
+ [\Phi_n\circ W_n]=\sum_{k\ge1} c_{nk} W_n'(0)^k H_{W_n}^k,
+ \qquad c_{nk}=[x^k]\Phi_n(z_n+x).
+\]
+The $c_{nk}$ are integral and converge for each fixed $k$ by continuity (approximate by polynomials in norm). Some $k_0>0$ has nonzero limiting coefficient by nonconstancy. The norm is the maximum of the scalar term norms by isometric substitution in both directions. After normalization the entire tail above $k_0$ has norm at most $p^{-t_n}/|c_{n k_0}|$, tending to zero. Extract finitely many normalized coefficients. The resulting norm-one $V(H)$ is nonpolynomial by \S2 and starts a new cluster at the new coordinate. The intermediate division by $p^{t_n}$ cancels under normalization.
+
+Thus the individually normalized old transforms have only nonpolynomial subsequential limits, with a convergent subsequence from every sequence. Divide the two summands by the smaller valuation power. Their relative integral scalars have a convergent subsequence with at least one limiting unit. A normalized new polynomial has a norm-one polynomial limit, so the scaled sum has nonzero limit, including when one scalar vanishes. This proves (6) by contradiction, not just pointwise noncancellation. Its valuation stabilizes, so renormalizing gives compactness and (7), deleting any vanished term. The finite union up to $s$ stages gives one constant. This is why allowing forbidden lower terms merely on the grounds that the present leading degree is good would be unsafe under limits.
+
+\textbf{Content loss.} For normalized old phase $\Phi$ determined by the past, write $L_W=\operatorname{ord}(\mathcal T_W\Phi)$. If $L_W\ge h$, differentiation and $W'/p^t$ a unit imply $v(\Phi'(W(y)))\ge h$ for every $y$. Average over the independent random gap \textbf{and} a fresh continuation $Y$: $W(Y)$ has the old suffix law conditional on the past. By (4) for the compact family just proved,
+\[
+ \Pr(L_W\ge h\mid\text{past})\le C_1p^{-\eta h}. \tag{8}
+\]
+In particular, the conditioning does not specify the gap word itself.
+
+Insert $p^{R+t_\nu-n_\nu}G_\nu$ at time $i_\nu$ and apply $\mathcal T_W$ across each gap. The divisions telescope, giving the correct centered endpoint phase at modulus $p^R$; a dropped constant affects only the conditional phase factor. A unit insertion exists. At that insertion the accumulated valuation is at most $c_{s,M}$ by (6), and thereafter it is bounded by $s c_{s,M}+\sum L_W$ over at most $s-1$ gaps. For $R>4s c_{s,M}$ a value exceeding $R/2$ requires some $L_W>R/(4s)$; average (8) and use the union bound, without asserting independent losses. Otherwise the terminal continuation is independent of the conditioning letters and B applies with residual exponent $\ge R/2$. One may use $\epsilon_{s,M}=\min(\eta/(4s),\delta_1/2)$ with constants increased at small $R$. All covers in B and (6) were over the indicated families, not a chosen schedule.
+
+\end{proof}
+
+\section{Counting and coprime dispersion}
+
+\textbf{Theorem E.} Let $Q=p^k$, $k\ge1$, $S\subset\mathbb Z/Q$ nonempty of size $H$, with $|H^{-1}\sum_{x\in S}e_Q(hx)|\le A d^{-\delta}$ at every nontrivial conductor $d=Q/\gcd(h,Q)$, $A\ge1$, $0<\delta<1/2$. For $I$ at most $Q$ consecutive integers, $(Q,R')=1$, $R'\ge2$, and $T\bmod R'$ of size $J$,
+\[
+ \begin{gathered}\#\{x\in I:x\bmod Q\in S,\ x\bmod R'\in T\}\\
+ =H\left(\frac{|I|J}{QR'}+O_{p,\delta}(A\log(2Q)Q^{-\delta}\sqrt J)\right).\end{gathered} \tag{9}
+\]
+
+\begin{proof}
+Put $D(a)=H^{-1}\sum_{x\in I}1_S(x)e_{R'}(ax)$. Writing $\widehat\mu(h)=H^{-1}\sum_{x\in S}e_Q(hx)$, orthogonality gives $D(a)=\sum_{h\bmod Q}\widehat\mu(h)Q^{-1}\sum_{x\in I}e_{R'}(ax)e_Q(-hx)$. For reduced frequency $b/d$ the geometric kernel is bounded by $\min(1,1/(Q\|a/R'-b/d\|_{\mathbb R/\mathbb Z}))$. At zero isolate $|I|/Q$ and sum $O((d/Q)\log(2Q))$ on each remaining conductor grid. This gives error $O_{p,\delta}(A Q^{-\delta}\log(2Q))$. Off zero majorize by the full $d$-grid including $d=1$; all but the nearest point cost the same harmonic bound. The harmonic estimate follows by ordering the remaining distances: the $j$-th is at least $j/(2d)$. The nearest contributes at most $\min(1,d/(Q\|da/R'\|))$. Multiplication by $d$ permutes nonzero residues. With $u=R'd/Q$, the squared sum is $\le2\sum_{j\ge1}\min(1,u/j)^2\le6u$ (for $u<1$ sum squares directly; otherwise split at $\lfloor u\rfloor$ and integrate the tail). Minkowski gives
+\[
+ \|D\|_{\ell^2(a\ne0)}\ll A\sqrt{R'}\log(2Q)
+ \sum_{d\mid Q} d^{-\delta}\sqrt{d/Q}
+ \ll_{p,\delta} A\sqrt{R'}\log(2Q)Q^{-\delta}.
+\]
+Invert on $R'$ and use Cauchy--Schwarz with Parseval $R'J$ for the unnormalized transform of $1_T$; $J/R'\le\sqrt J$. This is an estimate on \textbf{the same integer}, not a probabilistic CRT assumption.
+
+\end{proof}
+
+\subsection*{Counting consequences} With $H\ll Q^\alpha$, $0<\delta<\min(\alpha,1/2)$, $\alpha<1$, the zero-mode calculation at $Q\asymp X^{1/(1-\delta)}$ gives $O(A X^{(\alpha-\delta)/(1-\delta)}\log(2X))$ in intervals of length $X\ge2$ (allow $X+1$ integers and enlarge bounded cases). Bounded overshoot follows from the width cap $E$; the test must reach that boundary to obtain the count by Theorem E. With Theorem A and simple roots this gives the strict interval saving for $2\le b<p^e$, $\alpha=\log_{p^e}b$, depth $\ge c\log X$: truncate deeper tests and absorb the logarithm in any smaller saving. Escaping integral starts are a subset. For general schedules an envelope constant in $H\ll Q^\alpha$ enters the count, not Theorem A. A liminf dimension alone is not an all-scale envelope.
+
+At $Q\asymp X$ above the interval length and available $R'\asymp X^\rho$, $J\ll (R')^\beta$, $0\le\beta<1$, the two exponents in (9) are $\alpha-\rho(1-\beta)$ and $\alpha-\delta+\rho\beta/2$. Equality gives $\rho=\delta/(1-\beta/2)$ and mixed exponent $\alpha-\delta(1-\beta)/(1-\beta/2)$. For the same Fourier input this improves the solo exponent exactly for $\beta<2(\alpha-\delta)/(1+\alpha-2\delta)$. One may combine other coprime filters by CRT to form $T$; there is no extrapolation past available depths.
+
+\section{Product graph boxes}
+
+\textbf{Corollary F.} Fix finitely many distinct primes with independent coded processes as above. At $\le s$ strictly increasing distinct simultaneous observations take local integral polynomial outputs with bounded degree, centered content valuation $\le c_0$, and after centering and normalization the support rule of D. Use moduli $M_j=\prod_p p^{l+t_{p,j}}$, $l\ge1$, with $t_{p,j}$ local precision to the last observation. Combine the local outputs by CRT. For any cyclic intervals $I_j$ the joint probability equals
+\[
+ \prod_j |I_j|/M_j+O(\exp(-c l)). \tag{10}
+\]
+Constants depend only on the finite data, $s,M,c_0$. A later common endpoint works with the power rule at nonfinal observed times, since it adds the same extra precision to all exponents at a given prime. One prime is allowed. For a pair of linear observations this implies in particular the weaker error $O((1+t_1+l)^2p^{-c' l})$.
+
+\begin{proof}
+Put $K=\lfloor 2^{l/4}\rfloor$. In a nonzero vector with $|h_j|<K$, every nonzero index has $v_p(h_j)\le l/4$. CRT twists are units, so after content removal each nontrivial local factor has effective exponent at least $3l/4-c_0$ for large $l$. Omit zero indices, which can only shorten the remaining endpoint. D and independence \textbf{of the specified local processes} give exponentially small expectation. On each group of size $M_j$ use probability kernel $|\sum_{v=0}^{K-1}e_{M_j}(vz)|^2/(KM_j)$. Orthogonality gives mass one and Fourier support $|h|<K$; the geometric bound $O(M_j/(K|z|^2))$ in centered representatives gives tail $O(K^{-1/2})$ beyond $M_j/\sqrt K$. Dilate and erode intervals by $\lceil M_j/\sqrt K\rceil$, saturating at full or empty, convolve the boxes with the product kernel, and add/subtract the sum of tail bounds. This sandwiches the indicator by considering displacements on the good event. Volumes change by $O_s(K^{-1/2})$; nonzero Fourier coefficients have total absolute sum $O_s((1+\log K)^s)$ by the interval bound $O(1/|h|)$ on each axis. Absorb the polynomial factor, increasing constants for bounded $l$. No conclusion about relative error at smaller volumes follows.
+
+\end{proof}
+
+\section{Sharp failures and limits of the hypotheses}
+
+\textbf{Branching and mass.} One branch repeated gives a point mass; duplicating the same branch under two labels does not help. Even positive independent weights can fail without quantitative control: choose the other branch with probabilities $2^{-i-4}$ at $i\ge0$. By the union bound the all-first path has mass at least $7/8$, so every transform has modulus at least $3/4$. Correlating uniform binary choices by a single fair bit gives two atoms; at high conductors one can choose unit frequencies making their phase difference tend to zero (invert the unit part of their difference). Thus the full randomness cannot be replaced by mere uniform marginals. A simple full tree at $p=2$, $x(x-1)/2$, keeps all integers; a multiple root for $x^2/2$ keeps the even ball. A fixed finite-depth nonempty residue test always has positive periodic density. These falsify the corresponding strict counting shortcuts, not A.
+
+\textbf{Locally analytic and infinite alphabets.} On $r+3\mathbb Z_3$, $r=0,1$, set $f(x)=(x-r)/3$ and define it constantly on the unused class. This locally analytic system gives independent ternary digits 0,1. The primitive transform at numerator 1 has modulus $\prod_{j=1}^n\cos(\pi/3^j)$, bounded below uniformly: the first factor is $1/2$, and the remaining product is at least $1-\sum_{j\ge2}\pi^2/(2\cdot 3^{2j})>0$. At $X=3^n$ there are exactly $2^n$ nonnegative integers below $X$ in the infinite code. Thus even the strict interval improvement fails.
+
+For $N\ge2$ let
+\[
+ S_N(x)=\sum_{j=N}^{2N-1}\binom{2N-1}{j}x^j(1-x)^{2N-1-j},
+ \qquad f_N=(x-S_N(x))/3.
+\]
+The binomial theorem gives $x^N\mid S_N$, $(1-x)^N\mid1-S_N$ over the integers. On $x=r+3t$, $f_N=t+3^{N-1}R_r(t)$ with integral $R_r$, so the two selected inverse branches are admissible and congruent to $r+3y\bmod3^N$ in coefficient norm. All jets of orders 2 through $N-1$ vanish at both roots for the forward maps, and formal inversion gives the same vanishing for the branches. Choosing the constant type $N$ at depth $N$ reproduces the affine transform above exactly. Hence no single positive power and constant work across this infinite alphabet even with fixed width and branching. This does not assert failure for every infinite alphabet.
+
+\textbf{Unequal widths and delayed splits.} At odd $p$, $f=x(x-1)(x-1-p)/p^3$ has admissible inverse balls $0+p^3\mathbb Z_p$ and $1+p^2\mathbb Z_p$: substitute and the linear coefficients are $1+p,-1$ respectively with higher coefficients divisible by $p$. Equal choice gives masses $1/2,1/2$ on balls of different radii, not a common full boundary. For example, if the next type has first digits 0 and 1, the second ball yields two residues at depth 3 by isometry, and the first yields only one. Before adding any restrictions, that second ball spans $p$ classes at depth 3 whereas the first spans one; the two actual first-step precisions are not interchangeable. This invalidates the fixed-scale argument, not necessarily decay for a different stopping-time model. Conversely $x(x-p)/p^3$ gives $-t+pt^2,t+pt^2$ on $0,p\bmod p^2$. Both digits agree modulo $p$, so a width-two imprimitive character can be constant there. The shifted-digit proof, not the unshifted strict moment maximum, applies.
+
+\textbf{Mixed support and degree.} At $p=3$, $f=x(x-1)/3$, the two tests $G_1=x^2-x+3^n x^3$, $G_2=-x$ at consecutive times and exponents $n,n-1$ ($n\ge2$) have product identically 1 and $R=n-1$. Even a nondivisible leading degree does not suffice if a forbidden lower power can survive in the limit. Conversely a single final quadratic is allowed. More generally if $\deg G<d_i$ at an earlier time then every positive power is safe, and sums of allowed powers are safe without monomiality. With unbounded final degree, take $f=(x^2-1)/3$: the code is supported on units and $G=x^{2\cdot3^{n-1}}$ is 1 modulo $3^n$ by Euler's theorem, despite unit coefficient. Without normalization even $p^n x$ is invisible.
+
+\textbf{Worst-word loss.} At $p=3$ let $b$ be the inverse of $x(x-1)/3$ fixing zero. Then $b/3+y=b^2/3$. Insert two linear unit terms one step apart, then cross $g\ge1$ more zero branches and add $3^{g+2}y$. The centered result
+\[
+ 3^{-g-1}(b^{\circ(g+1)}(y))^2+3^{g+2}y
+\]
+has valuation exactly $g+1$ because $b^{\circ(g+1)}/3^{g+1}$ reduces to a unit times $y$. The coefficients arise for $R=g+3$ and exponents $R+g+1,R+g,1$. This word has probability $2^{-g-1}$. Thus a deterministic replacement for (8) is false even for three linear terms. An arbitrarily small derivative on a tiny cylinder causes no contradiction to B.
+
+\textbf{Coprimality.} Dropping it from E fails already for the binary tree of $x(x-1)/3$: at $Q=3^k$ take all $Q$ representatives, $R'=3$ and $T=\{0,1\}$. The true count is $H$, the proposed main term $2H/3$ with $o(H)$ error by A. This is different from dependence in a short window even for coprime moduli.
+
+\section{External applications}
+
+\textbf{Theorem G (rare leading-residue visits).} Take any one of the nonstationary coded systems. For each $N$ fix any $N$ distinct increasing times $i_{N,1},\ldots,i_{N,N}$, with no minimum spacing, and a common endpoint $m_N$ at or after them. Write $t_j$ for precision to that endpoint and choose integers $l_N$ with $l_N/\log N\to\infty$. Define the normalized least residues
+\[
+ Z_{N,j}=\frac{X_{i_{N,j}}\bmod p^{l_N+t_j}}{p^{l_N+t_j}}\in[0,1).
+\]
+For any fixed $\lambda>0$ and deterministic moving circular targets $a_{N,j}$, the number $V_N$ of $Z_{N,j}$ in $[a_{N,j},a_{N,j}+\lambda/N)$ modulo 1 converges in distribution to $\mathrm{Poisson}(\lambda)$, uniformly over deterministic schedules, times and centers for fixed $\lambda>0$, fixed finite data (primes, alphabets, degree and content bounds), and a fixed precision sequence $\{l_N\}$. In particular $N\min_j Z_{N,j}$ tends to the mean-one exponential law. The same statements hold for normalized CRT residues under F with the primes, alphabets, degree and content bounds fixed independently of $N$, and with the nonfinal rule wherever a later sampled observation is possible.
+
+\begin{proof}
+The common endpoint is intrinsic: pulling a residue at time $i$ forward loses its accumulated precision, so these are the leading portions of the successive readable residues of \textbf{one} trajectory at a shared terminal resolution. They need not be independent even for consecutive times. Each interval cuts out a cyclic interval with discrete volume $\lambda/N+O(p^{-l_N})$ for large $N$. For any fixed $r$ distinct indices, F with $s=r$ gives joint probability $(\lambda/N)^r+O_r(e^{-c_r l_N})$, reducing $c_r$ for rounding. If the last selected time is earlier than the endpoint, the unused precision increases the effective exponent. In the CRT case use $2^{-l_N}$ in the rounding bound. Summing over ordered distinct indices gives
+\[
+ \mathbb E(V_N)_r=(N)_r(\lambda/N)^r+O_r(N^r e^{-c_r l_N})\longrightarrow\lambda^r ,
+\]
+where $(x)_r=x(x-1)\cdots(x-r+1)$. No rate uniform in $r$ is required.
+
+For completeness, for integer $k\ge0$ truncate $\sum_{j\ge0}(-1)^j\binom{k+j}{k}\mathbb E\binom{V_N}{k+j}$ after an even or odd index. These are upper and lower bounds for $\Pr(V_N=k)$: at a fixed count $v\ge k$ factor out $\binom vk$ and use the partial alternating sum of $\binom{v-k}j$, which before exhaustion is $(-1)^J\binom{v-k-1}J$ for $v>k$. For $v<k$ all terms vanish. First let $N$ grow at fixed truncation, then let the truncation grow; both limits give $e^{-\lambda}\lambda^k/k!$. This also gives uniform convergence in law by the first moment tail bound. At center zero the void event is $N\min_j Z_{N,j}\ge\lambda$, proving the assertion at all continuity points. This is a shrinking-target statistic, not an assumption of mixing or a claim of Poisson visits to a fixed low-digit cylinder.
+
+\end{proof}
+
+\textbf{Theorem H (integer points of varying bad-reduction systems).} At $p=5$ choose arbitrarily at each step between
+\[
+ f_0(x)=x(x-1)/5,\qquad f_1(x)=x(x-1)(1+5x)/5 .
+\]
+For every schedule the compact set $K$ of $5$-adic starts with all iterates integral has dimension $\alpha=\log_5 2$. Uniformly over intervals of length $X\ge2$,
+\[
+ \#(K\cap\mathbb Z\cap I)\ll X^{\alpha-\epsilon}
+\]
+for some constants $\epsilon,c>0$, already for the relaxed test through $\lceil c\log X\rceil$ steps. 
+\begin{proof}
+Both numerators reduce to $x(x-1)$ with exactly two simple roots, so \S1 exhausts all integral branches and gives dimension and count $2^k$ at precision $k$. Apply A and \S8 with $0<\delta<\min(\delta_0,\alpha,1/2)$ and any $0<\epsilon<\delta(1-\alpha)/(1-\delta)$. This is a genuine saving over the covering bound even for aperiodic switching between degrees two and three. For integer starts denominators involve only 5, so successive local integrality is ordinary integrality by induction. The transition $1\mapsto0\mapsto0$ shows that the set is not vacuous. No equality with a global Julia set is needed.
+
+\end{proof}
+
+\section*{Open problems}
+We leave the following problems open: replace common widths by random stopping scales with controlled overshoot; decide whether all unanchored dense chains admit a meaningful uniform bound after excluding approximate graph relations; quantify the compactness constants; and determine whether the superlogarithmic terminal precision in G can be lowered to a fixed multiple of $\log N$.
+
+\begin{thebibliography}{99}
+\bibitem{fan} A. Fan, L. Liao, Y. F. Wang and D. Zhou,
+$p$-adic repellers in $\mathbb Q_p$ are subshifts of finite type,
+\emph{C. R. Math. Acad. Sci. Paris} 344 (2007), 219--224.
+\href{https://doi.org/10.1016/j.crma.2006.12.007}{doi:10.1016/j.crma.2006.12.007}.
+\bibitem{rempe} L. Rempe-Gillen and M. Urba\'nski,
+Non-autonomous conformal iterated function systems and Moran-set constructions,
+\arxivref{1210.7469}.
+\bibitem{hare} K. G. Hare and T. V\'avra,
+Self-similar sets and self-similar measures in the $p$-adics,
+\arxivref{2307.07375}.
+\bibitem{fraser} R. Fraser and K. Hambrook,
+Explicit Salem sets, Fourier restriction, and metric Diophantine approximation
+in the $p$-adic numbers, \arxivref{1708.05770}.
+\bibitem{clu} R. Cluckers, Analytic van der Corput lemma for $p$-adic and
+$\mathbb F_q((t))$ oscillatory integrals, singular Fourier transforms, and
+restriction theorems, \arxivref{1001.2013}.
+\bibitem{bd} J. Bourgain and S. Dyatlov,
+Fourier dimension and spectral gaps for hyperbolic surfaces, \arxivref{1704.02909}.
+\bibitem{ss} T. Sahlsten and C. Stevens, Fourier transform and expanding
+maps on Cantor sets, \arxivref{2009.01703}.
+\bibitem{arw} A. Algom, F. Rodriguez Hertz and Z. Wang,
+Polynomial Fourier decay and a cocycle version of Dolgopyat's method for
+self conformal measures, \arxivref{2306.01275}.
+\bibitem{bb} S. Baker and A. Banaji,
+Polynomial Fourier decay for fractal measures and their pushforwards,
+\arxivref{2401.01241}.
+\bibitem{pseudo} A. Algom, S. Ben Ovadia, F. Rodriguez Hertz and M. Shannon,
+Fourier decay and non-decay for pseudo-affine self-conformal measures,
+\arxivref{2607.22001}.
+\bibitem{bks} S. Baker, O. Khalil and T. Sahlsten,
+Fourier decay from $L^2$-flattening, \arxivref{2407.16699}.
+\end{thebibliography}
+\end{document}

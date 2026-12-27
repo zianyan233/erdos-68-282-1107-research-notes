@@ -1,0 +1,2 @@
+'E68.Coupled.det_quiet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Coupled.span_test' depends on axioms: [propext, Classical.choice, Quot.sound]

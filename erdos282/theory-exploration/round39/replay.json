@@ -1,0 +1,105 @@
+{
+  "dependencies": {
+    "round35/r35-O/report.md": "7215c6a3f58f28e70d0df566809024b6e870db4b484393cf8ceb6a6a1cdbe0d7",
+    "round35/r35-X/report.md": "f03302249500783863f175fa91cfc3e79e2519bb29821e1fd524c6f3bead8480",
+    "round37/r37-X/report.md": "fceda3ce85c8ead834aa0cb27409489b34b272767b5b9b3df90beb72b746d388",
+    "round38/r38-O/report.md": "48660de900879234dcfd22e25336ba774027db35477669fb64a7141a22e02a50",
+    "round38/r38-X/lifting.md": "e7106870cfc010ff86f449bd2a8c35b11af4cd8efb27032cf60ee474144cef4a",
+    "round38/r38-X/report.md": "58404d6183a969e5f3f030f40febcc6593cd9c6f558ef1572160ca36c01bbcb3",
+    "../../math-sprint-20261215/sync-erdos282-square-greedy-notes/docs/THEORY_REPORT.md": "cd5a2e141efe8973a62f079e1ef0222b94a8d55c098d7c3259b7faee3b6d37f9",
+    "round39/r39-X/report.md": "363d0e0838dfc84d6b125dfcc4abd5e7c9fb87a0f392003129c53421fa1963c3",
+    "round39/r39-O/report.md": "cc111b09b9d5a37e04adc4ff02c78bff2d5ca2dfe2ec47dbc6a5ed332703387c",
+    "../../math-sprint-20261215/sync-erdos282-odd-greedy-notes/docs/THEORY_REPORT.md": "553579444fc17fc04d32c761e86b82498da5e1ca4c3be8166dbb0e54f32034d5",
+    "../../math-sprint-20261215/sync-erdos282-odd-greedy-notes/docs/R2_GROWTH.md": "1d598032f1a3df2e0dafd41425e4353a2d45d605b6a2d3a4bd85acd8ed5e3641"
+  },
+  "runs": [
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round38/r38-redteam/audit_lift.py"
+      ],
+      "sha256": "d9b059061bee7fd0d375ce8b14416623c06dc8e9a1d14f228218e91e277eeba2",
+      "stdout": "Counter({'translations': 800, 'derivatives': 480})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round38/r38-redteam/audit_grid.py"
+      ],
+      "sha256": "ea65eb4c75aeda4603c95a07d770a1b3d92617348895087832c86f6f8df7f3b8",
+      "stdout": "q 127 cells 37 3-offset bins seen 42\nq 256 cells 67 3-offset bins seen 15\nq 777 cells 179 3-offset bins seen 62\nq 1024 cells 251 3-offset bins seen 41\nq 1729 cells 423 3-offset bins seen 64\nq 4096 cells 900 3-offset bins seen 64\nq 6561 cells 1378 3-offset bins seen 64\nq 10007 cells 1989 3-offset bins seen 64\nq 23100 cells 4749 3-offset bins seen 64\nCounter({'crossing reduced': 14133, 'intervals': 9973, 'clipped or short': 6752, 'early nonordinary or small': 2141, 'ended before': 37})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round38/r38-O/payment.py"
+      ],
+      "sha256": "33d765556996fdffdd74c5b0c7251f4a7a112f3205b1bbce47d708334756f753",
+      "stdout": "Counter({'paying steps': 2505, 'full': 2436, 'partial': 69})\n4 mass after worst deletion 7/48 final exponent 17/24\n8 mass after worst deletion 127/768 final exponent 257/384\n16 mass after worst deletion 32767/196608 final exponent 65537/98304\n32 mass after worst deletion 2147483647/12884901888 final exponent 4294967297/6442450944\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round39/r39-O/bands.py"
+      ],
+      "sha256": "9db72072b816bf8495518e81afc62985b49e60fda21bb196321dccaf9b91f917",
+      "stdout": "X 19 k 3 height before two remain (idealized) 21.5\nX 19 k 4 height before two remain (idealized) 21.566482\nX 19 k 7 height before two remain (idealized) 21.566852\nX 19 k 19 height before two remain (idealized) 21.566852\nX 31 k 3 height before two remain (idealized) 27.5\nX 31 k 4 height before two remain (idealized) 27.524974\nX 31 k 7 height before two remain (idealized) 27.525026\nX 31 k 19 height before two remain (idealized) 27.525026\nX 101 k 3 height before two remain (idealized) 62.5\nX 101 k 4 height before two remain (idealized) 62.502353\nX 101 k 7 height before two remain (idealized) 62.502353\nX 101 k 19 height before two remain (idealized) 62.502353\nX 1009 k 3 height before two remain (idealized) 516.5\nX 1009 k 4 height before two remain (idealized) 516.500024\nX 1009 k 7 height before two remain (idealized) 516.500024\nX 1009 k 19 height before two remain (idealized) 516.500024\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round39/r39-X/resultant.py"
+      ],
+      "sha256": "62593c7491cffbf02385f44d569484aa55b7563d5fcf2ccaa0f23b1a2f707e0e",
+      "stdout": "Counter({'evaluations': 6678, 'gcd>1': 2186, 'resultants': 318})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round39/r39-redteam/audit_o.py"
+      ],
+      "sha256": "40d3855ff0eee56ba1d817d2d79dca3a5abc6b6e64424caaede666e99db5771a",
+      "stdout": "Counter({'partial': 14624, 'exception choices': 9649, 'schedules': 3880, 'multievent': 3272, 'groups': 3241, 'last simultaneous': 2908})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round39/r39-redteam/audit_x.py"
+      ],
+      "sha256": "0643eae8993620a08736fc12a3d48d36e0f8b46255081f367a3ef911755aa0fc",
+      "stdout": "Counter({'value tests': 27350, 'nonunit': 8857, 'Vandermonde windows': 5978, 'retained': 1094, 'even retained': 369, 'excluded': 208})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round39/r39-redteam/grid.py"
+      ],
+      "sha256": "b67633a77d7105b10a46d1fb690bcdfc692f5edecdc23c40a608dbd5ba09da6d",
+      "stdout": "Counter({'tested roots': 27077, 'nonunit gcd': 20148, 'nonunit cancellation': 19979, 'six roots': 4478, 'gcd but no cancellation': 169, 'ended earlier': 102})\nfinite lcm 4804\n",
+      "stderr": "",
+      "exit": 0
+    }
+  ]
+}

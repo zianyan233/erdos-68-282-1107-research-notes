@@ -1,0 +1,3 @@
+'E68.Part.move_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Part.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Part.min_last' depends on axioms: [propext, Classical.choice, Quot.sound]

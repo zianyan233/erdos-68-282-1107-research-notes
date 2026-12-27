@@ -1,0 +1,4 @@
+'E68.Frame.seed_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Frame.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Frame.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Frame.raw_det' depends on axioms: [propext, Classical.choice, Quot.sound]

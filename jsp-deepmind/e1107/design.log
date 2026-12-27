@@ -1,0 +1,3 @@
+'Erdos1107.Template.prime_design' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Template.hits_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Template.local_dictionary' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,68 @@
+Ideal.Quotient.mk.{u} {R : Type u} [Ring R] (I : Ideal R) [I.IsTwoSided] : R →+* R ⧸ I
+Ideal.Quotient.eq.{u} {R : Type u} [Ring R] {I : Ideal R} {x y : R} [I.IsTwoSided] :
+  (Ideal.Quotient.mk I) x = (Ideal.Quotient.mk I) y ↔ x - y ∈ I
+Ideal.Quotient.eq_zero_iff_mem.{u} {R : Type u} [Ring R] {I : Ideal R} {a : R} [I.IsTwoSided] :
+  (Ideal.Quotient.mk I) a = 0 ↔ a ∈ I
+Ideal.mem_span_singleton.{u} {α : Type u} [CommSemiring α] {x y : α} : x ∈ Ideal.span {y} ↔ y ∣ x
+Ideal.Quotient.mk_eq_mk_iff_sub_mem.{u} {R : Type u} [Ring R] {I : Ideal R} [I.IsTwoSided] (x y : R) :
+  (Ideal.Quotient.mk I) x = (Ideal.Quotient.mk I) y ↔ x - y ∈ I
+IsCoprime.{u} {R : Type u} [CommSemiring R] (x y : R) : Prop
+Check.lean:18:7: error(lean.unknownIdentifier): Unknown identifier `isCoprime_iff_exists`
+IsCoprime.mul_dvd.{u} {R : Type u} [CommSemiring R] {x y z : R} (H : IsCoprime x y) (H1 : x ∣ z) (H2 : y ∣ z) :
+  x * y ∣ z
+Polynomial.degree_X_pow_sub_C.{u} {R : Type u} {n : ℕ} [Ring R] [Nontrivial R] (hn : 0 < n) (a : R) :
+  (X ^ n - C a).degree = ↑n
+Polynomial.natDegree_sub_le.{u} {R : Type u} [Ring R] (p q : R[X]) : (p - q).natDegree ≤ max p.natDegree q.natDegree
+Polynomial.natDegree_lt_natDegree_iff.{u} {R : Type u} [Semiring R] {p q : R[X]} (hp : p ≠ 0) :
+  p.natDegree < q.natDegree ↔ p.degree < q.degree
+Check.lean:23:7: error(lean.unknownIdentifier): Unknown constant `Polynomial.natDegree_lt_natDegree_iff_of_ne_zero`
+Polynomial.eq_zero_of_dvd_of_natDegree_lt.{u} {R : Type u} [Semiring R] [NoZeroDivisors R] {p q : R[X]} (h₁ : p ∣ q)
+  (h₂ : q.natDegree < p.natDegree) : q = 0
+Polynomial.natDegree_le_of_dvd.{u} {R : Type u} [Semiring R] [NoZeroDivisors R] {p q : R[X]} (h1 : p ∣ q) (h2 : q ≠ 0) :
+  p.natDegree ≤ q.natDegree
+Polynomial.natDegree_C_mul_X_pow_le.{u} {R : Type u} [Semiring R] (a : R) (n : ℕ) : (C a * X ^ n).natDegree ≤ n
+Polynomial.natDegree_C_mul_X_pow.{u} {R : Type u} [Semiring R] (n : ℕ) (a : R) (ha : a ≠ 0) :
+  (C a * X ^ n).natDegree = n
+Polynomial.sub_modByMonic.{u} {R : Type u} [CommRing R] (p₁ p₂ q : R[X]) : (p₁ - p₂) %ₘ q = p₁ %ₘ q - p₂ %ₘ q
+Polynomial.modByMonic_self.{u} {R : Type u} [Ring R] {p : R[X]} (hp : p.Monic) : p %ₘ p = 0
+Polynomial.coeff_mul.{u} {R : Type u} [Semiring R] (p q : R[X]) (n : ℕ) :
+  (p * q).coeff n = ∑ x ∈ antidiagonal n, p.coeff x.1 * q.coeff x.2
+Check.lean:31:7: error(lean.unknownIdentifier): Unknown constant `Polynomial.coeff_mul_zero`
+Check.lean:32:7: error(lean.unknownIdentifier): Unknown constant `Polynomial.coeff_prod`
+Polynomial.coeff_C.{u} {R : Type u} {a : R} {n : ℕ} [Semiring R] : (C a).coeff n = if n = 0 then a else 0
+Polynomial.coeff_X_pow.{u} {R : Type u} [Semiring R] (k n : ℕ) : (X ^ k).coeff n = if n = k then 1 else 0
+Polynomial.coeff_sum.{u, v} {R : Type u} {S : Type v} [Semiring R] {p : R[X]} [Semiring S] (n : ℕ) (f : ℕ → R → S[X]) :
+  (p.sum f).coeff n = p.sum fun a b => (f a b).coeff n
+Check.lean:36:7: error(lean.unknownIdentifier): Unknown constant `Polynomial.coeff_finset_sum`
+Polynomial.coeff_zero_eq_eval_zero.{u} {R : Type u} [Semiring R] (p : R[X]) : p.coeff 0 = eval 0 p
+Polynomial.eval_finsetSum.{u, y} {R : Type u} {ι : Type y} [Semiring R] (s : Finset ι) (g : ι → R[X]) (x : R) :
+  eval x (∑ i ∈ s, g i) = ∑ i ∈ s, eval x (g i)
+Polynomial.eval_prod.{u, u_1} {R : Type u} [CommSemiring R] {ι : Type u_1} (s : Finset ι) (p : ι → R[X]) (x : R) :
+  eval x (∏ j ∈ s, p j) = ∏ j ∈ s, eval x (p j)
+Polynomial.eval_sum.{u} {R : Type u} [Semiring R] (p : R[X]) (f : ℕ → R → R[X]) (x : R) :
+  eval x (p.sum f) = p.sum fun n a => eval x (f n a)
+Check.lean:41:7: error(lean.unknownIdentifier): Unknown constant `Polynomial.evalRingHom_apply`
+Nat.pow_lt_pow_left {a b n : ℕ} (hab : a < b) (h : n ≠ 0) : a ^ n < b ^ n
+pow_lt_pow_left₀.{u_2} {M₀ : Type u_2} [MonoidWithZero M₀] [PartialOrder M₀] {a b : M₀} [PosMulStrictMono M₀]
+  [MulPosMono M₀] (hab : a < b) (ha : 0 ≤ a) {n : ℕ} : n ≠ 0 → a ^ n < b ^ n
+Nat.div_add_mod (m n : ℕ) : n * (m / n) + m % n = m
+Nat.div_le_iff_le_mul {k x y : ℕ} (h : 0 < k) : x / k ≤ y ↔ x ≤ y * k + k - 1
+Nat.div_le_of_le_mul {m n k : ℕ} : m ≤ k * n → m / k ≤ n
+Nat.div_le_div_right {a b c : ℕ} (h : a ≤ b) : a / c ≤ b / c
+Nat.mul_div_cancel_left (m : ℕ) {n : ℕ} (H : 0 < n) : n * m / n = m
+Nat.add_sub_of_le {a b : ℕ} (h : a ≤ b) : a + (b - a) = b
+Polynomial.natDegree_X_pow.{u} {R : Type u} [Semiring R] [Nontrivial R] (n : ℕ) : (X ^ n).natDegree = n
+Polynomial.degree_lt_degree.{u} {R : Type u} [Semiring R] {p q : R[X]} (h : p.natDegree < q.natDegree) :
+  p.degree < q.degree
+map_prod.{u_1, u_3, u_4, u_7} {ι : Type u_1} {M : Type u_3} {N : Type u_4} [CommMonoid M] [CommMonoid N] {G : Type u_7}
+  [FunLike G M N] [MonoidHomClass G M N] (g : G) (f : ι → M) (s : Finset ι) : g (∏ x ∈ s, f x) = ∏ x ∈ s, g (f x)
+Finset.prod_le_prod.{u_1, u_5} {ι : Type u_1} {N : Type u_5} [CommMonoid N] [Preorder N] {f g : ι → N} {s : Finset ι}
+  [MulLeftMono N] (h : ∀ i ∈ s, f i ≤ g i) : ∏ i ∈ s, f i ≤ ∏ i ∈ s, g i
+Finset.prod_nonneg.{u_1, u_2} {ι : Type u_1} {R : Type u_2} [CommMonoidWithZero R] [Preorder R] [ZeroLEOneClass R]
+  [PosMulMono R] {f : ι → R} {s : Finset ι} (h0 : ∀ i ∈ s, 0 ≤ f i) : 0 ≤ ∏ i ∈ s, f i
+Finset.prod_pow.{u_1, u_3} {ι : Type u_1} {M : Type u_3} [CommMonoid M] (s : Finset ι) (n : ℕ) (f : ι → M) :
+  ∏ x ∈ s, f x ^ n = (∏ x ∈ s, f x) ^ n
+Finset.single_le_sum.{u_1, u_5} {ι : Type u_1} {N : Type u_5} [AddCommMonoid N] [Preorder N] {f : ι → N} {s : Finset ι}
+  [AddLeftMono N] (hf : ∀ i ∈ s, 0 ≤ f i) {a : ι} (h : a ∈ s) : f a ≤ ∑ x ∈ s, f x
+Finset.sum_mul.{u_1, u_4} {ι : Type u_1} {R : Type u_4} [NonUnitalNonAssocSemiring R] (s : Finset ι) (f : ι → R)
+  (a : R) : (∑ i ∈ s, f i) * a = ∑ i ∈ s, f i * a

@@ -1,0 +1,2 @@
+'E68.Frame.cost_fac' depends on axioms: [propext, Quot.sound]
+'E68.Frame.v_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

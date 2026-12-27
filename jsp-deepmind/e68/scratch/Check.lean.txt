@@ -1,0 +1,24 @@
+import Tail
+import Mathlib.Algebra.Order.Floor.Ring
+import Mathlib.Algebra.Order.Archimedean.Real.Basic
+open Filter Topology
+#check Nat.floor_le
+#check Nat.lt_floor_add_one
+#check Nat.floor_eq_iff
+#check Nat.floor_eq_iff'
+#check Monotone.tendsto_atTop_atTop
+#check tendsto_atTop
+#check Nat.sSup_mem
+#check Nat.findGreatest_spec
+#check Nat.le_findGreatest
+#check Nat.findGreatest_is_greatest
+#check Nat.le_induction
+#check tendsto_pow_atTop_atTop_of_one_lt
+#check tendsto_pow_atTop_nhds_zero_of_lt_one
+#check eventually_atTop
+#check Filter.tendsto_atTop_mono
+#check Filter.tendsto_atTop_mono'
+#check one_div_lt_one_div_of_lt
+#check one_div_le_one_div_of_le
+#check one_div_le_iff₀
+#check div_le_iff₀

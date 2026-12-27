@@ -1,0 +1,2 @@
+'E68.Arc.dropBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Arc.trueBound' depends on axioms: [propext, Classical.choice, Quot.sound]

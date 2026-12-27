@@ -1,0 +1,2 @@
+'E68.Spine.Stable.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Spine.Stable.rise' depends on axioms: [propext, Classical.choice, Quot.sound]

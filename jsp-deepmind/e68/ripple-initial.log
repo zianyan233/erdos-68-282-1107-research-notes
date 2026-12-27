@@ -1,0 +1,10 @@
+nonperiodic B example 100 1 101 u= (0, 0) t= 7 rolled 0.0 actual 0.726662
+n,K,R 100 1 101 samples 10201 max n*err 0.990099 n*enderr 3.21453e-155 fixed-x perm count 10201
+Traceback (most recent call last):
+  File "$HOME/Documents/Codex/2026-12-22/https-github-com-zianyan233-erdos282-odd/work/jsp-deepmind/e68/ripple.py", line 103, in <module>
+    assert test(120,4,149,3,False,200,rnd)
+           ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$HOME/Documents/Codex/2026-12-22/https-github-com-zianyan233-erdos282-odd/work/jsp-deepmind/e68/ripple.py", line 62, in test
+    assert eb*n<=8
+           ^^^^^^^
+AssertionError

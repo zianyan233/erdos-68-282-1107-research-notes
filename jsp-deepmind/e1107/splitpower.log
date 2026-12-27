@@ -1,0 +1,4 @@
+'Erdos1107.Split.round_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Split.power_bound' depends on axioms: [propext]
+'Erdos1107.Split.split_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Split.split_original' depends on axioms: [propext, Classical.choice, Quot.sound]

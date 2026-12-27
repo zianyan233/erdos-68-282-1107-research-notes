@@ -1,0 +1,3 @@
+'Erdos1107.Hit.update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Hit.one_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Hit.cost' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+PrismSeries.lean:42:21: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PrismSeries.lean:42:25: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PrismSeries.lean:42:25: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'E68.Prism.sp_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Prism.sphi_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Prism.se_step' depends on axioms: [propext, Classical.choice, Quot.sound]

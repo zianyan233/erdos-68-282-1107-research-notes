@@ -1,0 +1,3 @@
+'Erdos1107.Contact.thick_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Contact.solve_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Contact.Scale.last' depends on axioms: [propext, Classical.choice, Quot.sound]

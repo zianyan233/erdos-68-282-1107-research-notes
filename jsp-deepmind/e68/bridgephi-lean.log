@@ -1,0 +1,4 @@
+'E68.Bridge.atom_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bridge.phi_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bridge.phi_Dsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Bridge.hc_step' depends on axioms: [propext, Classical.choice, Quot.sound]

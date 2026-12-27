@@ -1,0 +1,3 @@
+'E68.Transfer.uCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Transfer.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Transfer.necessary_factorial' depends on axioms: [propext, Classical.choice, Quot.sound]

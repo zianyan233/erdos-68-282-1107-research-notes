@@ -1,0 +1,55 @@
+one_half_le_sum_primes_ge_one_div (k : ℕ) :
+  1 / 2 ≤ ∑ p ∈ (4 ^ (#k.primesBelow + 1)).succ.primesBelow \ k.primesBelow, 1 / ↑p
+Nat.log (b n : ℕ) : ℕ
+Nat.pow_log_le_self (b : ℕ) {x : ℕ} (hx : x ≠ 0) : b ^ log b x ≤ x
+Nat.lt_pow_succ_log_self {b : ℕ} (hb : 1 < b) (x : ℕ) : x < b ^ (log b x).succ
+Nat.le_log_of_pow_le {b x y : ℕ} (hb : 1 < b) (h : b ^ x ≤ y) : x ≤ log b y
+Nat.log_le_self (b x : ℕ) : log b x ≤ x
+Nat.log_pos {b n : ℕ} (hb : 1 < b) (hbn : b ≤ n) : 0 < log b n
+Nat.factorial_le_pow (n : ℕ) : n ! ≤ n ^ n
+Check.lean:15:7: error(lean.unknownIdentifier): Unknown constant `Nat.factorial_le_pow_self`
+Nat.pow_le_pow_iff_right {a n m : ℕ} (h : 1 < a) : a ^ n ≤ a ^ m ↔ n ≤ m
+Nat.Coprime.pow_left {m k : ℕ} (n : ℕ) (H1 : m.Coprime k) : (m ^ n).Coprime k
+Nat.coprime_primes {p q : ℕ} (pp : Nat.Prime p) (pq : Nat.Prime q) : p.Coprime q ↔ p ≠ q
+Check.lean:19:7: error(lean.unknownIdentifier): Unknown constant `Nat.Coprime.prod_dvd_of_coprime`
+Finset.prod_dvd_of_coprime.{u, v} {R : Type u} {I : Type v} [CommSemiring R] {z : R} {s : I → R} {t : Finset I}
+  (Hs : (↑t).Pairwise (Function.onFun IsCoprime s)) (Hs1 : ∀ i ∈ t, s i ∣ z) : ∏ x ∈ t, s x ∣ z
+Check.lean:21:7: error(lean.unknownIdentifier): Unknown constant `Finset.prod_dvd_of_coprime'`
+Check.lean:22:7: error(lean.unknownIdentifier): Unknown constant `Finset.prod_dvd_of_subset`
+Nat.factorization_prod_pow_eq_self {f : ℕ →₀ ℕ} (hf : ∀ p ∈ f.support, Nat.Prime p) :
+  (f.prod fun x1 x2 => x1 ^ x2).factorization = f
+Nat.prod_factorization_pow_eq_self {n : ℕ} (hn : n ≠ 0) : (n.factorization.prod fun x1 x2 => x1 ^ x2) = n
+Nat.prod_primeFactors_dvd (n : ℕ) : ∏ p ∈ n.primeFactors, p ∣ n
+Nat.factorization_pow (n k : ℕ) : (n ^ k).factorization = k • n.factorization
+Nat.mem_primeFactors {n p : ℕ} : p ∈ n.primeFactors ↔ Nat.Prime p ∧ p ∣ n ∧ n ≠ 0
+Check.lean:28:7: error(lean.unknownIdentifier): Unknown constant `Nat.factorization_pos_of_dvd`
+Nat.Prime.dvd_of_dvd_pow {p m n : ℕ} (pp : Nat.Prime p) (h : p ∣ m ^ n) : p ∣ m
+Nat.factorization_le_iff_dvd {d n : ℕ} (hd : d ≠ 0) (hn : n ≠ 0) : d.factorization ≤ n.factorization ↔ d ∣ n
+Real.log_prod.{u_1} {α : Type u_1} {s : Finset α} {f : α → ℝ} (hf : ∀ x ∈ s, f x ≠ 0) :
+  Real.log (∏ i ∈ s, f i) = ∑ i ∈ s, Real.log (f i)
+Real.log_pow (x : ℝ) (n : ℕ) : Real.log (x ^ n) = ↑n * Real.log x
+Real.log_le_log {x y : ℝ} (hx : 0 < x) (hxy : x ≤ y) : Real.log x ≤ Real.log y
+Real.log_lt_log_iff {x y : ℝ} (hx : 0 < x) (hy : 0 < y) : Real.log x < Real.log y ↔ x < y
+Real.log_pos {x : ℝ} (hx : 1 < x) : 0 < Real.log x
+Finset.sum_le_sum.{u_1, u_5} {ι : Type u_1} {N : Type u_5} [AddCommMonoid N] [Preorder N] {f g : ι → N} {s : Finset ι}
+  [AddLeftMono N] (h : ∀ i ∈ s, f i ≤ g i) : ∑ i ∈ s, f i ≤ ∑ i ∈ s, g i
+Finset.eventually_all.{u, u_1} {α : Type u} {ι : Type u_1} (I : Finset ι) {l : Filter α} {p : ι → α → Prop} :
+  (∀ᶠ (x : α) in l, ∀ i ∈ I, p i x) ↔ ∀ i ∈ I, ∀ᶠ (x : α) in l, p i x
+Filter.eventually_all_finset.{u, u_1} {α : Type u} {ι : Type u_1} (I : Finset ι) {l : Filter α} {p : ι → α → Prop} :
+  (∀ᶠ (x : α) in l, ∀ i ∈ I, p i x) ↔ ∀ i ∈ I, ∀ᶠ (x : α) in l, p i x
+Filter.eventually_ge_atTop.{u_2} {α : Type u_2} [Preorder α] (a : α) : ∀ᶠ (x : α) in Filter.atTop, a ≤ x
+Filter.eventually_atTop.{u_3} {α : Type u_3} [Preorder α] [IsDirectedOrder α] {p : α → Prop} [Nonempty α] :
+  (∀ᶠ (x : α) in Filter.atTop, p x) ↔ ∃ a, ∀ (b : α), a ≤ b → p b
+Finset.sup.{u_2, u_3} {α : Type u_2} {β : Type u_3} [SemilatticeSup α] [OrderBot α] (s : Finset β) (f : β → α) : α
+Finset.le_sup.{u_2, u_3} {α : Type u_2} {β : Type u_3} [SemilatticeSup α] [OrderBot α] {s : Finset β} {f : β → α}
+  {b : β} (hb : b ∈ s) : f b ≤ s.sup f
+Check.lean:43:7: error(lean.unknownIdentifier): Unknown constant `Nat.PrimesBelow`
+Nat.mem_primesBelow {k n : ℕ} : n ∈ k.primesBelow ↔ n < k ∧ Nat.Prime n
+Finset.mem_sdiff.{u_1} {α : Type u_1} [DecidableEq α] {s t : Finset α} {a : α} : a ∈ s \ t ↔ a ∈ s ∧ a ∉ t
+Finset.prod_pos.{u_1, u_2} {ι : Type u_1} {R : Type u_2} [CommMonoidWithZero R] [PartialOrder R] [ZeroLEOneClass R]
+  [PosMulStrictMono R] [Nontrivial R] {f : ι → R} {s : Finset ι} (h0 : ∀ i ∈ s, 0 < f i) : 0 < ∏ i ∈ s, f i
+Finset.prod_dvd_prod_of_subset.{u_7, u_8} {ι : Type u_7} {M : Type u_8} [CommMonoid M] (s t : Finset ι) (f : ι → M)
+  (h : s ⊆ t) : ∏ i ∈ s, f i ∣ ∏ i ∈ t, f i
+Nat.factorization_prod.{u_1} {α : Type u_1} {S : Finset α} {g : α → ℕ} (hS : ∀ x ∈ S, g x ≠ 0) :
+  (S.prod g).factorization = ∑ x ∈ S, (g x).factorization
+Nat.coprime_pow_primes {p q : ℕ} (n m : ℕ) (pp : Nat.Prime p) (pq : Nat.Prime q) (h : p ≠ q) : (p ^ n).Coprime (q ^ m)

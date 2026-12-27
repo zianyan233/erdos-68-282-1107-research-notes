@@ -1,0 +1,2 @@
+'E68.Poles.shortLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Poles.poleTail' depends on axioms: [propext, Classical.choice, Quot.sound]

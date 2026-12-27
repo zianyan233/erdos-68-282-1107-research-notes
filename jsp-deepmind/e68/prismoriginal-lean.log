@@ -1,0 +1,2 @@
+'E68.Prism.true_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Prism.forced' depends on axioms: [propext, Classical.choice, Quot.sound]

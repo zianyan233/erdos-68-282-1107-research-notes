@@ -1,0 +1,119 @@
+{
+  "dependencies": {
+    "round32/r32-O/walk.py": "07f13b24ddd8ecef90b383304ab1041baec30490a933195e9bfa96c667c1ef83",
+    "round31/r31-O/scan.py": "9bbc42a637d0433211fb7fc7cd38a6075a259b431cebeac984d3ba3454955241",
+    "../../math-sprint-20261215/sync-erdos282-odd-greedy-notes/updates/2026-12-21/atg-witt-jets-and-carries/experiments/residues.py": "6934468d2d33a9375b4483371c0f0a6f8f62ef0bd270c3e6db3ba64903d3df2c"
+  },
+  "runs": [
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round31/r31-O/force.py"
+      ],
+      "sha256": "fec2196720f3b348279efc77bb7ac605f90ea7869adc3a8375baf5978cc1f1ba",
+      "stdout": "block 0 6 11 {1: 10, 3: 3, 6: 8, 8: 1} then 2 {4: 5, 5: 6}\nblock 1 5 19 {3: 4, 4: 5, 9: 14, 10: 15, 14: 14, 18: 5} then 1 {1: 3, 8: 16, 13: 6, 15: 13}\nblock 2 6 19 {4: 5, 5: 14} then 2 {3: 3, 6: 16, 11: 13, 12: 3, 13: 5, 15: 14, 16: 16, 17: 6}\nblock 2 4 29 {9: 21, 26: 8} then 0 {14: 14, 25: 15}\nblock 3 7 37 {1: 6, 3: 19, 11: 18, 13: 31, 19: 27, 21: 24, 25: 30, 26: 7, 30: 13, 32: 10} then 7 {1: 6, 3: 19, 11: 18, 13: 31, 19: 27, 21: 24, 25: 30, 26: 7, 30: 13, 32: 10}\nblock 4 4 37 {4: 27, 6: 10, 13: 31, 34: 6} then 0 {17: 31, 22: 6}\nblock 4 0 37 {17: 31, 22: 6} then 4 {4: 27, 6: 10, 13: 31, 34: 6}\nPASS\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round32/r32-O/walk.py"
+      ],
+      "sha256": "07f13b24ddd8ecef90b383304ab1041baec30490a933195e9bfa96c667c1ef83",
+      "stdout": "0 6 11 8 64 Counter({'nodes': 64})\n1 5 19 24 576 Counter({'nodes': 576})\n2 6 19 16 128 Counter({'nodes': 64})\n2 4 29 4 16 Counter({'nodes': 16})\n3 7 37 10 100 Counter({'nodes': 100})\n4 4 37 8 64 Counter({'nodes': 64})\n4 0 37 8 64 Counter({'nodes': 64})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round32/r32-redteam/audit_o.py"
+      ],
+      "sha256": "a9f7e3493ad4f84f72950732e316bec4b63178fa431157cad033e501b023b55e",
+      "stdout": "PASS 0 6 11 64 64\nPASS 1 5 19 576 576\nPASS 2 6 19 128 64\nPASS 2 4 29 16 16\nPASS 3 7 37 100 100\nPASS 4 4 37 64 64\nPASS 4 0 37 64 64\nPASS reflected divisors\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round32/r32-redteam/audit_x.py"
+      ],
+      "sha256": "62a0781fb3ee6a6f57b373419a97e08bbc2a370f385402272de7d7551914da0a",
+      "stdout": "PASS Counter({'regular': 5394, 'halving': 2920, 'collision': 832, 'lower': 254, 'other exit': 211, 'unit exit': 161})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round33/r33-O/shadow.py"
+      ],
+      "sha256": "d5c966ed486e81136c9d84070fe152d16f0b1da83073258226e8e006267a2e7c",
+      "stdout": "0 6 11 Counter({'recurrent': 180, 'long': 66, 'branch': 50})\n1 5 19 Counter({'recurrent': 1412, 'long': 304, 'branch': 208})\n2 6 19 Counter({'recurrent': 128})\n2 4 29 Counter({'recurrent': 56, 'long': 32, 'branch': 24})\n3 7 37 Counter({'recurrent': 320, 'long': 142, 'branch': 92})\n4 4 37 Counter({'recurrent': 188, 'long': 80, 'branch': 56})\n4 0 37 Counter({'recurrent': 262, 'long': 162, 'branch': 92})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round33/r33-O/restore.py"
+      ],
+      "sha256": "439fadb95f0b4d4b812e40d8982f1e99d766512675f36872f3d82b31c313de07",
+      "stdout": "0 6 11 tail sum orders [(0, 48), (1, 8), (2, 8)]\n1 5 19 tail sum orders [(0, 480), (1, 72), (2, 24)]\n2 6 19 tail sum orders [(0, 40), (1, 24)]\n3 7 37 tail sum orders [(0, 90), (1, 10)]\n4 4 37 tail sum orders [(0, 48), (1, 8), (2, 8)]\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round33/r33-X/caps.py"
+      ],
+      "sha256": "43ab5f1ffa6ddc701f76c38686b8e849726274ad121e9ada8b48ed8d83590024",
+      "stdout": "PASS Counter({'cases': 39200, 'nontrivial': 33328, 'negative': 93})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round33/r33-X/exit.py"
+      ],
+      "sha256": "c4e78cdb97ed09bf9057baf80d2eee74656a86c5750633646b23da5eb355fc4b",
+      "stdout": "eta,initial,D,DD,C,total exponent 1/20 16281/3200 161/32 1449/160 633/40 3049/3200\nPASS Counter({'exit 0': 1837, 'exit 1': 1078, 'long': 688, 'exit 2': 622})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round33/r33-redteam/audit_o.py"
+      ],
+      "sha256": "47038d1d1594a728d8f277bc5998fdae4ada8022fb7b8a94467a231280ea0e5d",
+      "stdout": "PASS shifts 9 signed differences 72\nPASS secants 11 2 80\nPASS secants 19 2 432\nPASS secants 19 1 64\nPASS secants 37 1 360\nPASS secants 37 2 288\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round33/r33-redteam/audit_x.py"
+      ],
+      "sha256": "aa8719ef9163ed145000b556305ad0b3b3c86a3e867114df12466e0273a73241",
+      "stdout": "PASS Counter({'inverse': 6085, 'tower': 420, 'remaining': 75, 'factor': 6})\n",
+      "stderr": "",
+      "exit": 0
+    }
+  ]
+}

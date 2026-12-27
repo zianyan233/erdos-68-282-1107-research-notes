@@ -1,0 +1,4 @@
+real finite: 84 AF1 reciprocal and full finite projection; AF2 tests 126 same sign 126 within 10% 111
+pre-asymptotic N=1024, L=2^32, window >=1/64: [10]
+rational outright cancellation but nonzero optimal window: 10
+disjoint lanes, exact dominance and interval tests 21

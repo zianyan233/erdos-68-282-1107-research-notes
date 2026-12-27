@@ -1,0 +1,3 @@
+'Erdos1107.Flow.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flow.seed_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flow.coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]

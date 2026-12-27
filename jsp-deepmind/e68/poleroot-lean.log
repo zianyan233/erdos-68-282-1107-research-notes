@@ -1,0 +1,5 @@
+'E68.Poles.entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Poles.reproduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Poles.rootIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Poles.intervalRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Poles.intervalObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

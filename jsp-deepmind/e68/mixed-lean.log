@@ -1,0 +1,5 @@
+'E68.Mixed.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mixed.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mixed.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mixed.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mixed.twoScale' depends on axioms: [propext, Classical.choice, Quot.sound]

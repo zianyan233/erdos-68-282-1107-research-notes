@@ -1,0 +1,3 @@
+'Erdos1107.Sixth.sixth_id' depends on axioms: [propext, Quot.sound]
+'Erdos1107.Sixth.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Sixth.add_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

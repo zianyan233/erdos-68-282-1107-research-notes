@@ -1,0 +1,2 @@
+'Erdos1107.Surface.strict_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Surface.no_segment' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,34 @@
+Nat.factorial_le_pow (n : ℕ) : n ! ≤ n ^ n
+Check.lean:5:7: error(lean.unknownIdentifier): Unknown constant `Nat.factorial_le_pow_of_le`
+Check.lean:6:7: error(lean.unknownIdentifier): Unknown constant `Nat.pow_le_ascFactorial`
+Check.lean:7:7: error(lean.unknownIdentifier): Unknown constant `Nat.pow_sub_le_factorial`
+Nat.pow_sub_le_descFactorial (n k : ℕ) : (n + 1 - k) ^ k ≤ n.descFactorial k
+Check.lean:9:7: error(lean.unknownIdentifier): Unknown constant `Nat.pow_le_factorial`
+Nat.ascFactorial_le_pow_add (n k : ℕ) : (n + 1).ascFactorial k ≤ (n + k) ^ k
+Nat.pow_le_pow_iff_left {a b n : ℕ} (hn : n ≠ 0) : a ^ n ≤ b ^ n ↔ a ≤ b
+Nat.pow_le_pow_iff_right {a n m : ℕ} (h : 1 < a) : a ^ n ≤ a ^ m ↔ n ≤ m
+Nat.pow_lt_pow_right {a m n : ℕ} (ha : 1 < a) (h : m < n) : a ^ m < a ^ n
+Nat.pow_le_pow_left {n m : ℕ} (h : n ≤ m) (i : ℕ) : n ^ i ≤ m ^ i
+Nat.log_pow {b : ℕ} (hb : 1 < b) (x : ℕ) : log b (b ^ x) = x
+Check.lean:16:7: error(lean.unknownIdentifier): Unknown constant `Nat.log_mul_le`
+Check.lean:17:7: error(lean.unknownIdentifier): Unknown constant `Nat.log_pow_le`
+Nat.log_lt_iff_lt_pow {b : ℕ} (hb : 1 < b) {x y : ℕ} (hy : y ≠ 0) : log b y < x ↔ y < b ^ x
+Nat.lt_pow_self {n a : ℕ} (h : 1 < a) : n < a ^ n
+Nat.findGreatest (P : ℕ → Prop) [DecidablePred P] : ℕ → ℕ
+Nat.findGreatest_spec {m : ℕ} {P : ℕ → Prop} [DecidablePred P] {n : ℕ} (hmb : m ≤ n) (hm : P m) : P (findGreatest P n)
+Nat.findGreatest_is_greatest {k : ℕ} {P : ℕ → Prop} [DecidablePred P] {n : ℕ} (hk : findGreatest P n < k)
+  (hkb : k ≤ n) : ¬P k
+Check.lean:23:7: error(lean.unknownIdentifier): Unknown constant `Nat.lt_of_pow_lt_pow_left`
+Nat.add_sub_of_le {a b : ℕ} (h : a ≤ b) : a + (b - a) = b
+Nat.mul_sub_left_distrib (n m k : ℕ) : n * (m - k) = n * m - n * k
+Nat.mul_sub_right_distrib (n m k : ℕ) : (n - m) * k = n * k - m * k
+Nat.mul_le_mul_left {n m : ℕ} (k : ℕ) (h : n ≤ m) : k * n ≤ k * m
+Nat.le_of_mul_le_mul_right {a b c : ℕ} (h : a * c ≤ b * c) (hc : 0 < c) : a ≤ b
+Nat.mul_lt_mul_of_pos_left {n m k : ℕ} (h : n < m) (hk : k > 0) : k * n < k * m
+Nat.le_of_mul_le_mul_left {a b c : ℕ} (h : c * a ≤ c * b) (hc : 0 < c) : a ≤ b
+Nat.le_of_mul_le_mul_right {a b c : ℕ} (h : a * c ≤ b * c) (hc : 0 < c) : a ≤ b
+Nat.le_of_mul_le_mul_left {a b c : ℕ} (h : c * a ≤ c * b) (hc : 0 < c) : a ≤ b
+Nat.one_le_pow (n m : ℕ) (h : 0 < m) : 1 ≤ m ^ n
+Nat.lt_of_mul_lt_mul_left {a b c : ℕ} (h : a * b < a * c) : b < c
+Nat.lt_two_pow_self {n : ℕ} : n < 2 ^ n
+Nat.factorial_mul_ascFactorial (n k : ℕ) : n ! * (n + 1).ascFactorial k = (n + k)!

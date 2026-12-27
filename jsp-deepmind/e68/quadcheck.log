@@ -1,0 +1,23 @@
+n=i+1; t,a,C,b = 0.79681213002002 0.1619025594729787 1.467637712943297 -0.07795386145788168
+n h_pair pred h_pair-pred
+6 5 5.360769 -0.360769 signs + - min_margin_bits 105
+8 10 9.738133 0.261867 signs + - min_margin_bits 114
+9 12 12.412523 -0.412523 signs + - min_margin_bits 114
+10 15 15.410717 -0.410717 signs + - min_margin_bits 117
+12 22 22.378522 -0.378522 signs + - min_margin_bits 124
+16 40 40.199793 -0.199793 signs + - min_margin_bits 140
+20 63 63.201947 -0.201947 signs + - min_margin_bits 156
+24 91 91.384982 -0.384982 signs + - min_margin_bits 172
+28 125 124.748899 0.251101 signs + - min_margin_bits 186
+32 163 163.293697 -0.293697 signs + - min_margin_bits 208
+36 207 207.019378 -0.019378 signs + - min_margin_bits 228
+40 256 255.925941 0.074059 signs + - min_margin_bits 246
+44 310 310.013385 -0.013385 signs + - min_margin_bits 266
+48 369 369.281712 -0.281712 signs + - min_margin_bits 288
+64 658 658.163836 -0.163836 signs + - min_margin_bits 376
+80 1030 1029.940072 0.059928 signs + - min_margin_bits 470
+96 1484 1484.610417 -0.610417 signs + - min_margin_bits 570
+128 2642 2642.63344 -0.63344 signs + - min_margin_bits 780
+160 4132 4132.232905 -0.232905 signs + - min_margin_bits 1000
+192 5953 5953.408811 -0.408811 signs + - min_margin_bits 1230
+240 9307 9306.878499 0.121501 signs + - min_margin_bits 1587

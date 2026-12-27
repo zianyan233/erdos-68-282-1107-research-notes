@@ -1,0 +1,2 @@
+'E68.Simplex.ray_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Simplex.raw_detect' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'Erdos1107.PellCubes.pencil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.PellCubes.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.PellCubes.arbitrarily_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.PellCubes.consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.PellCubes.family' depends on axioms: [propext, Classical.choice, Quot.sound]

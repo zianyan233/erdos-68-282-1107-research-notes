@@ -1,0 +1,4 @@
+'E68.Mirror.notbad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mirror.make_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mirror.Digits.int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mirror.ternary' depends on axioms: [propext, Classical.choice, Quot.sound]

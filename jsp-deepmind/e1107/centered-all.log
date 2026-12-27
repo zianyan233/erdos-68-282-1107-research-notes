@@ -1,0 +1,6 @@
+n 101 r 4 L 6 primes 37 pbar 747.919 Zbar/L^s -0.9788225 projected 0.220179 actual 0 diff 0.220179
+n 251 r 5 L 6 primes 47 pbar 2259.723 Zbar/L^s -0.9040479 projected 1.981101 actual 0 diff 1.981101
+n 487 r 3 L 15 primes 122 pbar 2927.131 Zbar/L^s 4.4790896 projected 94.761353 actual 96 diff -1.238647
+n 991 r 3 L 20 primes 221 pbar 5917.57 Zbar/L^s 1.7625828 projected 74.695058 actual 76 diff -1.304942
+n 2039 r 3 L 27 primes 433 pbar 12122.94 Zbar/L^s -0.9990647 projected 0.041002 actual 0 diff 0.041002
+n 2053 r 3 L 28 primes 435 pbar 12236.641 Zbar/L^s 2.4119206 projected 171.383424 actual 172 diff -0.616576

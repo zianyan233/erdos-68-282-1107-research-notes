@@ -1,0 +1,3 @@
+'Erdos1107.Rigidity.centred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Rigidity.no_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Rigidity.normalise' depends on axioms: [propext, Classical.choice, Quot.sound]

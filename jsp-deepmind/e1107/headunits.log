@@ -1,0 +1,4 @@
+'Erdos1107.Heads.complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Heads.m_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Heads.square_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Heads.invertible' depends on axioms: [propext, Classical.choice, Quot.sound]

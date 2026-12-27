@@ -1,0 +1,45 @@
+sub_one_mul_multiplicity_factorial_lt_of_ne_zero (p : ℕ) [hp : Fact (Nat.Prime p)] {n : ℕ} (hn : n ≠ 0) :
+  (p - 1) * multiplicity p n.factorial < n
+Check.lean:10:7: error(lean.unknownIdentifier): Unknown constant `Nat.sub_one_mul_multiplicity_factorial_lt_of_ne_zero`
+Check.lean:11:7: error(lean.unknownIdentifier): Unknown constant `Nat.ascFactorial_le_ascFactorial`
+Check.lean:12:7: error(lean.unknownIdentifier): Unknown constant `Nat.ascFactorial_le_ascFactorial_left`
+Check.lean:13:7: error(lean.unknownIdentifier): Unknown constant `Nat.ascFactorial_le_ascFactorial_right`
+Check.lean:14:7: error(lean.unknownIdentifier): Unknown constant `Nat.factorial_le_ascFactorial`
+Nat.one_ascFactorial (k : ℕ) : Nat.ascFactorial 1 k = k.factorial
+Nat.pow_le_pow_iff_left {a b n : ℕ} (hn : n ≠ 0) : a ^ n ≤ b ^ n ↔ a ≤ b
+Nat.multiplicity_pow {p : ℕ} [hp : Fact (Nat.Prime p)] (a n : ℕ) : multiplicity p (a ^ n) = n * multiplicity p a
+Nat.multiplicity_mul {p a b : ℕ} [hp : Fact (Nat.Prime p)] :
+  a ≠ 0 → b ≠ 0 → multiplicity p (a * b) = multiplicity p a + multiplicity p b
+Nat.multiplicity_self {p : ℕ} (hp : 1 < p) : multiplicity p p = 1
+Check.lean:20:7: error(lean.unknownIdentifier): Unknown constant `Nat.multiplicity_le_of_dvd`
+Check.lean:21:7: error(lean.unknownIdentifier): Unknown constant `Nat.Prime.dvd_factorial`
+Check.lean:22:7: error(lean.unknownIdentifier): Unknown constant `Nat.Prime.multiplicity_factorial`
+Nat.Prime.multiplicity_self {p : ℕ} [hp : Fact (Nat.Prime p)] : multiplicity p p = 1
+Nat.multiplicity_eq_zero_iff {p n : ℕ} : multiplicity p n = 0 ↔ p = 1 ∨ n = 0 ∨ ¬p ∣ n
+Check.lean:25:7: error(lean.unknownIdentifier): Unknown constant `Nat.multiplicity_gcd`
+Check.lean:26:7: error(lean.unknownIdentifier): Unknown constant `Nat.multiplicity_lcm`
+Nat.pow_dvd_iff_le_multiplicity {p k n : ℕ} (hp : p ≠ 1) (hn : n ≠ 0) : p ^ k ∣ n ↔ k ≤ multiplicity p n
+Check.lean:28:7: error(lean.unknownIdentifier): Unknown identifier `pow_dvd_iff_le_multiplicity`
+padicValRat.add_eq_of_lt {p : ℕ} [hp : Fact (Nat.Prime p)] {q r : ℚ} (hqr : q + r ≠ 0) (hq : q ≠ 0) (hr : r ≠ 0)
+  (hval : padicValRat p q < padicValRat p r) : padicValRat p (q + r) = padicValRat p q
+padicValRat.min_le_padicValRat_add {p : ℕ} [hp : Fact (Nat.Prime p)] {q r : ℚ} (hqr : q + r ≠ 0) :
+  min (padicValRat p q) (padicValRat p r) ≤ padicValRat p (q + r)
+padicValRat.of_nat {p n : ℕ} : padicValRat p ↑n = ↑(multiplicity p n)
+padicValRat.pow {p : ℕ} [hp : Fact (Nat.Prime p)] (q : ℚ) {k : ℕ} : padicValRat p (q ^ k) = ↑k * padicValRat p q
+padicValRat.inv {p : ℕ} [hp : Fact (Nat.Prime p)] (q : ℚ) : padicValRat p q⁻¹ = -padicValRat p q
+Check.lean:34:7: error(lean.unknownIdentifier): Unknown constant `padicValRat.sub`
+padicValRat.multiplicity_sub_multiplicity {p : ℕ} {q : ℚ} :
+  padicValRat p q = ↑(multiplicity (↑p) q.num) - ↑(multiplicity p q.den)
+Rat.add_den_dvd_lcm (q₁ q₂ : ℚ) : (q₁ + q₂).den ∣ q₁.den.lcm q₂.den
+Check.lean:37:7: error(lean.unknownIdentifier): Unknown constant `Rat.den_add_dvd_lcm`
+Rat.sub_den_dvd_lcm (q₁ q₂ : ℚ) : (q₁ - q₂).den ∣ q₁.den.lcm q₂.den
+Rat.den_dvd (a b : ℤ) : ↑(Rat.divInt a b).den ∣ b
+Check.lean:40:7: error(lean.unknownIdentifier): Unknown constant `Rat.den_dvd_iff`
+Nat.factorization_lcm {a b : ℕ} (ha : a ≠ 0) (hb : b ≠ 0) : (a.lcm b).factorization = a.factorization ⊔ b.factorization
+Nat.factorization_def (n : ℕ) {p : ℕ} (pp : Nat.Prime p) : n.factorization p = multiplicity p n
+Nat.factorization_le_iff_dvd {d n : ℕ} (hd : d ≠ 0) (hn : n ≠ 0) : d.factorization ≤ n.factorization ↔ d ∣ n
+Nat.factorization_le_iff_dvd {d n : ℕ} (hd : d ≠ 0) (hn : n ≠ 0) : d.factorization ≤ n.factorization ↔ d ∣ n
+Finset.sum_erase_add.{u_1, u_4} {ι : Type u_1} {M : Type u_4} [AddCommMonoid M] [DecidableEq ι] (s : Finset ι)
+  (f : ι → M) {a : ι} (h : a ∈ s) : ∑ x ∈ s.erase a, f x + f a = ∑ x ∈ s, f x
+Finset.sum_le_card_nsmul.{u_1, u_5} {ι : Type u_1} {N : Type u_5} [AddCommMonoid N] [Preorder N] [AddLeftMono N]
+  (s : Finset ι) (f : ι → N) (n : N) (h : ∀ x ∈ s, f x ≤ n) : s.sum f ≤ s.card • n

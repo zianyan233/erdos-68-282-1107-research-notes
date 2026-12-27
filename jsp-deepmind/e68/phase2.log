@@ -1,0 +1,11 @@
+unit triangular columns, simultaneous AP tests [160, 240]
+max A*e rounded 1.5209925341997208 (2, 0)
+m, A*e (x column 4), norm(t H_m): [(2, 0.990936, 0.0), (3, 0.992511, 0.2), (4, 0.995516, 0.043478), (5, 0.999916, 0.153453), (7, 0.999859, 0.294025), (10, 0.999956, 0.208957), (15, 0.999989, 0.369704), (22, 0.999997, 0.164071)]
+A,L,argmin,scaled radius/truncated (K=2) 6 1 4 0.76123612
+A,L,argmin,scaled radius/truncated (K=2) 6 37 37 1.04396587
+A,L,argmin,scaled radius/truncated (K=2) 24 1 19 0.8242312
+A,L,argmin,scaled radius/truncated (K=2) 24 5 20 0.86761179
+A,L,argmin,scaled radius/truncated (K=2) 24 37 37 2.16573633
+A,L,argmin,scaled radius/truncated (K=2) 120 1 100 0.85696137
+A,L,argmin,scaled radius/truncated (K=2) 120 37 28046 1.95668208
+A,L,argmin,scaled radius/truncated (K=2) 120 115 27945 1.94963562

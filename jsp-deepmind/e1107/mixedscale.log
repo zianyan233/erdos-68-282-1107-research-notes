@@ -1,0 +1,7 @@
+'Erdos1107.Flex.Mixed.mixed_scale' depends on axioms: [propext, Quot.sound]
+'Erdos1107.Flex.Mixed.mixed_size' depends on axioms: [propext, Quot.sound]
+'Erdos1107.Flex.Mixed.mixed_window' depends on axioms: [propext]
+'Erdos1107.Flex.Mixed.mixed_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Mixed.B9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Mixed.mixed_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Mixed.mixed_assemble' depends on axioms: [propext, Classical.choice, Quot.sound]

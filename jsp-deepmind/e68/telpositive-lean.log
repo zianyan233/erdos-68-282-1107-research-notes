@@ -1,0 +1,3 @@
+'E68.Telescope.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Telescope.positive_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Telescope.eventually_high' depends on axioms: [propext, Classical.choice, Quot.sound]

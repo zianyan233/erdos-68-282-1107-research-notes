@@ -1,0 +1,3 @@
+'Erdos1107.Twist.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Twist.to_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Twist.pair_exists' depends on axioms: [propext, Classical.choice, Quot.sound]

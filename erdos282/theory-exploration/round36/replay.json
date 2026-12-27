@@ -1,0 +1,88 @@
+{
+  "dependencies": {
+    "round35/r35-O/report.md": "7215c6a3f58f28e70d0df566809024b6e870db4b484393cf8ceb6a6a1cdbe0d7",
+    "round35/r35-X/report.md": "f03302249500783863f175fa91cfc3e79e2519bb29821e1fd524c6f3bead8480",
+    "round36/r36-O/report.md": "ba1b5f70b6648d659ad8a2a72bdca34d4fcbfc3da463aabd36c11f28faa06e83",
+    "round36/r36-X/report.md": "976563d2719caadf4ef84dc5b574b9ce21ccd5bc56e0dce65bc925b533a31140",
+    "round36/r36-O/lift.py": "90b4bfbb45b65fea11a828975bcaad9de72635254afbba592413a05e53805461"
+  },
+  "runs": [
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round35/r35-O/suffix.py"
+      ],
+      "sha256": "f98042cf45169db0660752150a37e6e9e3add9cee83948c8bc4cb7cf36a36c23",
+      "stdout": "if first cofactor 3 and g=3: c between 657/2000 200000000/218562219\nc 1 relaxed options []\nc 19/20 relaxed options []\nc 9/10 relaxed options [(3, 5)]\nc 3/4 relaxed options [(3, 5)]\nc 1/2 relaxed options [(3, 5), (3, 7)]\nc 1/3 relaxed options [(3, 5), (3, 7), (3, 11), (3, 13)]\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round35/r35-X/linear.py"
+      ],
+      "sha256": "511249891e1dcf490cd0eddadc4a88f907ba00cef03525b545bdc5db5087e6d8",
+      "stdout": "Counter({'heads': 14096, 'large k gcd': 745, 'large z gcd': 161, 'second zero': 61})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round36/r36-O/decode.py"
+      ],
+      "sha256": "2327173da93672f62454df3aa9d2361fb16966352b9f32f35e594b2e8dceb331",
+      "stdout": "Counter({'heads': 1096, 'orientation 1': 571, 'orientation 2': 525, 'within 10 percent': 74})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round36/r36-O/lift.py"
+      ],
+      "sha256": "90b4bfbb45b65fea11a828975bcaad9de72635254afbba592413a05e53805461",
+      "stdout": "1000003 97 1019040 bits 430 859 1718 s,d 2 3\n1000033 257 1019040 bits 652 1303 2606 s,d 2 3\n1000037 701 1019040 bits 1271 2541 5081 s,d 2 3\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round36/r36-X/box.py"
+      ],
+      "sha256": "e3e94082732dfe33b80f547d32a181c36c7a2f26ac352819751370398b26cf64",
+      "stdout": "Counter({'heads': 374658, 'large v': 3294, 'large v and gcd(j,B)>1': 619, 'large v and j<n': 549, 'zero': 65})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round36/r36-redteam/audit_o.py"
+      ],
+      "sha256": "0aa05da21abf7c8dbcd8ef62d966fa2f0c00eb4c14b3b0f356300f44e0086d4f",
+      "stdout": "Counter({'three tested': 521, 'fourth tested': 256, 'quarter exception': 10, 'fourth g=1': 4, 'distinct L=1019040': 2, 'distinct L=35666400': 2, 'distinct L=1130624880': 2, 'distinct L=35754674340': 2, 'distinct L=1130662711860': 2})\n",
+      "stderr": "",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "-B",
+        "round36/r36-redteam/audit_x.py"
+      ],
+      "sha256": "91e1f154c00f5f0ff4c0e79e626892976cf56cce638a01f138bb6d6f5bf152bd",
+      "stdout": "Counter({'heads': 23916, 'large a interval': 1032, 'overlap': 487, 'second zero': 9, 'J<n': 7, 'first zero': 4})\n",
+      "stderr": "",
+      "exit": 0
+    }
+  ]
+}

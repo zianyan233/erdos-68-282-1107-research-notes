@@ -1,0 +1,5 @@
+'Erdos1107.Flex.Mixed.fee_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Mixed.full_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Mixed.ratio_size' depends on axioms: [propext, Quot.sound]
+'Erdos1107.Flex.Mixed.window_twists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Mixed.mixed_window_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]

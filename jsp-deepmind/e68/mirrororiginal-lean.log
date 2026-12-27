@@ -1,0 +1,2 @@
+'E68.Mirror.Jrat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mirror.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

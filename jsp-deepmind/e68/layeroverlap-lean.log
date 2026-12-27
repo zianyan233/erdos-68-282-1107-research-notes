@@ -1,0 +1,4 @@
+'E68.Layers.legendreTight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Layers.overlapPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Layers.jointCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Layers.lcmCost' depends on axioms: [propext, Classical.choice, Quot.sound]

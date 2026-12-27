@@ -1,0 +1,4 @@
+'Erdos1107.Flex.Mixed.mixed_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Mixed.budget_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Mixed.with_twists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.Mixed.tame_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'E68.Mirror.X_e' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mirror.fractX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mirror.δval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E68.Mirror.FX' depends on axioms: [propext, Classical.choice, Quot.sound]

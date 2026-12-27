@@ -1,0 +1,4 @@
+'Erdos1107.Flex.entrance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.arc_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.positive_goal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1107.Flex.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]

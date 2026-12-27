@@ -1,0 +1,6 @@
+SPDX-License-Identifier: LicenseRef-AllRightsReserved-NoClaude
+Copyright (c) 2026 Yuanhongde Wang (zianyan233). All rights reserved.
+
+# R56-O | Longer ratios and resonance structure for the same smaller prime
+
+In [R55](../../round55/r55-O/report.md) take $Q\asymp P T$ with $T=(\log P)^\beta$. To keep the protection intervals below the first loss at $2P^2$, the rotation arc now has length $\asymp1/T$. With $D=(\log P)^\rho,\ \beta<\rho<13/24$, removing resonances of denominator $O(T)$ costs $O(T/D)$ in relative prime count. A nonresonant pair gives $\gg D/T$ intervals. A fixed proportion of these cannot all have the same translation slope: that would imply a rational approximation with denominator $O_B(T)$ within $O(1/(TD))$. Use the same bounded moments and completion, allowing $O(T)$ wraps. Aim for list size $O(P T^2 /(\log P)^{1+\rho})$, with just one exceptional set of inverse arcs of width $O(1/D)$ around denominators $O(T)$ **in the sense of** $\|j v/P\|\ll1/D$. Away from arcs the count can be smaller than any fixed inverse logarithmic power. Also check what remains true when $Q$ varies in a short interval of length $P^{1/2+\sigma}$ rather than a whole band, using square-root Kloosterman cancellation. Do not infer scarcity on an orbit without controlling how the primes are chosen.
